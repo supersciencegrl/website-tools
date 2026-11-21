@@ -1,445 +1,6 @@
 [
     {
         "themes": [
-            "agrochemistry",
-            "analytical",
-            "automation",
-            "business",
-            "careers",
-            "catalysis",
-            "chem bio",
-            "computational/data",
-            "diversity",
-            "education",
-            "environment/fuels",
-            "formulation/particle science",
-            "history/philosophy",
-            "inorganic/nano",
-            "law/policy",
-            "materials/polymers",
-            "med chem",
-            "pharma industry",
-            "physical/phys org",
-            "process/engineering",
-            "safety",
-            "synthesis"
-        ],
-        "regions": [
-            "Australasia"
-        ],
-        "title": "New Zealand Institute of Chemistry NZIC Conference",
-        "url": "https://nzic2026.eventsair.site/",
-        "start_date": "15 Nov 2026",
-        "end_date": "19 Nov 2026",
-        "locations": [
-            "Hamilton, New Zealand"
-        ],
-        "countries": [
-            "New Zealand"
-        ],
-        "uid": "newzealandinstituteo15Nov2026_0"
-    },
-    {
-        "themes": [
-            "agrochemistry",
-            "analytical",
-            "automation",
-            "business",
-            "careers",
-            "catalysis",
-            "chem bio",
-            "computational/data",
-            "diversity",
-            "education",
-            "environment/fuels",
-            "formulation/particle science",
-            "history/philosophy",
-            "inorganic/nano",
-            "law/policy",
-            "materials/polymers",
-            "med chem",
-            "pharma industry",
-            "physical/phys org",
-            "process/engineering",
-            "safety",
-            "synthesis"
-        ],
-        "regions": [
-            "Southern USA"
-        ],
-        "title": "ACS Southwest Regional Meeting SWRM",
-        "url": "https://swrm.org/home",
-        "start_date": "16 Nov 2026",
-        "end_date": "19 Nov 2026",
-        "locations": [
-            "Fort Worth, TX, USA"
-        ],
-        "countries": [
-            "USA"
-        ],
-        "US_state": [
-            "TX"
-        ],
-        "uid": "acssouthwestregional16Nov2026_0"
-    },
-    {
-        "themes": [
-            "catalysis",
-            "materials/polymers",
-            "synthesis"
-        ],
-        "regions": [
-            "Asia"
-        ],
-        "title": "Intl Kyoto Conference on New Aspects of Organic Chemistry IKCOC-16",
-        "url": "https://ikcoc16.org/",
-        "start_date": "16 Nov 2026",
-        "end_date": "19 Nov 2026",
-        "locations": [
-            "Kyoto, Japan"
-        ],
-        "countries": [
-            "Japan"
-        ],
-        "uid": "intlkyotoconferenceo16Nov2026_0"
-    },
-    {
-        "themes": [
-            "analytical",
-            "catalysis",
-            "chem bio"
-        ],
-        "regions": [
-            "Western Europe"
-        ],
-        "title": "French Biological Inorganic Chemistry FrenchBIC School on methods for studying metals in chemistry/biology",
-        "url": "https://frenchbic.cnrs.fr/event/5th-frenchbic-school-on-methods-for-studying-metals-in-chemistry-biology/",
-        "start_date": "16 Nov 2026",
-        "end_date": "20 Nov 2026",
-        "locations": [
-            "Grenoble, France"
-        ],
-        "countries": [
-            "France"
-        ],
-        "uid": "frenchbiologicalinor16Nov2026_0"
-    },
-    {
-        "themes": [
-            "environment/fuels",
-            "materials/polymers"
-        ],
-        "regions": [
-            "Western Europe"
-        ],
-        "title": "Conf´rence Intl Matériaux",
-        "url": "https://materiaux2026.org/",
-        "start_date": "16 Nov 2026",
-        "end_date": "20 Nov 2026",
-        "locations": [
-            "Grenoble, France"
-        ],
-        "countries": [
-            "France"
-        ],
-        "uid": "conf´renceintlmatéri16Nov2026_0"
-    },
-    {
-        "themes": [
-            "catalysis",
-            "environment/fuels",
-            "materials/polymers",
-            "process/engineering"
-        ],
-        "regions": [
-            "Northern Europe"
-        ],
-        "title": "Dream Reactions of CO2: Capture, Conversion & Beyond",
-        "url": "https://sciencecluster.dk/event/corc2026/",
-        "start_date": "16 Nov 2026",
-        "end_date": "20 Nov 2026",
-        "locations": [
-            "Hillerød, Denmark"
-        ],
-        "countries": [
-            "Denmark"
-        ],
-        "uid": "dreamreactionsofco2c16Nov2026_0"
-    },
-    {
-        "themes": [
-            "business",
-            "computational/data",
-            "law/policy",
-            "med chem",
-            "pharma industry"
-        ],
-        "regions": [
-            "Eastern USA"
-        ],
-        "title": "Model-informed drug development summit",
-        "url": "https://model-informed-drug-development-summit.com/",
-        "start_date": "17 Nov 2026",
-        "end_date": "19 Nov 2026",
-        "locations": [
-            "Boston, MA, USA"
-        ],
-        "countries": [
-            "USA"
-        ],
-        "US_state": [
-            "MA"
-        ],
-        "uid": "modelinformeddrugdev17Nov2026_0"
-    },
-    {
-        "themes": [
-            "analytical",
-            "formulation/particle science",
-            "pharma industry"
-        ],
-        "regions": [
-            "Eastern USA"
-        ],
-        "title": "Lipid Nanoparticle LNP Characterization & Analytical Development Summit",
-        "url": "https://lnp-characterization-analytical-development.com/",
-        "start_date": "18 Nov 2026",
-        "end_date": "19 Nov 2026",
-        "locations": [
-            "Boston, MA, USA"
-        ],
-        "countries": [
-            "USA"
-        ],
-        "US_state": [
-            "MA"
-        ],
-        "uid": "lipidnanoparticlelnp18Nov2026_0"
-    },
-    {
-        "themes": [
-            "formulation/particle science"
-        ],
-        "regions": [
-            "Online"
-        ],
-        "title": "FOODSCIENCE2026: Global Summit on Food Science, Nutrition, & Health",
-        "url": "https://foodscience.researchconnects.org/",
-        "start_date": "18 Nov 2026",
-        "end_date": "19 Nov 2026",
-        "locations": [
-            "Online"
-        ],
-        "countries": [
-            "Online"
-        ],
-        "uid": "foodscience2026globa18Nov2026_0"
-    },
-    {
-        "themes": [
-            "formulation/particle science",
-            "law/policy",
-            "pharma industry",
-            "safety",
-            "synthesis"
-        ],
-        "regions": [
-            "Online"
-        ],
-        "title": "Effective Impurity Management within Antibody Drug Conjugates (ADCs) (training course)",
-        "url": "https://www.scientificupdate.com/training_courses/effective-impurity-management-within-antibody-drug-conjugates-adcs/",
-        "start_date": "18 Nov 2026",
-        "end_date": "19 Nov 2026",
-        "locations": [
-            "Online"
-        ],
-        "countries": [
-            "Online"
-        ],
-        "uid": "effectiveimpurityman18Nov2026_0"
-    },
-    {
-        "themes": [
-            "analytical",
-            "environment/fuels"
-        ],
-        "regions": [
-            "UK"
-        ],
-        "title": "From microplastics to PFAS: Analytical solutions for environmental testing",
-        "url": "https://www.shimadzu.co.uk/forms/environmental-days.html?utm_source=bluesky&utm_medium=social&utm_campaign=env-days",
-        "start_date": "18 Nov 2026",
-        "end_date": "19 Nov 2026",
-        "locations": [
-            "Milton Keynes, UK"
-        ],
-        "countries": [
-            "UK"
-        ],
-        "uid": "frommicroplasticstop18Nov2026_0"
-    },
-    {
-        "themes": [
-            "education"
-        ],
-        "regions": [
-            "Australasia"
-        ],
-        "title": "ChemEd BioLive",
-        "url": "https://confer.eventsair.com/chemed-biolive-2026/",
-        "start_date": "18 Nov 2026",
-        "end_date": "20 Nov 2026",
-        "locations": [
-            "Christchurch, New Zealand"
-        ],
-        "countries": [
-            "New Zealand"
-        ],
-        "uid": "chemedbiolive18Nov2026_0"
-    },
-    {
-        "themes": [
-            "environment/fuels"
-        ],
-        "regions": [
-            "Western Europe"
-        ],
-        "title": "Emerging Concepts & Design for Sustainability",
-        "url": "https://www.ierek.com/events/emerging-concepts-design-for-sustainability-ecds",
-        "start_date": "18 Nov 2026",
-        "end_date": "20 Nov 2026",
-        "locations": [
-            "Paris, France"
-        ],
-        "countries": [
-            "France"
-        ],
-        "uid": "emergingconceptsdesi18Nov2026_0"
-    },
-    {
-        "themes": [
-            "chem bio",
-            "med chem",
-            "pharma industry"
-        ],
-        "regions": [
-            "Western Europe"
-        ],
-        "title": "Intl Symposium on Antimicrobial Peptides AMP",
-        "url": "https://www.sfm-microbiologie.org/evenement/amp-2026/",
-        "start_date": "18 Nov 2026",
-        "end_date": "20 Nov 2026",
-        "locations": [
-            "Besançon, France"
-        ],
-        "countries": [
-            "France"
-        ],
-        "uid": "intlsymposiumonantim18Nov2026_0"
-    },
-    {
-        "themes": [
-            "computational/data",
-            "physical/phys org"
-        ],
-        "regions": [
-            "UK"
-        ],
-        "title": "Quantum Computing in Chemistry",
-        "url": "https://registrations.hg3conferences.co.uk/hg3/frontend/reg/thome.csp?pageID=148219&eventID=363",
-        "start_date": "19 Nov 2026",
-        "end_date": null,
-        "locations": [
-            "London, UK"
-        ],
-        "countries": [
-            "UK"
-        ],
-        "uid": "quantumcomputinginch19Nov2026_0"
-    },
-    {
-        "themes": [
-            "chem bio",
-            "med chem",
-            "pharma industry"
-        ],
-        "regions": [
-            "UK"
-        ],
-        "title": "Hot Topics: Antibody-Drug Conjugates",
-        "url": "https://www.rscbmcs.org/events/adcs2026/",
-        "start_date": "19 Nov 2026",
-        "end_date": null,
-        "locations": [
-            "Stevenage, UK"
-        ],
-        "countries": [
-            "UK"
-        ],
-        "uid": "hottopicsantibodydru19Nov2026_0"
-    },
-    {
-        "themes": [
-            "computational/data",
-            "materials/polymers",
-            "physical/phys org"
-        ],
-        "regions": [
-            "Asia"
-        ],
-        "title": "Frontiers in Digital Chemistry Tokyo: Next-gen Electronics & Mobility",
-        "url": "https://www.schrodinger.com/materials-science/resources/event/frontiers-in-digital-chemistry-tokyo-next-gen-electronics-mobility/#",
-        "start_date": "19 Nov 2026",
-        "end_date": null,
-        "locations": [
-            "Tokyo, Japan"
-        ],
-        "countries": [
-            "Japan"
-        ],
-        "uid": "frontiersindigitalch19Nov2026_0"
-    },
-    {
-        "themes": [
-            "business",
-            "pharma industry"
-        ],
-        "regions": [
-            "Asia"
-        ],
-        "title": "Speciality & complex generics for highly regulated markets",
-        "url": "https://glostem.in/conference/complex-generics-2026",
-        "start_date": "19 Nov 2026",
-        "end_date": "20 Nov 2026",
-        "locations": [
-            "Hyderabad, India"
-        ],
-        "countries": [
-            "India"
-        ],
-        "uid": "specialitycomplexgen19Nov2026_0"
-    },
-    {
-        "themes": [
-            "physical/phys org"
-        ],
-        "regions": [
-            "Asia"
-        ],
-        "title": "Intl Symposium on Dry Process DPS2026",
-        "url": "https://www.dry-process.org/2026/",
-        "start_date": "19 Nov 2026",
-        "end_date": "20 Nov 2026",
-        "locations": [
-            "Tokyo, Japan"
-        ],
-        "countries": [
-            "Japan"
-        ],
-        "uid": "intlsymposiumondrypr19Nov2026_0"
-    },
-    {
-        "themes": [
             "computational/data"
         ],
         "regions": [
@@ -456,90 +17,6 @@
             "China"
         ],
         "uid": "rscfirstfutureinnova19Nov2026_0"
-    },
-    {
-        "themes": [
-            "environment/fuels",
-            "formulation/particle science",
-            "pharma industry",
-            "process/engineering"
-        ],
-        "regions": [
-            "UK"
-        ],
-        "title": "Scale-up innovations for new classes of chemical products",
-        "url": "https://events.rsc.org/rsc/frontend/reg/thome.csp?pageID=1276069&eventID=3430",
-        "start_date": "20 Nov 2026",
-        "end_date": null,
-        "locations": [
-            "Leeds, UK"
-        ],
-        "countries": [
-            "UK"
-        ],
-        "uid": "scaleupinnovationsfo20Nov2026_0"
-    },
-    {
-        "themes": [
-            "careers",
-            "chem bio",
-            "computational/data"
-        ],
-        "regions": [
-            "UK"
-        ],
-        "title": "Young Modellers' Forum 2026 (computational molecular science)",
-        "url": "https://www.mgms.org/WordPress/conferences/ymf-2026/",
-        "start_date": "20 Nov 2026",
-        "end_date": null,
-        "locations": [
-            "Oxford, UK"
-        ],
-        "countries": [
-            "UK"
-        ],
-        "uid": "youngmodellersforum220Nov2026_0"
-    },
-    {
-        "themes": [
-            "computational/data",
-            "pharma industry",
-            "process/engineering"
-        ],
-        "regions": [
-            "Western Europe"
-        ],
-        "title": "Model-informed drug development MIDD in action: Strategy & modelling tools (workshop)",
-        "url": "https://gmp.asso.fr/event/midd-in-action-strategy-modeling-tools/",
-        "start_date": "20 Nov 2026",
-        "end_date": null,
-        "locations": [
-            "Paris, France"
-        ],
-        "countries": [
-            "France"
-        ],
-        "uid": "modelinformeddrugdev20Nov2026_0"
-    },
-    {
-        "themes": [
-            "chem bio",
-            "computational/data"
-        ],
-        "regions": [
-            "London"
-        ],
-        "title": "Francis Crick Institute Hackathon",
-        "url": "https://www.chemicalprobes.org/hackathons",
-        "start_date": "20 Nov 2026",
-        "end_date": null,
-        "locations": [
-            "London, UK"
-        ],
-        "countries": [
-            "UK"
-        ],
-        "uid": "franciscrickinstitut20Nov2026_0"
     },
     {
         "themes": [
@@ -2939,6 +2416,31 @@
     },
     {
         "themes": [
+            "chem bio",
+            "formulation/particle science",
+            "med chem",
+            "pharma industry"
+        ],
+        "regions": [
+            "Western USA"
+        ],
+        "title": "Targeted delivery of nucleic acid medicines",
+        "url": "https://www.keystonesymposia.org/conferences/conference-listing/meeting/J82027",
+        "start_date": "25 Jan 2027",
+        "end_date": "28 Jan 2027",
+        "locations": [
+            "Keystone, CO, USA"
+        ],
+        "countries": [
+            "USA"
+        ],
+        "US_state": [
+            "CO"
+        ],
+        "uid": "targeteddeliveryofnu25Jan2027_0"
+    },
+    {
+        "themes": [
             "automation",
             "physical/phys org"
         ],
@@ -3245,6 +2747,27 @@
     {
         "themes": [
             "chem bio",
+            "med chem",
+            "pharma industry"
+        ],
+        "regions": [
+            "North America"
+        ],
+        "title": "Induced proximity & targeted protein degradation: Emerging technologies & therapeutic applications",
+        "url": "https://www.keystonesymposia.org/conferences/conference-listing/meeting/K32027",
+        "start_date": "08 Feb 2027",
+        "end_date": "11 Feb 2027",
+        "locations": [
+            "Banff, Canada"
+        ],
+        "countries": [
+            "Canada"
+        ],
+        "uid": "inducedproximitytarg08Feb2027_0"
+    },
+    {
+        "themes": [
+            "chem bio",
             "computational/data",
             "med chem",
             "pharma industry"
@@ -3371,6 +2894,26 @@
     },
     {
         "themes": [
+            "chem bio",
+            "pharma industry"
+        ],
+        "regions": [
+            "Western Europe"
+        ],
+        "title": "Emerging cell therapies: A new era of regenerative medicine",
+        "url": "https://www.keystonesymposia.org/conferences/conference-listing/meeting/B42027",
+        "start_date": "21 Feb 2027",
+        "end_date": "24 Feb 2027",
+        "locations": [
+            "Monte Carlo, Monaco"
+        ],
+        "countries": [
+            "Monaco"
+        ],
+        "uid": "emergingcelltherapie21Feb2027_0"
+    },
+    {
+        "themes": [
             "physical/phys org"
         ],
         "regions": [
@@ -3455,6 +2998,28 @@
             "Online"
         ],
         "uid": "applicationsofmachin22Feb2027_0"
+    },
+    {
+        "themes": [
+            "chem bio",
+            "computational/data",
+            "med chem",
+            "pharma industry"
+        ],
+        "regions": [
+            "North America"
+        ],
+        "title": "Computational Drug Discovery: Tools across the translational pipeline",
+        "url": "https://www.keystonesymposia.org/conferences/conference-listing/meeting/k82027",
+        "start_date": "22 Feb 2027",
+        "end_date": "25 Feb 2027",
+        "locations": [
+            "Banff, Canada"
+        ],
+        "countries": [
+            "Canada"
+        ],
+        "uid": "computationaldrugdis22Feb2027_0"
     },
     {
         "themes": [
@@ -4376,6 +3941,29 @@
             "China"
         ],
         "uid": "winterrosettaconbiom29Mar2027_0"
+    },
+    {
+        "themes": [
+            "chem bio",
+            "computational/data"
+        ],
+        "regions": [
+            "Southern USA"
+        ],
+        "title": "Computational design & modelling of biomolecules",
+        "url": "https://www.keystonesymposia.org/conferences/conference-listing/meeting/c52027",
+        "start_date": "29 Mar 2027",
+        "end_date": "01 Apr 2027",
+        "locations": [
+            "Santa Fe, NM, USA"
+        ],
+        "countries": [
+            "USA"
+        ],
+        "US_state": [
+            "NM"
+        ],
+        "uid": "computationaldesignm29Mar2027_0"
     },
     {
         "themes": [
@@ -6659,6 +6247,28 @@
     },
     {
         "themes": [
+            "chem bio",
+            "computational/data",
+            "med chem",
+            "pharma industry"
+        ],
+        "regions": [
+            "North America"
+        ],
+        "title": "Progress in Antibiotic Discovery & Development",
+        "url": "https://www.keystonesymposia.org/conferences/conference-listing/meeting/E22027",
+        "start_date": "21 Jun 2027",
+        "end_date": "24 Jun 2027",
+        "locations": [
+            "Whistler, Canada"
+        ],
+        "countries": [
+            "Canada"
+        ],
+        "uid": "progressinantibiotic21Jun2027_0"
+    },
+    {
+        "themes": [
             "formulation/particle science",
             "pharma industry"
         ],
@@ -8854,6 +8464,29 @@
     },
     {
         "themes": [
+            "chem bio",
+            "computational/data"
+        ],
+        "regions": [
+            "Western USA"
+        ],
+        "title": "AI & gene regulation across scales",
+        "url": "https://www.keystonesymposia.org/conferences/conference-listing/meeting/F12028",
+        "start_date": "04 Oct 2027",
+        "end_date": "07 Oct 2027",
+        "locations": [
+            "Breckenridge, CO, USA"
+        ],
+        "countries": [
+            "USA"
+        ],
+        "US_state": [
+            "CO"
+        ],
+        "uid": "aigeneregulationacro04Oct2027_0"
+    },
+    {
+        "themes": [
             "analytical",
             "chem bio",
             "computational/data",
@@ -9180,7 +8813,7 @@
         "title": "Faraday Discussion: Designing catalysts for a sustainable future",
         "url": "https://www.rsc.org/events/find-an-event/designing-catalysts-for-a-sustainable-future-faraday-discussion",
         "start_date": "15 Nov 2027",
-        "end_date": null,
+        "end_date": "17 Nov 2027",
         "locations": [
             "London, UK"
         ],
@@ -9233,6 +8866,56 @@
             "MA"
         ],
         "uid": "societyforlaboratory05Feb2028_0"
+    },
+    {
+        "themes": [
+            "chem bio",
+            "computational/data",
+            "med chem",
+            "pharma industry"
+        ],
+        "regions": [
+            "Western USA"
+        ],
+        "title": "Induced proximity: Emerging technologies & clinical translation",
+        "url": "https://www.keystonesymposia.org/conferences/conference-listing/meeting/K12028",
+        "start_date": "07 Feb 2028",
+        "end_date": "10 Feb 2028",
+        "locations": [
+            "Keystone, CO, USA"
+        ],
+        "countries": [
+            "USA"
+        ],
+        "US_state": [
+            "CO"
+        ],
+        "uid": "inducedproximityemer07Feb2028_0"
+    },
+    {
+        "themes": [
+            "chem bio",
+            "computational/data",
+            "med chem",
+            "pharma industry"
+        ],
+        "regions": [
+            "Western USA"
+        ],
+        "title": "Ubiquitin: New frontiers in signalling & cellular regularion",
+        "url": "https://www.keystonesymposia.org/conferences/conference-listing/meeting/K22028",
+        "start_date": "07 Feb 2028",
+        "end_date": "10 Feb 2028",
+        "locations": [
+            "Keystone, CO, USA"
+        ],
+        "countries": [
+            "USA"
+        ],
+        "US_state": [
+            "CO"
+        ],
+        "uid": "ubiquitinnewfrontier07Feb2028_0"
     },
     {
         "themes": [
