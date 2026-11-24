@@ -63,25 +63,6 @@
     },
     {
         "themes": [
-            "careers"
-        ],
-        "regions": [
-            "Asia"
-        ],
-        "title": "RSC Meet the Editors",
-        "url": "https://www.rsc.org/events/find-an-event/rsc-meet-the-editors-2026-11-23",
-        "start_date": "23 Nov 2026",
-        "end_date": null,
-        "locations": [
-            "Noida, India"
-        ],
-        "countries": [
-            "India"
-        ],
-        "uid": "rscmeettheeditors23Nov2026_0"
-    },
-    {
-        "themes": [
             "computational/data",
             "formulation/particle science"
         ],
@@ -5655,6 +5636,36 @@
     },
     {
         "themes": [
+            "careers",
+            "catalysis",
+            "diversity",
+            "med chem",
+            "process/engineering",
+            "synthesis"
+        ],
+        "regions": [
+            "Eastern USA",
+            "Online"
+        ],
+        "title": "Empowering Women in Organic Chemistry EWOC USA",
+        "url": "https://ewochem.org/ewoc-2027/",
+        "start_date": "10 Jun 2027",
+        "end_date": "11 Jun 2027",
+        "locations": [
+            "Newark, DE, USA",
+            "Online"
+        ],
+        "countries": [
+            "USA",
+            "Online"
+        ],
+        "US_state": [
+            "DE"
+        ],
+        "uid": "empoweringwomeninorg10Jun2027_0"
+    },
+    {
+        "themes": [
             "catalysis",
             "inorganic/nano",
             "synthesis"
@@ -5850,6 +5861,30 @@
             "Online"
         ],
         "uid": "secretsofbatchproces14Jun2027_0"
+    },
+    {
+        "themes": [
+            "careers",
+            "catalysis",
+            "diversity",
+            "med chem",
+            "process/engineering",
+            "synthesis"
+        ],
+        "regions": [
+            "Western Europe"
+        ],
+        "title": "Empowering Women in Organic Chemistry EWOC USA",
+        "url": "https://www.scientificupdate.com/conferences/5th-ewoc-europe-conference/",
+        "start_date": "15 Jun 2027",
+        "end_date": "16 Jun 2027",
+        "locations": [
+            "Darmstadt, Germany"
+        ],
+        "countries": [
+            "Germany"
+        ],
+        "uid": "empoweringwomeninorg15Jun2027_0"
     },
     {
         "themes": [
