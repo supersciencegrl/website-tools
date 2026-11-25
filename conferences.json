@@ -1,28 +1,6 @@
 [
     {
         "themes": [
-            "chem bio",
-            "inorganic/nano",
-            "materials/polymers",
-            "synthesis"
-        ],
-        "regions": [
-            "Asia"
-        ],
-        "title": "Intl Symposium on the Chemistry & Biological Chemistry of Vanadium V14",
-        "url": "https://vanadium14.sakura.ne.jp/",
-        "start_date": "20 Nov 2026",
-        "end_date": "23 Nov 2026",
-        "locations": [
-            "Osaka, Japan"
-        ],
-        "countries": [
-            "Japan"
-        ],
-        "uid": "intlsymposiumonthech20Nov2026_0"
-    },
-    {
-        "themes": [
             "agrochemistry",
             "analytical",
             "automation",
@@ -3031,6 +3009,26 @@
             "UK"
         ],
         "uid": "chemistinindustry25Feb2027_0"
+    },
+    {
+        "themes": [
+            "computational/data",
+            "physical/phys org"
+        ],
+        "regions": [
+            "Online"
+        ],
+        "title": "Quantum Computing in Chemistry",
+        "url": "https://registrations.hg3conferences.co.uk/hg3/frontend/reg/thome.csp?pageID=148219&eventID=363&traceRedir=2",
+        "start_date": "25 Feb 2027",
+        "end_date": null,
+        "locations": [
+            "Online"
+        ],
+        "countries": [
+            "Online"
+        ],
+        "uid": "quantumcomputinginch25Feb2027_0"
     },
     {
         "themes": [
@@ -7105,6 +7103,27 @@
             "UK"
         ],
         "uid": "intlconferenceonmate12Jul2027_0"
+    },
+    {
+        "themes": [
+            "chem bio",
+            "med chem",
+            "pharma industry"
+        ],
+        "regions": [
+            "Western Europe"
+        ],
+        "title": "Medicinal & Biological Chemistry Ireland",
+        "url": "https://medicinalandbiologicalchemistryirelandconferencev.wordpress.com/",
+        "start_date": "15 Jul 2027",
+        "end_date": "16 Jul 2027",
+        "locations": [
+            "Maynooth, Ireland"
+        ],
+        "countries": [
+            "Ireland"
+        ],
+        "uid": "medicinalbiologicalc15Jul2027_0"
     },
     {
         "themes": [
