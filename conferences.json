@@ -41,108 +41,6 @@
     },
     {
         "themes": [
-            "computational/data",
-            "formulation/particle science"
-        ],
-        "regions": [
-            "Online"
-        ],
-        "title": "Olex2 workshop (crystal structure refinement)",
-        "url": "https://www.olexsys.org/blog/online-workshop-nov26/",
-        "start_date": "23 Nov 2026",
-        "end_date": "24 Nov 2026",
-        "locations": [
-            "Online"
-        ],
-        "countries": [
-            "Online"
-        ],
-        "uid": "olex2workshopcrystal23Nov2026_0"
-    },
-    {
-        "themes": [
-            "chem bio"
-        ],
-        "regions": [
-            "Online"
-        ],
-        "title": "Cell Death Online Symposium",
-        "url": "https://www.eventsforce.net/biochemsoc/frontend/reg/thome.csp?pageID=163184&eventID=291&CSPCHD=001001000000cVxXnI9nX0UdYGMyV4z34E3VGH7ztVytSzlwPZ",
-        "start_date": "23 Nov 2026",
-        "end_date": "25 Nov 2026",
-        "locations": [
-            "Online"
-        ],
-        "countries": [
-            "Online"
-        ],
-        "uid": "celldeathonlinesympo23Nov2026_0"
-    },
-    {
-        "themes": [
-            "analytical",
-            "computational/data"
-        ],
-        "regions": [
-            "Western Europe"
-        ],
-        "title": "Dresdner Sensor-Symposium",
-        "url": "https://dechema.de/dss18.html",
-        "start_date": "23 Nov 2026",
-        "end_date": "25 Nov 2026",
-        "locations": [
-            "Dresden, Germany"
-        ],
-        "countries": [
-            "Germany"
-        ],
-        "uid": "dresdnersensorsympos23Nov2026_0"
-    },
-    {
-        "themes": [
-            "environment/fuels"
-        ],
-        "regions": [
-            "Eastern Europe",
-            "Online"
-        ],
-        "title": "SustainNatural: Safe & sustainable natural products & climate-resilient innovations conference",
-        "url": "https://sustainnatural.ircconferences.net/",
-        "start_date": "23 Nov 2026",
-        "end_date": "25 Nov 2026",
-        "locations": [
-            "Prague, Czechia",
-            "Online"
-        ],
-        "countries": [
-            "Czechia",
-            "Online"
-        ],
-        "uid": "sustainnaturalsafesu23Nov2026_0"
-    },
-    {
-        "themes": [
-            "catalysis",
-            "chem bio",
-            "synthesis"
-        ],
-        "regions": [
-            "Online"
-        ],
-        "title": "Digital Congress of the European Society of Applied Biocatalysis ESAB",
-        "url": "https://www.ntnu.edu/esab-2026/",
-        "start_date": "23 Nov 2026",
-        "end_date": "25 Nov 2026",
-        "locations": [
-            "Online"
-        ],
-        "countries": [
-            "Online"
-        ],
-        "uid": "digitalcongressofthe23Nov2026_0"
-    },
-    {
-        "themes": [
             "automation",
             "computational/data",
             "materials/polymers"
@@ -164,64 +62,6 @@
     },
     {
         "themes": [
-            "automation"
-        ],
-        "regions": [
-            "London"
-        ],
-        "title": "Automated Intelligent Chemistry",
-        "url": "https://www.soci.org/events/young-chemists-panel/2026/automated-intelligent-chemistry-2026",
-        "start_date": "24 Nov 2026",
-        "end_date": null,
-        "locations": [
-            "London, UK"
-        ],
-        "countries": [
-            "UK"
-        ],
-        "uid": "automatedintelligent24Nov2026_0"
-    },
-    {
-        "themes": [
-            "computational/data"
-        ],
-        "regions": [
-            "Scotland"
-        ],
-        "title": "UK AI Research Symposium UKAIRS",
-        "url": "https://www.ukairs.ac.uk/Home/Welcome",
-        "start_date": "24 Nov 2026",
-        "end_date": "25 Nov 2026",
-        "locations": [
-            "Edinburgh, Scotland, UK"
-        ],
-        "countries": [
-            "UK"
-        ],
-        "uid": "ukairesearchsymposiu24Nov2026_0"
-    },
-    {
-        "themes": [
-            "business",
-            "process/engineering"
-        ],
-        "regions": [
-            "Northern England"
-        ],
-        "title": "Biotech Outsourcing Solutions BOS",
-        "url": "https://www.bio2bevents.com/bosmanchester2026",
-        "start_date": "24 Nov 2026",
-        "end_date": "25 Nov 2026",
-        "locations": [
-            "Manchester, UK"
-        ],
-        "countries": [
-            "UK"
-        ],
-        "uid": "biotechoutsourcingso24Nov2026_0"
-    },
-    {
-        "themes": [
             "computational/data",
             "med chem",
             "pharma industry"
@@ -240,51 +80,6 @@
             "France"
         ],
         "uid": "physiologicallybased24Nov2026_0"
-    },
-    {
-        "themes": [
-            "analytical",
-            "automation",
-            "chem bio",
-            "formulation/particle science",
-            "pharma industry",
-            "process/engineering"
-        ],
-        "regions": [
-            "UK"
-        ],
-        "title": "InSPIREmed Grand Challenge End User Consultation Workshop (process analytical technology)",
-        "url": "https://www.eventbrite.co.uk/e/inspiremed-grand-challenge-end-user-consultation-workshop-tickets-1994014258324",
-        "start_date": "25 Nov 2026",
-        "end_date": null,
-        "locations": [
-            "Glasgow, Scotland, UK",
-            "Online"
-        ],
-        "countries": [
-            "UK",
-            "Online"
-        ],
-        "uid": "inspiremedgrandchall25Nov2026_0"
-    },
-    {
-        "themes": [
-            "careers"
-        ],
-        "regions": [
-            "Asia"
-        ],
-        "title": "RSC Meet the Editors",
-        "url": "https://www.rsc.org/events/find-an-event/rsc-meet-the-editors-indore",
-        "start_date": "25 Nov 2026",
-        "end_date": null,
-        "locations": [
-            "Indore, India"
-        ],
-        "countries": [
-            "India"
-        ],
-        "uid": "rscmeettheeditors25Nov2026_0"
     },
     {
         "themes": [
@@ -3383,6 +3178,25 @@
     },
     {
         "themes": [
+            "computational/data"
+        ],
+        "regions": [
+            "Western Europe"
+        ],
+        "title": "Molecular Modelling Workshop MMWS (German and English language)",
+        "url": "https://mmws2027.mgms-ds.de/",
+        "start_date": "08 Mar 2027",
+        "end_date": "10 Mar 2027",
+        "locations": [
+            "Erlangen, Germany"
+        ],
+        "countries": [
+            "Germany"
+        ],
+        "uid": "molecularmodellingwo08Mar2027_0"
+    },
+    {
+        "themes": [
             "automation",
             "computational/data",
             "process/engineering"
@@ -3861,6 +3675,26 @@
             "CA"
         ],
         "uid": "chemtidesconference23Mar2027_0"
+    },
+    {
+        "themes": [
+            "computational/data",
+            "pharma industry"
+        ],
+        "regions": [
+            "UK"
+        ],
+        "title": "Pistoia Alliance Annual Spring Members' Conference",
+        "url": "https://pistoiaalliance.org/eventdetails/london-2027-conference/",
+        "start_date": "23 Mar 2027",
+        "end_date": "24 Mar 2027",
+        "locations": [
+            "London, UK"
+        ],
+        "countries": [
+            "UK"
+        ],
+        "uid": "pistoiaallianceannua23Mar2027_0"
     },
     {
         "themes": [
@@ -4361,7 +4195,7 @@
         "regions": [
             "Western Europe"
         ],
-        "title": "EuroLab Live",
+        "title": "EULab Live (formerly EuroLab Live)",
         "url": "https://www.terrapinn.com/exhibition/eurolab-live/index.stm",
         "start_date": "13 Apr 2027",
         "end_date": "14 Apr 2027",
@@ -4371,7 +4205,7 @@
         "countries": [
             "Netherlands"
         ],
-        "uid": "eurolablive13Apr2027_0"
+        "uid": "eulabliveformerlyeur13Apr2027_0"
     },
     {
         "themes": [
@@ -5126,6 +4960,28 @@
     },
     {
         "themes": [
+            "materials/polymers"
+        ],
+        "regions": [
+            "Midwest USA"
+        ],
+        "title": "Ultra-high temperature ceramics: Materials for extreme environment applications",
+        "url": "https://engconf.org/conferences/materials-science-including-nanotechnology/ultra-high-temperature-ceramics-materials-for-extreme-environment-applications-vii/",
+        "start_date": "16 May 2027",
+        "end_date": "20 May 2027",
+        "locations": [
+            "Estes Park, CO, USA"
+        ],
+        "countries": [
+            "USA"
+        ],
+        "US_state": [
+            "CO"
+        ],
+        "uid": "ultrahightemperature16May2027_0"
+    },
+    {
+        "themes": [
             "materials/polymers",
             "physical/phys org"
         ],
@@ -5527,6 +5383,27 @@
     },
     {
         "themes": [
+            "formulation/particle science",
+            "pharma industry",
+            "process/engineering"
+        ],
+        "regions": [
+            "Western Europe"
+        ],
+        "title": "Drug Delivery & Formulation DDF Summit",
+        "url": "https://ddfevent.com/live/en/page/home",
+        "start_date": "07 Jun 2027",
+        "end_date": "09 Jun 2027",
+        "locations": [
+            "Berlin, Germany"
+        ],
+        "countries": [
+            "Germany"
+        ],
+        "uid": "drugdeliveryformulat07Jun2027_0"
+    },
+    {
+        "themes": [
             "chem bio",
             "computational/data",
             "law/policy",
@@ -5682,6 +5559,28 @@
             "UK"
         ],
         "uid": "intlsymposiumonhomog13Jun2027_0"
+    },
+    {
+        "themes": [
+            "analytical",
+            "catalysis",
+            "med chem",
+            "synthesis"
+        ],
+        "regions": [
+            "Western Europe"
+        ],
+        "title": "\"A Corbella\" Intl Summer School on Organic Synthesis ISOS",
+        "url": "https://corbellasummerschool.unimi.it/isos-2026.html",
+        "start_date": "13 Jun 2027",
+        "end_date": "17 Jun 2027",
+        "locations": [
+            "Gargnano, Italy"
+        ],
+        "countries": [
+            "Italy"
+        ],
+        "uid": "acorbellaintlsummers13Jun2027_0"
     },
     {
         "themes": [
@@ -6744,6 +6643,28 @@
     },
     {
         "themes": [
+            "analytical",
+            "environment/fuels",
+            "materials/polymers",
+            "process/engineering"
+        ],
+        "regions": [
+            "Western Europe"
+        ],
+        "title": "Micro-nano plastics (MNP) in water: Engineered solutions",
+        "url": "https://engconf.org/conferences/civil-and-environmental-engineering/micro-nano-plastics-in-water/",
+        "start_date": "04 Jul 2027",
+        "end_date": "08 Jul 2027",
+        "locations": [
+            "Davos, Switzerland"
+        ],
+        "countries": [
+            "Switzerland"
+        ],
+        "uid": "micronanoplasticsmnp04Jul2027_0"
+    },
+    {
+        "themes": [
             "materials/polymers"
         ],
         "regions": [
@@ -7763,6 +7684,25 @@
     },
     {
         "themes": [
+            "materials/polymers"
+        ],
+        "regions": [
+            "Western Europe"
+        ],
+        "title": "Mixed conducting & nonstoichiometric compounds",
+        "url": "https://engconf.org/conferences/materials-science-including-nanotechnology/mixed-conducting-and-nonstoichiometric-compounds-ix/",
+        "start_date": "08 Aug 2027",
+        "end_date": "13 Aug 2027",
+        "locations": [
+            "Hernstein, Austria"
+        ],
+        "countries": [
+            "Austria"
+        ],
+        "uid": "mixedconductingnonst08Aug2027_0"
+    },
+    {
+        "themes": [
             "analytical",
             "environment/fuels"
         ],
@@ -8000,6 +7940,27 @@
             "UK"
         ],
         "uid": "intlsymposiumonmacro05Sep2027_0"
+    },
+    {
+        "themes": [
+            "environment/fuels",
+            "process/engineering",
+            "synthesis"
+        ],
+        "regions": [
+            "Western Europe"
+        ],
+        "title": "Pyroliq 2027: Pyrolysis & liquefaction biomass & wastes",
+        "url": "https://engconf.org/conferences/chemical-engineering/pyroliq-iv-2027-pyrolosis-and-liquification-biomass-and-wastes/",
+        "start_date": "05 Sep 2027",
+        "end_date": "09 Sep 2027",
+        "locations": [
+            "Irsee, Germany"
+        ],
+        "countries": [
+            "Germany"
+        ],
+        "uid": "pyroliq2027pyrolysis05Sep2027_0"
     },
     {
         "themes": [
@@ -8499,6 +8460,30 @@
     },
     {
         "themes": [
+            "environment/fuels",
+            "materials/polymers",
+            "process/engineering"
+        ],
+        "regions": [
+            "Eastern USA"
+        ],
+        "title": "Intl Hydrogen Conference: Understanding hydrogen-materials interactions",
+        "url": "https://engconf.org/conferences/energy-technology/international-hydrogen-conference/",
+        "start_date": "03 Oct 2027",
+        "end_date": "07 Oct 2027",
+        "locations": [
+            "Whitefish, MT, USA"
+        ],
+        "countries": [
+            "USA"
+        ],
+        "US_state": [
+            "MT"
+        ],
+        "uid": "intlhydrogenconferen03Oct2027_0"
+    },
+    {
+        "themes": [
             "chem bio",
             "computational/data"
         ],
@@ -8581,6 +8566,29 @@
             "Netherlands"
         ],
         "uid": "innovationsinmilkpro12Oct2027_0"
+    },
+    {
+        "themes": [
+            "catalysis",
+            "chem bio",
+            "computational/data",
+            "process/engineering",
+            "synthesis"
+        ],
+        "regions": [
+            "North America"
+        ],
+        "title": "Enzyme Engineering Conference",
+        "url": "https://engconf.org/conferences/biotechnology/enzyme-engineering-xxix-bridging-fundamental-discovery-and-industrial-deployment/",
+        "start_date": "17 Oct 2027",
+        "end_date": "22 Oct 2027",
+        "locations": [
+            "Montreal, Canada"
+        ],
+        "countries": [
+            "Canada"
+        ],
+        "uid": "enzymeengineeringcon17Oct2027_0"
     },
     {
         "themes": [
@@ -9045,6 +9053,26 @@
             "WA"
         ],
         "uid": "americansocietyforma04Jun2028_0"
+    },
+    {
+        "themes": [
+            "materials/polymers",
+            "process/engineering"
+        ],
+        "regions": [
+            "Western Europe"
+        ],
+        "title": "Thermal & environmental barrier coatings",
+        "url": "https://engconf.org/conferences/materials-science-including-nanotechnology/thermal-and-environmental-barrier-coatings-viii/",
+        "start_date": "11 Jun 2028",
+        "end_date": "16 Jun 2028",
+        "locations": [
+            "Irsee, Germany"
+        ],
+        "countries": [
+            "Germany"
+        ],
+        "uid": "thermalenvironmental11Jun2028_0"
     },
     {
         "themes": [
