@@ -559,6 +559,26 @@
     },
     {
         "themes": [
+            "analytical",
+            "physical/phys org"
+        ],
+        "regions": [
+            "Wales"
+        ],
+        "title": "XPS Workshop: Introductory course to X-ray photoelectron spectroscopy",
+        "url": "https://www.eventsforce.net/cbs/frontend/reg/thome.csp?pageID=187521&eventID=762",
+        "start_date": "07 Dec 2026",
+        "end_date": "08 Dec 2026",
+        "locations": [
+            "Cardiff, Wales, UK"
+        ],
+        "countries": [
+            "UK"
+        ],
+        "uid": "xpsworkshopintroduct07Dec2026_0"
+    },
+    {
+        "themes": [
             "agrochemistry",
             "analytical",
             "automation",
@@ -2490,6 +2510,26 @@
     },
     {
         "themes": [
+            "careers",
+            "education"
+        ],
+        "regions": [
+            "UK"
+        ],
+        "title": "UK Technology Specialists' Network Conference",
+        "url": "https://itss.org.uk/uk-technology-specialists-network-conference-2027/",
+        "start_date": "23 Feb 2027",
+        "end_date": "24 Feb 2027",
+        "locations": [
+            "Chester, UK"
+        ],
+        "countries": [
+            "UK"
+        ],
+        "uid": "uktechnologyspeciali23Feb2027_0"
+    },
+    {
+        "themes": [
             "catalysis",
             "chem bio",
             "inorganic/nano",
@@ -3361,6 +3401,26 @@
             "CA"
         ],
         "uid": "organicprocessresear22Mar2027_0"
+    },
+    {
+        "themes": [
+            "catalysis",
+            "synthesis"
+        ],
+        "regions": [
+            "Eastern Europe"
+        ],
+        "title": "Anatolian Conference on Organic Chemistry ACOC",
+        "url": "https://anatolianorgchem.org/",
+        "start_date": "22 Mar 2027",
+        "end_date": "24 Mar 2027",
+        "locations": [
+            "Belek, Türkiye"
+        ],
+        "countries": [
+            "Türkiye"
+        ],
+        "uid": "anatolianconferenceo22Mar2027_0"
     },
     {
         "themes": [
@@ -6738,6 +6798,25 @@
     },
     {
         "themes": [
+            "computational/data"
+        ],
+        "regions": [
+            "UK"
+        ],
+        "title": "North of England NOE Chemoinformatics Meeting (formerly Sheffield Chemoinformatics)",
+        "url": "https://www.mgms.org/WordPress/tenth-north-of-england-chemoinformatics-meeting/",
+        "start_date": "12 Jul 2027",
+        "end_date": "14 Jul 2027",
+        "locations": [
+            "Manchester, UK"
+        ],
+        "countries": [
+            "UK"
+        ],
+        "uid": "northofenglandnoeche12Jul2027_0"
+    },
+    {
+        "themes": [
             "catalysis",
             "environment/fuels",
             "materials/polymers"
@@ -6798,6 +6877,28 @@
             "France"
         ],
         "uid": "materialstodayconfer18Jul2027_0"
+    },
+    {
+        "themes": [
+            "environment/fuels"
+        ],
+        "regions": [
+            "Eastern USA"
+        ],
+        "title": "Gordon Research Conference: Chemical Oceanography",
+        "url": "https://www.grc.org/chemical-oceanography-conference/2027/",
+        "start_date": "18 Jul 2027",
+        "end_date": "23 Jul 2027",
+        "locations": [
+            "Manchester, NH, USA"
+        ],
+        "countries": [
+            "USA"
+        ],
+        "US_state": [
+            "NH"
+        ],
+        "uid": "gordonresearchconfer18Jul2027_0"
     },
     {
         "themes": [
