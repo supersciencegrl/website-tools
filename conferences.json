@@ -1992,6 +1992,26 @@
     },
     {
         "themes": [
+            "automation",
+            "computational/data"
+        ],
+        "regions": [
+            "Western Europe"
+        ],
+        "title": "Mediterranean Winter School: Robotics & AI for chemical discovery",
+        "url": "https://aichemy.ac.uk/event/2027-mediterranean-winter-school-robotics-and-ai-for-chemical-discovery-malta/",
+        "start_date": "22 Feb 2027",
+        "end_date": "26 Feb 2027",
+        "locations": [
+            "Valletta, Malta"
+        ],
+        "countries": [
+            "Malta"
+        ],
+        "uid": "mediterraneanwinters22Feb2027_0"
+    },
+    {
+        "themes": [
             "analytical",
             "chem bio",
             "computational/data",
@@ -2234,6 +2254,46 @@
             "UK"
         ],
         "uid": "fromvisiontopractice02Mar2027_0"
+    },
+    {
+        "themes": [
+            "agrochemistry",
+            "analytical",
+            "automation",
+            "business",
+            "careers",
+            "catalysis",
+            "chem bio",
+            "computational/data",
+            "diversity",
+            "education",
+            "environment/fuels",
+            "formulation/particle science",
+            "history/philosophy",
+            "inorganic/nano",
+            "law/policy",
+            "materials/polymers",
+            "med chem",
+            "pharma industry",
+            "physical/phys org",
+            "process/engineering",
+            "safety",
+            "synthesis"
+        ],
+        "regions": [
+            "Online"
+        ],
+        "title": "#RSCPoster online poster symposium",
+        "url": "https://www.rsc.org/events/rsc-poster",
+        "start_date": "02 Mar 2027",
+        "end_date": "03 Mar 2027",
+        "locations": [
+            "Online"
+        ],
+        "countries": [
+            "Online"
+        ],
+        "uid": "rscposteronlineposte02Mar2027_0"
     },
     {
         "themes": [
