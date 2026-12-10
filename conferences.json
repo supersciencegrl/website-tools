@@ -64,26 +64,6 @@
     },
     {
         "themes": [
-            "analytical",
-            "physical/phys org"
-        ],
-        "regions": [
-            "Wales"
-        ],
-        "title": "XPS Workshop: Introductory course to X-ray photoelectron spectroscopy",
-        "url": "https://www.eventsforce.net/cbs/frontend/reg/thome.csp?pageID=187521&eventID=762",
-        "start_date": "07 Dec 2026",
-        "end_date": "08 Dec 2026",
-        "locations": [
-            "Cardiff, Wales, UK"
-        ],
-        "countries": [
-            "UK"
-        ],
-        "uid": "xpsworkshopintroduct07Dec2026_0"
-    },
-    {
-        "themes": [
             "agrochemistry",
             "analytical",
             "automation",
@@ -184,26 +164,6 @@
             "Germany"
         ],
         "uid": "biohackathongermany07Dec2026_0"
-    },
-    {
-        "themes": [
-            "analytical",
-            "environment/fuels"
-        ],
-        "regions": [
-            "UK"
-        ],
-        "title": "Joint SoBRA/RSC December 2026 Conference: Current Issues in Contaminated Land Risk Assessment",
-        "url": "https://www.rsc.org/events/find-an-event/joint-sobra-rsc-december-2026-conference-current-issues-in-contaminated-land-risk-assessment",
-        "start_date": "08 Dec 2026",
-        "end_date": null,
-        "locations": [
-            "London, UK"
-        ],
-        "countries": [
-            "UK"
-        ],
-        "uid": "jointsobrarscdecembe08Dec2026_0"
     },
     {
         "themes": [
@@ -7289,7 +7249,7 @@
         ],
         "title": "EFMC Synthetic & Medicinal Chemistry",
         "url": "https://www.efmc.info/cust_events.php?langue=english&cle_menus=1187970221",
-        "start_date": "31 Aug 2027",
+        "start_date": "30 Aug 2027",
         "end_date": "02 Sep 2027",
         "locations": [
             "Edinburgh, Scotland, UK"
@@ -7297,7 +7257,7 @@
         "countries": [
             "UK"
         ],
-        "uid": "efmcsyntheticmedicin31Aug2027_0"
+        "uid": "efmcsyntheticmedicin30Aug2027_0"
     },
     {
         "themes": [
