@@ -1,370 +1,6 @@
 [
     {
         "themes": [
-            "catalysis",
-            "chem bio",
-            "inorganic/nano",
-            "materials/polymers",
-            "synthesis"
-        ],
-        "regions": [
-            "Asia"
-        ],
-        "title": "Intl Conference on Catalysis & Fine Chemicals C&FC2026",
-        "url": "https://www.cfc2026.com/En/Default",
-        "start_date": "06 Dec 2026",
-        "end_date": "09 Dec 2026",
-        "locations": [
-            "Singapore, Singapore"
-        ],
-        "countries": [
-            "Singapore"
-        ],
-        "uid": "intlconferenceoncata06Dec2026_0"
-    },
-    {
-        "themes": [
-            "agrochemistry",
-            "analytical",
-            "automation",
-            "business",
-            "careers",
-            "catalysis",
-            "chem bio",
-            "computational/data",
-            "diversity",
-            "education",
-            "environment/fuels",
-            "formulation/particle science",
-            "history/philosophy",
-            "inorganic/nano",
-            "law/policy",
-            "materials/polymers",
-            "med chem",
-            "pharma industry",
-            "physical/phys org",
-            "process/engineering",
-            "safety",
-            "synthesis"
-        ],
-        "regions": [
-            "South America"
-        ],
-        "title": "Atlantic Basin Conference on Chemistry ABCChem",
-        "url": "https://abcchem.org/",
-        "start_date": "06 Dec 2026",
-        "end_date": "09 Dec 2026",
-        "locations": [
-            "Rio de Janeiro, Brazil"
-        ],
-        "countries": [
-            "Brazil"
-        ],
-        "uid": "atlanticbasinconfere06Dec2026_0"
-    },
-    {
-        "themes": [
-            "agrochemistry",
-            "analytical",
-            "automation",
-            "business",
-            "careers",
-            "catalysis",
-            "chem bio",
-            "computational/data",
-            "diversity",
-            "education",
-            "environment/fuels",
-            "formulation/particle science",
-            "history/philosophy",
-            "inorganic/nano",
-            "law/policy",
-            "materials/polymers",
-            "med chem",
-            "pharma industry",
-            "physical/phys org",
-            "process/engineering",
-            "safety",
-            "synthesis"
-        ],
-        "regions": [
-            "Asia"
-        ],
-        "title": "Singapore Intl Chemistry Conference SICC-13",
-        "url": "https://sicc13.com/",
-        "start_date": "07 Dec 2026",
-        "end_date": "11 Dec 2026",
-        "locations": [
-            "Singapore, Singapore"
-        ],
-        "countries": [
-            "Singapore"
-        ],
-        "uid": "singaporeintlchemist07Dec2026_0"
-    },
-    {
-        "themes": [
-            "materials/polymers"
-        ],
-        "regions": [
-            "Western Europe"
-        ],
-        "title": "Conference on Research & Innovations in Science & Technology of Materials CRISTMas",
-        "url": "https://cristmas.org/",
-        "start_date": "07 Dec 2026",
-        "end_date": "11 Dec 2026",
-        "locations": [
-            "Paris, France"
-        ],
-        "countries": [
-            "France"
-        ],
-        "uid": "conferenceonresearch07Dec2026_0"
-    },
-    {
-        "themes": [
-            "automation",
-            "physical/phys org"
-        ],
-        "regions": [
-            "Eastern USA"
-        ],
-        "title": "NIST Volume Metrology Seminar",
-        "url": "https://www.nist.gov/news-events/events/2026/12/nist-owm-volume-metrology-seminar-class-2065-december-2026",
-        "start_date": "07 Dec 2026",
-        "end_date": "11 Dec 2026",
-        "locations": [
-            "Gaithersburg, MD, USA"
-        ],
-        "countries": [
-            "USA"
-        ],
-        "US_state": [
-            "MD"
-        ],
-        "uid": "nistvolumemetrologys07Dec2026_0"
-    },
-    {
-        "themes": [
-            "automation",
-            "chem bio",
-            "computational/data"
-        ],
-        "regions": [
-            "Western Europe"
-        ],
-        "title": "BioHackathon Germany",
-        "url": "https://www.denbi.de/de-nbi-events/2051-5th-biohackathon-germany",
-        "start_date": "07 Dec 2026",
-        "end_date": "11 Dec 2026",
-        "locations": [
-            "Göttingen, Germany"
-        ],
-        "countries": [
-            "Germany"
-        ],
-        "uid": "biohackathongermany07Dec2026_0"
-    },
-    {
-        "themes": [
-            "catalysis",
-            "environment/fuels",
-            "inorganic/nano",
-            "materials/polymers",
-            "process/engineering",
-            "synthesis"
-        ],
-        "regions": [
-            "UK"
-        ],
-        "title": "Annual chemical feedstocks for sustainable industry conference",
-        "url": "https://www.rsc.org/events/find-an-event/4th-annual-chemical-feedstocks-for-sustainable-industry-conference-2026",
-        "start_date": "08 Dec 2026",
-        "end_date": "09 Dec 2026",
-        "locations": [
-            "London, UK"
-        ],
-        "countries": [
-            "UK"
-        ],
-        "uid": "annualchemicalfeedst08Dec2026_0"
-    },
-    {
-        "themes": [
-            "business",
-            "computational/data",
-            "med chem",
-            "pharma industry"
-        ],
-        "regions": [
-            "Asia"
-        ],
-        "title": "World Novel Drug Discovery Summit",
-        "url": "https://worlddrug-discovery-kr.com/",
-        "start_date": "08 Dec 2026",
-        "end_date": "10 Dec 2026",
-        "locations": [
-            "Incheon, S Korea"
-        ],
-        "countries": [
-            "S Korea"
-        ],
-        "uid": "worldnoveldrugdiscov08Dec2026_0"
-    },
-    {
-        "themes": [
-            "chem bio",
-            "pharma industry"
-        ],
-        "regions": [
-            "UK"
-        ],
-        "title": "Pharmacology 2026",
-        "url": "https://www.miceconciergeme.com/pharmacology-2026/",
-        "start_date": "08 Dec 2026",
-        "end_date": "10 Dec 2026",
-        "locations": [
-            "Manchester, UK"
-        ],
-        "countries": [
-            "UK"
-        ],
-        "uid": "pharmacology202608Dec2026_0"
-    },
-    {
-        "themes": [
-            "formulation/particle science",
-            "med chem",
-            "pharma industry"
-        ],
-        "regions": [
-            "Eastern USA"
-        ],
-        "title": "Oligonucleotide-based therapeutics summit",
-        "url": "https://oligonucleotide-based-therapeutics.com/",
-        "start_date": "08 Dec 2026",
-        "end_date": "10 Dec 2026",
-        "locations": [
-            "Boston, MA, USA"
-        ],
-        "countries": [
-            "USA"
-        ],
-        "US_state": [
-            "MA"
-        ],
-        "uid": "oligonucleotidebased08Dec2026_0"
-    },
-    {
-        "themes": [
-            "chem bio",
-            "computational/data"
-        ],
-        "regions": [
-            "Western USA"
-        ],
-        "title": "RNA at the bench & bedside",
-        "url": "https://natureconferences.streamgo.live/rna-at-the-bench-and-bedside-v/lobby",
-        "start_date": "08 Dec 2026",
-        "end_date": "10 Dec 2026",
-        "locations": [
-            "La Jolla, CA, USA"
-        ],
-        "countries": [
-            "USA"
-        ],
-        "US_state": [
-            "CA"
-        ],
-        "uid": "rnaatthebenchbedside08Dec2026_0"
-    },
-    {
-        "themes": [
-            "computational/data"
-        ],
-        "regions": [
-            "Online"
-        ],
-        "title": "NFDI4Chem Consortium Meeting",
-        "url": "https://nfdi4chem.de/event/consortium-meeting-7-5",
-        "start_date": "09 Dec 2026",
-        "end_date": null,
-        "locations": [
-            "Online"
-        ],
-        "countries": [
-            "Online"
-        ],
-        "uid": "nfdi4chemconsortiumm09Dec2026_0"
-    },
-    {
-        "themes": [
-            "analytical",
-            "physical/phys org"
-        ],
-        "regions": [
-            "UK"
-        ],
-        "title": "Joint NMR Discussion Group/British Radio Spectroscopy Group NMRDG/BRSG Winter Meetings",
-        "url": "https://www.rsc.org/events/find-an-event/joint-nmrdg-iop-brsg-winter-meeting-2026",
-        "start_date": "10 Dec 2026",
-        "end_date": "11 Dec 2026",
-        "locations": [
-            "London, UK"
-        ],
-        "countries": [
-            "UK"
-        ],
-        "uid": "jointnmrdiscussiongr10Dec2026_0"
-    },
-    {
-        "themes": [
-            "catalysis",
-            "chem bio",
-            "materials/polymers",
-            "med chem",
-            "process/engineering",
-            "synthesis"
-        ],
-        "regions": [
-            "UK"
-        ],
-        "title": "RSC Organic Chemistry Community Scottish Regional Meeting",
-        "url": "https://www.rsc.org/events/find-an-event/royal-society-of-chemistry-organic-chemistry-community-scottish-regional-meeting-2026",
-        "start_date": "11 Dec 2026",
-        "end_date": null,
-        "locations": [
-            "Glasgow, Scotland, UK"
-        ],
-        "countries": [
-            "UK"
-        ],
-        "uid": "rscorganicchemistryc11Dec2026_0"
-    },
-    {
-        "themes": [
-            "catalysis",
-            "chem bio",
-            "materials/polymers",
-            "synthesis"
-        ],
-        "regions": [
-            "Western Europe"
-        ],
-        "title": "Recent Advances in Synthesis & Chemical Biology (contact Pat Guiry)",
-        "url": "",
-        "start_date": "11 Dec 2026",
-        "end_date": null,
-        "locations": [
-            "Dublin, Ireland"
-        ],
-        "countries": [
-            "Ireland"
-        ],
-        "uid": "recentadvancesinsynt11Dec2026_0"
-    },
-    {
-        "themes": [
             "chem bio",
             "pharma industry"
         ],
@@ -985,6 +621,48 @@
             "UK"
         ],
         "uid": "xmasxraysourceuserme13Jan2027_0"
+    },
+    {
+        "themes": [
+            "chem bio",
+            "formulation/particle science",
+            "materials/polymers",
+            "pharma industry"
+        ],
+        "regions": [
+            "UK"
+        ],
+        "title": "RSC Biomaterials Chemistry Group Annual Meeting",
+        "url": "https://www.rsc.org/events/find-an-event/rsc-biomaterials-chemistry-group-2027-annual-meeting",
+        "start_date": "13 Jan 2027",
+        "end_date": "15 Jan 2027",
+        "locations": [
+            "London, UK"
+        ],
+        "countries": [
+            "UK"
+        ],
+        "uid": "rscbiomaterialschemi13Jan2027_0"
+    },
+    {
+        "themes": [
+            "computational/data",
+            "synthesis"
+        ],
+        "regions": [
+            "Online"
+        ],
+        "title": "Intl Mini-Symposium on Molecular Machine Learning",
+        "url": "https://uni-ms.zoom.us/webinar/register/WN_QPsMk7FTT1Cj_n9x8nqbCw#/registration",
+        "start_date": "14 Jan 2027",
+        "end_date": null,
+        "locations": [
+            "Online"
+        ],
+        "countries": [
+            "Online"
+        ],
+        "uid": "intlminisymposiumonm14Jan2027_0"
     },
     {
         "themes": [
@@ -1820,6 +1498,27 @@
             "CA"
         ],
         "uid": "gordonresearchconfer14Feb2027_0"
+    },
+    {
+        "themes": [
+            "careers",
+            "diversity"
+        ],
+        "regions": [
+            "Global",
+            "Online"
+        ],
+        "title": "IUPAC Global Women's Breakfast",
+        "url": "https://iupac.org/event/gwb2027/",
+        "start_date": "16 Feb 2027",
+        "end_date": null,
+        "locations": [
+            "Global"
+        ],
+        "countries": [
+            "Global"
+        ],
+        "uid": "iupacglobalwomensbre16Feb2027_0"
     },
     {
         "themes": [
@@ -2727,6 +2426,28 @@
             "UK"
         ],
         "uid": "earlydiscoveryfornex17Mar2027_0"
+    },
+    {
+        "themes": [
+            "catalysis",
+            "environment/fuels",
+            "inorganic/nano",
+            "materials/polymers"
+        ],
+        "regions": [
+            "UK"
+        ],
+        "title": "Green Ammonia NH3 Workshop",
+        "url": "https://www.eventbrite.co.uk/e/green-ammonia-workshop-tickets-2005962145777",
+        "start_date": "17 Mar 2027",
+        "end_date": null,
+        "locations": [
+            "Harwell, UK"
+        ],
+        "countries": [
+            "UK"
+        ],
+        "uid": "greenammonianh3works17Mar2027_0"
     },
     {
         "themes": [
@@ -4107,6 +3828,27 @@
         "regions": [
             "UK"
         ],
+        "title": "RSC Chemical Biology Symposium",
+        "url": "https://www.rsc.org/events/find-an-event/chemical-biology-symposium-202",
+        "start_date": "10 May 2027",
+        "end_date": null,
+        "locations": [
+            "London, UK"
+        ],
+        "countries": [
+            "UK"
+        ],
+        "uid": "rscchemicalbiologysy10May2027_0"
+    },
+    {
+        "themes": [
+            "chem bio",
+            "med chem",
+            "pharma industry"
+        ],
+        "regions": [
+            "UK"
+        ],
         "title": "Kinase 2027: Symposium on Kinase Modulators",
         "url": "https://www.soci.org/events/fine-chemicals-group/2027/kinase-2027-12th-sci-rsc-symposium-on-kinase-modulators",
         "start_date": "10 May 2027",
@@ -4316,6 +4058,27 @@
             "Spain"
         ],
         "uid": "gordonresearchconfer16May2027_0"
+    },
+    {
+        "themes": [
+            "chem bio",
+            "med chem",
+            "pharma industry"
+        ],
+        "regions": [
+            "UK"
+        ],
+        "title": "RSC Nucleic Acids Industry Symposium",
+        "url": "https://www.rsc.org/events/find-an-event/rsc-nucleic-acids-industry-day",
+        "start_date": "17 May 2027",
+        "end_date": null,
+        "locations": [
+            "London, UK"
+        ],
+        "countries": [
+            "UK"
+        ],
+        "uid": "rscnucleicacidsindus17May2027_0"
     },
     {
         "themes": [
@@ -5580,6 +5343,30 @@
             "Italy"
         ],
         "uid": "europeansymposiumono27Jun2027_0"
+    },
+    {
+        "themes": [
+            "catalysis",
+            "chem bio",
+            "environment/fuels",
+            "inorganic/nano",
+            "materials/polymers",
+            "med chem"
+        ],
+        "regions": [
+            "Western Europe"
+        ],
+        "title": "European Conference on Organometallic Chemistry EuCOMC",
+        "url": "https://www.eucomc27.it/",
+        "start_date": "27 Jun 2027",
+        "end_date": "01 Jul 2027",
+        "locations": [
+            "Perugia, Italy"
+        ],
+        "countries": [
+            "Italy"
+        ],
+        "uid": "europeanconferenceon27Jun2027_0"
     },
     {
         "themes": [
