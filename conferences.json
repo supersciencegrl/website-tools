@@ -24,48 +24,6 @@
     },
     {
         "themes": [
-            "catalysis",
-            "inorganic/nano",
-            "materials/polymers"
-        ],
-        "regions": [
-            "UK"
-        ],
-        "title": "RSC Materials chemistry poster symposium",
-        "url": "https://www.rsc.org/events/find-an-event/materials-chemistry-poster-symposium",
-        "start_date": "14 Dec 2026",
-        "end_date": null,
-        "locations": [
-            "London, UK"
-        ],
-        "countries": [
-            "UK"
-        ],
-        "uid": "rscmaterialschemistr14Dec2026_0"
-    },
-    {
-        "themes": [
-            "chem bio",
-            "med chem",
-            "pharma industry"
-        ],
-        "regions": [
-            "Western Europe"
-        ],
-        "title": "SRC & KVCV MedChem 2026",
-        "url": "https://www.medchem.be/",
-        "start_date": "14 Dec 2026",
-        "end_date": null,
-        "locations": [
-            "Brussels, Belgium"
-        ],
-        "countries": [
-            "Belgium"
-        ],
-        "uid": "srckvcvmedchem202614Dec2026_0"
-    },
-    {
-        "themes": [
             "automation",
             "computational/data"
         ],
@@ -1243,6 +1201,27 @@
             "Online"
         ],
         "uid": "foundationsofprocess02Feb2027_0"
+    },
+    {
+        "themes": [
+            "business",
+            "environment/fuels",
+            "law/policy"
+        ],
+        "regions": [
+            "UK"
+        ],
+        "title": "PFAS Alternatives Showcase: Advancing the development of alternatives through innovation, collaboration, & knowledge sharing",
+        "url": "https://www.rsc.org/events/find-an-event/pfas-alternatives-showcase-advancing-the-development-of-alternatives-through-innovation,-collabora",
+        "start_date": "03 Feb 2027",
+        "end_date": null,
+        "locations": [
+            "London, UK"
+        ],
+        "countries": [
+            "UK"
+        ],
+        "uid": "pfasalternativesshow03Feb2027_0"
     },
     {
         "themes": [
