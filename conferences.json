@@ -24,67 +24,6 @@
     },
     {
         "themes": [
-            "automation",
-            "computational/data"
-        ],
-        "regions": [
-            "Asia"
-        ],
-        "title": "ArabLab Live",
-        "url": "https://www.terrapinn.com/exhibition/arablab-live/",
-        "start_date": "14 Dec 2026",
-        "end_date": "15 Dec 2026",
-        "locations": [
-            "Dubai, UAE"
-        ],
-        "countries": [
-            "UAE"
-        ],
-        "uid": "arablablive14Dec2026_0"
-    },
-    {
-        "themes": [
-            "chem bio",
-            "computational/data",
-            "materials/polymers",
-            "physical/phys org"
-        ],
-        "regions": [
-            "London"
-        ],
-        "title": "Celebration of the Thomas Young Centre (materials, theory & experiment)",
-        "url": "https://thomasyoungcentre.org/event/tyc20-celebration-of-the-thomas-young-centre-at-20/",
-        "start_date": "14 Dec 2026",
-        "end_date": "15 Dec 2026",
-        "locations": [
-            "London, UK"
-        ],
-        "countries": [
-            "UK"
-        ],
-        "uid": "celebrationofthethom14Dec2026_0"
-    },
-    {
-        "themes": [
-            "analytical"
-        ],
-        "regions": [
-            "Online"
-        ],
-        "title": "Introduction to mass spectrometry MS (training course)",
-        "url": "https://www.bmss.org.uk/meetings/introduction-to-ms-course-december-2026/",
-        "start_date": "14 Dec 2026",
-        "end_date": "15 Dec 2026",
-        "locations": [
-            "Online"
-        ],
-        "countries": [
-            "Online"
-        ],
-        "uid": "introductiontomasssp14Dec2026_0"
-    },
-    {
-        "themes": [
             "analytical",
             "computational/data",
             "materials/polymers",
@@ -124,26 +63,6 @@
             "Finland"
         ],
         "uid": "winterschoolintheore14Dec2026_0"
-    },
-    {
-        "themes": [
-            "careers",
-            "computational/data"
-        ],
-        "regions": [
-            "Online"
-        ],
-        "title": "Publishing chemical data: Meet the repositories",
-        "url": "https://nfdi4chem.de/event/meet-the-repositories/",
-        "start_date": "15 Dec 2026",
-        "end_date": null,
-        "locations": [
-            "Online"
-        ],
-        "countries": [
-            "Online"
-        ],
-        "uid": "publishingchemicalda15Dec2026_0"
     },
     {
         "themes": [
@@ -2470,6 +2389,26 @@
             "CA"
         ],
         "uid": "chemicaldevelopments17Mar2027_0"
+    },
+    {
+        "themes": [
+            "business",
+            "chem bio"
+        ],
+        "regions": [
+            "Northern Europe"
+        ],
+        "title": "Bioscience: Groundbreaking research & diagnostics (partnering)",
+        "url": "https://nmevents.se/bioscience-gothenburg/",
+        "start_date": "18 Mar 2027",
+        "end_date": null,
+        "locations": [
+            "Gothenburg, Sweden"
+        ],
+        "countries": [
+            "Sweden"
+        ],
+        "uid": "biosciencegroundbrea18Mar2027_0"
     },
     {
         "themes": [
