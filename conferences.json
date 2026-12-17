@@ -1,29 +1,6 @@
 [
     {
         "themes": [
-            "chem bio",
-            "pharma industry"
-        ],
-        "regions": [
-            "Western USA"
-        ],
-        "title": "Antibody engineering & therapeutics US",
-        "url": "https://informaconnect.com/antibody-engineering-therapeutics/",
-        "start_date": "13 Dec 2026",
-        "end_date": "16 Dec 2026",
-        "locations": [
-            "San Diego, CA, USA"
-        ],
-        "countries": [
-            "USA"
-        ],
-        "US_state": [
-            "CA"
-        ],
-        "uid": "antibodyengineeringt13Dec2026_0"
-    },
-    {
-        "themes": [
             "analytical",
             "computational/data",
             "materials/polymers",
@@ -150,49 +127,6 @@
             "India"
         ],
         "uid": "conferenceonadvances15Dec2026_0"
-    },
-    {
-        "themes": [
-            "chem bio",
-            "computational/data",
-            "environment/fuels",
-            "med chem",
-            "pharma industry"
-        ],
-        "regions": [
-            "Wales"
-        ],
-        "title": "RSC Protein & Peptide Science Group PPSG interdisciplinary meeting: Challenges in peptide & protein science",
-        "url": "https://www.rsc.org/events/find-an-event/ppsg-interdisciplinary-meeting",
-        "start_date": "16 Dec 2026",
-        "end_date": null,
-        "locations": [
-            "Cardiff, Wales, UK"
-        ],
-        "countries": [
-            "UK"
-        ],
-        "uid": "rscproteinpeptidesci16Dec2026_0"
-    },
-    {
-        "themes": [
-            "analytical",
-            "environment/fuels"
-        ],
-        "regions": [
-            "UK"
-        ],
-        "title": "Air quality in the 21st century",
-        "url": "https://www.rsc.org/events/find-an-event/air-quality-in-the-21st-century",
-        "start_date": "16 Dec 2026",
-        "end_date": null,
-        "locations": [
-            "London, UK"
-        ],
-        "countries": [
-            "UK"
-        ],
-        "uid": "airqualityinthe21stc16Dec2026_0"
     },
     {
         "themes": [
@@ -1645,7 +1579,7 @@
             "Online"
         ],
         "title": "Quantum Computing in Chemistry",
-        "url": "https://registrations.hg3conferences.co.uk/hg3/frontend/reg/thome.csp?pageID=148219&eventID=363&traceRedir=2",
+        "url": "https://registrations.hg3conferences.co.uk/hg3/frontend/reg/thome.csp?pageID=148219&ef_sel_menu=2770&eventID=363",
         "start_date": "25 Feb 2027",
         "end_date": null,
         "locations": [
@@ -3706,7 +3640,7 @@
             "UK"
         ],
         "title": "RSC Heterocyclic & Synthesis Group \"Grasmere\" Lakeland Symposium",
-        "url": "",
+        "url": "https://www.rsc.org/events/find-an-event/27th-lakeland-symposium-(grasmere)-2027",
         "start_date": "09 May 2027",
         "end_date": "13 May 2027",
         "locations": [
