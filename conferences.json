@@ -1,112 +1,6 @@
 [
     {
         "themes": [
-            "analytical",
-            "computational/data",
-            "materials/polymers",
-            "physical/phys org"
-        ],
-        "regions": [
-            "Western Europe"
-        ],
-        "title": "Intl Conference on Molecular Electronics ElecMol",
-        "url": "https://elecmol26.sciencesconf.org/",
-        "start_date": "14 Dec 2026",
-        "end_date": "17 Dec 2026",
-        "locations": [
-            "Paris, France"
-        ],
-        "countries": [
-            "France"
-        ],
-        "uid": "intlconferenceonmole14Dec2026_0"
-    },
-    {
-        "themes": [
-            "computational/data",
-            "physical/phys org"
-        ],
-        "regions": [
-            "Northern Europe"
-        ],
-        "title": "Winter school in theoretical chemistry: Reaction paths & transition states",
-        "url": "http://www.chem.helsinki.fi/ws2026.html",
-        "start_date": "14 Dec 2026",
-        "end_date": "17 Dec 2026",
-        "locations": [
-            "Helsinki, Finland"
-        ],
-        "countries": [
-            "Finland"
-        ],
-        "uid": "winterschoolintheore14Dec2026_0"
-    },
-    {
-        "themes": [
-            "analytical",
-            "chem bio",
-            "computational/data"
-        ],
-        "regions": [
-            "Southern USA",
-            "Western Europe",
-            "Asia",
-            "UK",
-            "Online"
-        ],
-        "title": "Machine Learning for Microscopy Hackathon",
-        "url": "https://kaliningroup.github.io/mic_hackathon_3/",
-        "start_date": "15 Dec 2026",
-        "end_date": "17 Dec 2026",
-        "locations": [
-            "Manchester, UK",
-            "Berlin, Germany",
-            "Stuttgart, Germany",
-            "Genoa, Italy",
-            "Suwon, S Korea",
-            "Kanazawa, Japan",
-            "Raleigh, NC, USA",
-            "Knoxville, TN, USA",
-            "Online"
-        ],
-        "countries": [
-            "Manchester, UK",
-            "Berlin, Germany",
-            "Stuttgart, Germany",
-            "Genoa, Italy",
-            "Suwon, S Korea",
-            "Kanazawa, Japan",
-            "Raleigh, NC, USA",
-            "Knoxville, TN, USA",
-            "Online"
-        ],
-        "uid": "machinelearningformi15Dec2026_0"
-    },
-    {
-        "themes": [
-            "analytical",
-            "chem bio",
-            "formulation/particle science",
-            "materials/polymers",
-            "physical/phys org"
-        ],
-        "regions": [
-            "UK"
-        ],
-        "title": "Solid State Chemistry Group SSCG Christmas Meeting",
-        "url": "https://sscg.uk/2026-sscg-christmas-meeting",
-        "start_date": "15 Dec 2026",
-        "end_date": "17 Dec 2026",
-        "locations": [
-            "Oxford, UK"
-        ],
-        "countries": [
-            "UK"
-        ],
-        "uid": "solidstatechemistryg15Dec2026_0"
-    },
-    {
-        "themes": [
             "catalysis",
             "computational/data",
             "environment/fuels",
@@ -127,29 +21,6 @@
             "India"
         ],
         "uid": "conferenceonadvances15Dec2026_0"
-    },
-    {
-        "themes": [
-            "automation",
-            "chem bio",
-            "computational/data",
-            "environment/fuels",
-            "process/engineering"
-        ],
-        "regions": [
-            "Wales"
-        ],
-        "title": "Challenges in Peptide & Protein Science CPPS meeting",
-        "url": "https://www.rsc.org/events/find-an-event/ppsg-interdisciplinary-meeting",
-        "start_date": "16 Dec 2026",
-        "end_date": "17 Dec 2026",
-        "locations": [
-            "Cardiff, Wales, UK"
-        ],
-        "countries": [
-            "UK"
-        ],
-        "uid": "challengesinpeptidep16Dec2026_0"
     },
     {
         "themes": [
@@ -542,6 +413,28 @@
     },
     {
         "themes": [
+            "catalysis",
+            "environment/fuels",
+            "inorganic/nano",
+            "materials/polymers"
+        ],
+        "regions": [
+            "UK"
+        ],
+        "title": "DualFlow workshop (energy conversion & storage)",
+        "url": "https://link.webropolsurveys.com/Participation/Public/73748a16-b3c2-4358-97a5-411cbd934826?displayId=Fin3797041",
+        "start_date": "18 Jan 2027",
+        "end_date": "19 Jan 2027",
+        "locations": [
+            "London, UK"
+        ],
+        "countries": [
+            "UK"
+        ],
+        "uid": "dualflowworkshopener18Jan2027_0"
+    },
+    {
+        "themes": [
             "business",
             "computational/data",
             "law/policy",
@@ -879,6 +772,25 @@
             "MD"
         ],
         "uid": "nistfundamentalsofme25Jan2027_0"
+    },
+    {
+        "themes": [
+            "computational/data"
+        ],
+        "regions": [
+            "Online"
+        ],
+        "title": "Virtual Winter School on Computational Chemistry",
+        "url": "https://winterschool.cc/",
+        "start_date": "25 Jan 2027",
+        "end_date": "29 Jan 2027",
+        "locations": [
+            "Online"
+        ],
+        "countries": [
+            "Online"
+        ],
+        "uid": "virtualwinterschoolo25Jan2027_0"
     },
     {
         "themes": [
@@ -1354,6 +1266,65 @@
     },
     {
         "themes": [
+            "computational/data",
+            "law/policy"
+        ],
+        "regions": [
+            "Online"
+        ],
+        "title": "Share with confidence: Rights & licensing in chemical research",
+        "url": "https://nfdi4chem.de/event/share-with-confidence/",
+        "start_date": "16 Feb 2027",
+        "end_date": "17 Feb 2027",
+        "locations": [
+            "Online"
+        ],
+        "countries": [
+            "Online"
+        ],
+        "uid": "sharewithconfidencer16Feb2027_0"
+    },
+    {
+        "themes": [
+            "analytical",
+            "computational/data"
+        ],
+        "regions": [
+            "UK"
+        ],
+        "title": "LabRat Hackathon: Remote sensing & data logging made easy",
+        "url": "https://aichemy.ac.uk/event/the-labrat-hackathon-remote-sensing-and-datalogging-made-easy/",
+        "start_date": "17 Feb 2027",
+        "end_date": null,
+        "locations": [
+            "London, UK"
+        ],
+        "countries": [
+            "UK"
+        ],
+        "uid": "labrathackathonremot17Feb2027_0"
+    },
+    {
+        "themes": [
+            "computational/data"
+        ],
+        "regions": [
+            "Online"
+        ],
+        "title": "Chemotion ELN Introductory Hands-on Workshop",
+        "url": "https://nfdi4chem.de/event/chemotion-eln-hands-on-workshop-online-open/",
+        "start_date": "19 Feb 2027",
+        "end_date": null,
+        "locations": [
+            "Online"
+        ],
+        "countries": [
+            "Online"
+        ],
+        "uid": "chemotionelnintroduc19Feb2027_0"
+    },
+    {
+        "themes": [
             "chem bio",
             "pharma industry"
         ],
@@ -1461,6 +1432,27 @@
     },
     {
         "themes": [
+            "catalysis",
+            "computational/data",
+            "inorganic/nano"
+        ],
+        "regions": [
+            "Western Europe"
+        ],
+        "title": "Koordinationschemitreffen KCT",
+        "url": "https://www.bcp.fu-berlin.de/en/chemie/chemie/forschung/InorgChem/agsarkar/Veranstaltungen/KCT-2027/index.html",
+        "start_date": "22 Feb 2027",
+        "end_date": "24 Feb 2027",
+        "locations": [
+            "Berlin, Germany"
+        ],
+        "countries": [
+            "Germany"
+        ],
+        "uid": "koordinationschemitr22Feb2027_0"
+    },
+    {
+        "themes": [
             "chem bio",
             "computational/data",
             "med chem",
@@ -1543,6 +1535,49 @@
             "UK"
         ],
         "uid": "uktechnologyspeciali23Feb2027_0"
+    },
+    {
+        "themes": [
+            "chem bio",
+            "formulation/particle science",
+            "pharma industry",
+            "synthesis"
+        ],
+        "regions": [
+            "Western Europe"
+        ],
+        "title": "Oligos & Peptides Confex OPX",
+        "url": "https://eventslist.co.uk/dublin/events/opx-oligos-and-peptides-confex-2027-biopharma-access-pass-2027-02-24",
+        "start_date": "24 Feb 2027",
+        "end_date": "25 Feb 2027",
+        "locations": [
+            "Dublin, Ireland"
+        ],
+        "countries": [
+            "Ireland"
+        ],
+        "uid": "oligospeptidesconfex24Feb2027_0"
+    },
+    {
+        "themes": [
+            "chem bio",
+            "formulation/particle science",
+            "pharma industry"
+        ],
+        "regions": [
+            "Western Europe"
+        ],
+        "title": "Biologics World Ireland",
+        "url": "https://eventslist.co.uk/dublin/events/biologics-world-ireland-2027-bioie-biopharma-big-pharma-2027-02-24",
+        "start_date": "24 Feb 2027",
+        "end_date": "25 Feb 2027",
+        "locations": [
+            "Dublin, Ireland"
+        ],
+        "countries": [
+            "Ireland"
+        ],
+        "uid": "biologicsworldirelan24Feb2027_0"
     },
     {
         "themes": [
@@ -3100,6 +3135,27 @@
     {
         "themes": [
             "analytical",
+            "chem bio",
+            "computational/data"
+        ],
+        "regions": [
+            "Africa"
+        ],
+        "title": "AI in Action (microscopy data)",
+        "url": "https://ai4mic.github.io/",
+        "start_date": "13 Apr 2027",
+        "end_date": "15 Apr 2027",
+        "locations": [
+            "Cape Town, South Africa"
+        ],
+        "countries": [
+            "South Africa"
+        ],
+        "uid": "aiinactionmicroscopy13Apr2027_0"
+    },
+    {
+        "themes": [
+            "analytical",
             "process/engineering",
             "synthesis"
         ],
@@ -4054,6 +4110,25 @@
             "China"
         ],
         "uid": "publiccommunicationo24May2027_0"
+    },
+    {
+        "themes": [
+            "computational/data"
+        ],
+        "regions": [
+            "Western Europe"
+        ],
+        "title": "Intl Workshop on Open Molecular Informatics IWOMI",
+        "url": "https://www.iwomi.net/",
+        "start_date": "24 May 2027",
+        "end_date": "28 May 2027",
+        "locations": [
+            "Missiano, Italy"
+        ],
+        "countries": [
+            "Italy"
+        ],
+        "uid": "intlworkshoponopenmo24May2027_0"
     },
     {
         "themes": [
@@ -6744,6 +6819,28 @@
             "NH"
         ],
         "uid": "gordonresearchconfer15Aug2027_0"
+    },
+    {
+        "themes": [
+            "automation",
+            "catalysis",
+            "computational/data",
+            "materials/polymers"
+        ],
+        "regions": [
+            "North America"
+        ],
+        "title": "Accelerate Conference (AI for science)",
+        "url": "https://www.accelerate27.org/",
+        "start_date": "16 Aug 2027",
+        "end_date": "19 Aug 2027",
+        "locations": [
+            "Toronto, Canada"
+        ],
+        "countries": [
+            "Canada"
+        ],
+        "uid": "accelerateconference16Aug2027_0"
     },
     {
         "themes": [
