@@ -2,29 +2,6 @@
     {
         "themes": [
             "catalysis",
-            "computational/data",
-            "environment/fuels",
-            "materials/polymers",
-            "process/engineering"
-        ],
-        "regions": [
-            "Asia"
-        ],
-        "title": "Conference on Advances in Catalysis for Energy & Environment CACEE",
-        "url": "https://www.cacee.org/",
-        "start_date": "15 Dec 2026",
-        "end_date": "18 Dec 2026",
-        "locations": [
-            "Mumbai, India"
-        ],
-        "countries": [
-            "India"
-        ],
-        "uid": "conferenceonadvances15Dec2026_0"
-    },
-    {
-        "themes": [
-            "catalysis",
             "materials/polymers",
             "synthesis"
         ],
@@ -42,6 +19,26 @@
             "UK"
         ],
         "uid": "macrocyclicsupramole21Dec2026_0"
+    },
+    {
+        "themes": [
+            "computational/data",
+            "physical/phys org"
+        ],
+        "regions": [
+            "Western Europe"
+        ],
+        "title": "Molecular Simulations MOLSIM (PhD student/postdoc workshop)",
+        "url": "https://www.cecam.org/workshop-details/molsim-2027-1542",
+        "start_date": "04 Jan 2027",
+        "end_date": "15 Jan 2027",
+        "locations": [
+            "Amsterdam, Netherlands"
+        ],
+        "countries": [
+            "Netherlands"
+        ],
+        "uid": "molecularsimulations04Jan2027_0"
     },
     {
         "themes": [
@@ -108,6 +105,30 @@
     },
     {
         "themes": [
+            "catalysis",
+            "chem bio",
+            "environment/fuels",
+            "inorganic/nano",
+            "materials/polymers",
+            "synthesis"
+        ],
+        "regions": [
+            "Northern England"
+        ],
+        "title": "UK Catalysis Conference",
+        "url": "https://www.ukcatalysisconference.co.uk/",
+        "start_date": "06 Jan 2027",
+        "end_date": "08 Jan 2027",
+        "locations": [
+            "Loughborough, UK"
+        ],
+        "countries": [
+            "UK"
+        ],
+        "uid": "ukcatalysisconferenc06Jan2027_0"
+    },
+    {
+        "themes": [
             "chem bio",
             "computational/data",
             "med chem",
@@ -127,30 +148,6 @@
             "UK"
         ],
         "uid": "rscbmcsbiologicalmed07Jan2027_0"
-    },
-    {
-        "themes": [
-            "catalysis",
-            "chem bio",
-            "environment/fuels",
-            "inorganic/nano",
-            "materials/polymers",
-            "synthesis"
-        ],
-        "regions": [
-            "Northern England"
-        ],
-        "title": "UK Catalysis Conference",
-        "url": "https://www.ukcatalysisconference.co.uk/",
-        "start_date": "07 Jan 2027",
-        "end_date": "09 Jan 2027",
-        "locations": [
-            "Loughborough, UK"
-        ],
-        "countries": [
-            "UK"
-        ],
-        "uid": "ukcatalysisconferenc07Jan2027_0"
     },
     {
         "themes": [
@@ -264,6 +261,70 @@
     },
     {
         "themes": [
+            "chem bio",
+            "computational/data",
+            "physical/phys org"
+        ],
+        "regions": [
+            "Western Europe"
+        ],
+        "title": "Theory & simulation of biomolecular phase separation & aggregation",
+        "url": "https://www.cecam.org/workshop-details/theory-and-simulation-of-biomolecular-phase-separation-and-aggregation-1272",
+        "start_date": "11 Jan 2027",
+        "end_date": "14 Jan 2027",
+        "locations": [
+            "Zurich, Switzerland"
+        ],
+        "countries": [
+            "Switzerland"
+        ],
+        "uid": "theorysimulationofbi11Jan2027_0"
+    },
+    {
+        "themes": [
+            "chem bio",
+            "computational/data",
+            "physical/phys org"
+        ],
+        "regions": [
+            "Asia"
+        ],
+        "title": "Stochastic dynamics in natural & artificial systems",
+        "url": "https://www.cecam.org/workshop-details/stochastic-dynamics-in-natural-and-artificial-systems-1428",
+        "start_date": "11 Jan 2027",
+        "end_date": "14 Jan 2027",
+        "locations": [
+            "Tel Aviv, Israel"
+        ],
+        "countries": [
+            "Israel"
+        ],
+        "uid": "stochasticdynamicsin11Jan2027_0"
+    },
+    {
+        "themes": [
+            "analytical",
+            "computational/data",
+            "environment/fuels",
+            "materials/polymers"
+        ],
+        "regions": [
+            "Asia"
+        ],
+        "title": "Computational electrochemistry in the era of AI",
+        "url": "https://www.cecam.org/workshop-details/computational-electrochemistry-in-the-era-of-ai-1501",
+        "start_date": "11 Jan 2027",
+        "end_date": "14 Jan 2027",
+        "locations": [
+            "Xiamen, China"
+        ],
+        "countries": [
+            "China"
+        ],
+        "uid": "computationalelectro11Jan2027_0"
+    },
+    {
+        "themes": [
             "business",
             "chem bio",
             "pharma industry"
@@ -325,6 +386,27 @@
             "UK"
         ],
         "uid": "rscbiomaterialschemi13Jan2027_0"
+    },
+    {
+        "themes": [
+            "analytical",
+            "materials/polymers",
+            "physical/phys org"
+        ],
+        "regions": [
+            "Western Europe"
+        ],
+        "title": "Intl Workshop on computational physics & materials science: TOtal energy & force methods",
+        "url": "https://www.cecam.org/workshop-details/international-workshop-on-computational-physics-and-materials-science-total-energy-and-force-methods-1539",
+        "start_date": "13 Jan 2027",
+        "end_date": "15 Jan 2027",
+        "locations": [
+            "Trieste, Italy"
+        ],
+        "countries": [
+            "Italy"
+        ],
+        "uid": "intlworkshoponcomput13Jan2027_0"
     },
     {
         "themes": [
@@ -640,6 +722,27 @@
     },
     {
         "themes": [
+            "catalysis",
+            "inorganic/nano",
+            "materials/polymers"
+        ],
+        "regions": [
+            "UK"
+        ],
+        "title": "Next generation materials for solar photovoltaics",
+        "url": "https://www.rsc.org/events/find-an-event/next-generation-materials-for-solar-photovoltaics-2027",
+        "start_date": "22 Jan 2027",
+        "end_date": null,
+        "locations": [
+            "London, UK"
+        ],
+        "countries": [
+            "UK"
+        ],
+        "uid": "nextgenerationmateri22Jan2027_0"
+    },
+    {
+        "themes": [
             "computational/data"
         ],
         "regions": [
@@ -724,6 +827,26 @@
             "Switzerland"
         ],
         "uid": "scsdivisionofmedicin25Jan2027_0"
+    },
+    {
+        "themes": [
+            "computational/data",
+            "physical/phys org"
+        ],
+        "regions": [
+            "Western USA"
+        ],
+        "title": "Automating atomistic machine learning",
+        "url": "https://www.cecam.org/workshop-details/automating-atomistic-machine-learning-1494",
+        "start_date": "25 Jan 2027",
+        "end_date": "27 Jan 2027",
+        "locations": [
+            "Lausanne, Switzerland"
+        ],
+        "countries": [
+            "Switzerland"
+        ],
+        "uid": "automatingatomisticm25Jan2027_0"
     },
     {
         "themes": [
@@ -945,6 +1068,25 @@
             "Netherlands"
         ],
         "uid": "practicalworkshopona01Feb2027_0"
+    },
+    {
+        "themes": [
+            "computational/data"
+        ],
+        "regions": [
+            "UK"
+        ],
+        "title": "AI Hub in Generative Models Research Showcase",
+        "url": "https://www.eventbrite.co.uk/e/ai-hub-in-generative-models-research-showcase-2027-tickets-2004580820195",
+        "start_date": "03 Feb 2027",
+        "end_date": null,
+        "locations": [
+            "London, UK"
+        ],
+        "countries": [
+            "UK"
+        ],
+        "uid": "aihubingenerativemod03Feb2027_0"
     },
     {
         "themes": [
@@ -1242,6 +1384,26 @@
             "CA"
         ],
         "uid": "gordonresearchconfer14Feb2027_0"
+    },
+    {
+        "themes": [
+            "computational/data",
+            "formulation/particle science"
+        ],
+        "regions": [
+            "Western Europe"
+        ],
+        "title": "Theoretical solid state chemistry: Theory, modelling, & simulation",
+        "url": "https://www.cecam.org/workshop-details/theoretical-solid-state-chemistry-theory-modelling-and-simulation-1592",
+        "start_date": "15 Feb 2027",
+        "end_date": "19 Feb 2027",
+        "locations": [
+            "Zaragoza, Spain"
+        ],
+        "countries": [
+            "Spain"
+        ],
+        "uid": "theoreticalsolidstat15Feb2027_0"
     },
     {
         "themes": [
@@ -1763,6 +1925,26 @@
     },
     {
         "themes": [
+            "computational/data",
+            "physical/phys org"
+        ],
+        "regions": [
+            "Western Europe"
+        ],
+        "title": "Machine learning assisted molecular (thermo)dynamics",
+        "url": "https://www.cecam.org/workshop-details/machine-learning-assisted-molecular-thermodynamics-1480",
+        "start_date": "01 Mar 2027",
+        "end_date": "03 Mar 2027",
+        "locations": [
+            "Lausanne, Switzerland"
+        ],
+        "countries": [
+            "Switzerland"
+        ],
+        "uid": "machinelearningassis01Mar2027_0"
+    },
+    {
+        "themes": [
             "business",
             "computational/data"
         ],
@@ -2037,6 +2219,46 @@
     },
     {
         "themes": [
+            "analytical",
+            "computational/data",
+            "physical/phys org"
+        ],
+        "regions": [
+            "Western Europe"
+        ],
+        "title": "Theoretical Spectroscopy lectures",
+        "url": "https://www.cecam.org/workshop-details/theoretical-spectroscopy-lectures-1482",
+        "start_date": "08 Mar 2027",
+        "end_date": "12 Mar 2027",
+        "locations": [
+            "Lausanne, Switzerland"
+        ],
+        "countries": [
+            "Switzerland"
+        ],
+        "uid": "theoreticalspectrosc08Mar2027_0"
+    },
+    {
+        "themes": [
+            "computational/data"
+        ],
+        "regions": [
+            "Online"
+        ],
+        "title": "All-electron DFT with Fleur: A hands-on tutorial",
+        "url": "https://www.cecam.org/workshop-details/all-electron-dft-with-fleur-a-hands-on-tutorial-1506",
+        "start_date": "08 Mar 2027",
+        "end_date": "12 Mar 2027",
+        "locations": [
+            "Online"
+        ],
+        "countries": [
+            "Online"
+        ],
+        "uid": "allelectrondftwithfl08Mar2027_0"
+    },
+    {
+        "themes": [
             "automation",
             "computational/data",
             "process/engineering"
@@ -2119,6 +2341,47 @@
             "MA"
         ],
         "uid": "pistoiaalliancefutur10Mar2027_0"
+    },
+    {
+        "themes": [
+            "computational/data",
+            "materials/polymers"
+        ],
+        "regions": [
+            "Western Europe"
+        ],
+        "title": "Self-assembly of materials: Merging direct experiments with simulations at different resolutions & data science techniques",
+        "url": "https://www.cecam.org/workshop-details/self-assembly-of-materials-merging-direct-experiments-with-simulations-at-different-resolutions-and-data-science-techniques-1522",
+        "start_date": "10 Mar 2027",
+        "end_date": "12 Mar 2027",
+        "locations": [
+            "Paris, France"
+        ],
+        "countries": [
+            "France"
+        ],
+        "uid": "selfassemblyofmateri10Mar2027_0"
+    },
+    {
+        "themes": [
+            "analytical",
+            "automation",
+            "careers"
+        ],
+        "regions": [
+            "UK"
+        ],
+        "title": "Who's new in separation science",
+        "url": "https://www.rsc.org/events/find-an-event/who-s-new-in-separation-science",
+        "start_date": "12 Mar 2027",
+        "end_date": null,
+        "locations": [
+            "London, UK"
+        ],
+        "countries": [
+            "UK"
+        ],
+        "uid": "whosnewinseparations12Mar2027_0"
     },
     {
         "themes": [
@@ -2580,6 +2843,26 @@
     },
     {
         "themes": [
+            "computational/data",
+            "physical/phys org"
+        ],
+        "regions": [
+            "Western USA"
+        ],
+        "title": "Challenges in ionic fluids: Theory, simulation, & experiment",
+        "url": "https://www.cecam.org/workshop-details/challenges-in-ionic-fluids-theory-simulation-and-experiment-1483",
+        "start_date": "22 Mar 2027",
+        "end_date": "25 Mar 2027",
+        "locations": [
+            "Lausanne, Switzerland"
+        ],
+        "countries": [
+            "Switzerland"
+        ],
+        "uid": "challengesinionicflu22Mar2027_0"
+    },
+    {
+        "themes": [
             "pharma industry",
             "synthesis"
         ],
@@ -2640,6 +2923,26 @@
             "UK"
         ],
         "uid": "foreverandeverpfas24Mar2027_0"
+    },
+    {
+        "themes": [
+            "computational/data",
+            "physical/phys org"
+        ],
+        "regions": [
+            "Asia"
+        ],
+        "title": "Current Topics in Theoretical Chemistry CTTC",
+        "url": "https://www.cecam.org/workshop-details/current-topics-in-theoretical-chemistry-2027-1544",
+        "start_date": "28 Mar 2027",
+        "end_date": "02 Apr 2027",
+        "locations": [
+            "Taipei, Taiwan"
+        ],
+        "countries": [
+            "Taiwan"
+        ],
+        "uid": "currenttopicsintheor28Mar2027_0"
     },
     {
         "themes": [
@@ -2725,6 +3028,46 @@
             "UK"
         ],
         "uid": "intlconferenceonnano31Mar2027_0"
+    },
+    {
+        "themes": [
+            "analytical",
+            "computational/data",
+            "physical/phys org"
+        ],
+        "regions": [
+            "Asia"
+        ],
+        "title": "Anees.Rahman@100: The next frontiers in molecular simulation",
+        "url": "https://www.cecam.org/workshop-details/aneesrahman-at-100-the-next-frontiers-in-molecular-simulation-1617",
+        "start_date": "01 Apr 2027",
+        "end_date": "02 Apr 2027",
+        "locations": [
+            "Taipei, Taiwan"
+        ],
+        "countries": [
+            "Taiwan"
+        ],
+        "uid": "aneesrahman100thenex01Apr2027_0"
+    },
+    {
+        "themes": [
+            "physical/phys org"
+        ],
+        "regions": [
+            "Western Europe"
+        ],
+        "title": "Entanglement & topology in interacting quantum matter",
+        "url": "https://www.cecam.org/workshop-details/entanglement-and-topology-in-interacting-quantum-matter-1601",
+        "start_date": "04 Apr 2027",
+        "end_date": "17 Apr 2027",
+        "locations": [
+            "Toulouse, France"
+        ],
+        "countries": [
+            "France"
+        ],
+        "uid": "entanglementtopology04Apr2027_0"
     },
     {
         "themes": [
@@ -3261,6 +3604,27 @@
     {
         "themes": [
             "automation",
+            "process/engineering",
+            "synthesis"
+        ],
+        "regions": [
+            "Western Europe"
+        ],
+        "title": "Flow Chemistry Europe",
+        "url": "https://flowchemistryeurope.com/",
+        "start_date": "14 Apr 2027",
+        "end_date": "16 Apr 2027",
+        "locations": [
+            "Malaga, Spain"
+        ],
+        "countries": [
+            "Spain"
+        ],
+        "uid": "flowchemistryeurope14Apr2027_0"
+    },
+    {
+        "themes": [
+            "automation",
             "business",
             "computational/data",
             "process/engineering"
@@ -3771,6 +4135,25 @@
     },
     {
         "themes": [
+            "materials/polymers"
+        ],
+        "regions": [
+            "Western Europe"
+        ],
+        "title": "Annual Meeting of the Belgian Polymer Group",
+        "url": "https://www.bpg2027.org/",
+        "start_date": "10 May 2027",
+        "end_date": "11 May 2027",
+        "locations": [
+            "Houffalize, Belgium"
+        ],
+        "countries": [
+            "Belgium"
+        ],
+        "uid": "annualmeetingofthebe10May2027_0"
+    },
+    {
+        "themes": [
             "business",
             "chem bio",
             "pharma industry"
@@ -4169,6 +4552,27 @@
             "Switzerland"
         ],
         "uid": "gordonresearchconfer30May2027_0"
+    },
+    {
+        "themes": [
+            "analytical",
+            "automation",
+            "synthesis"
+        ],
+        "regions": [
+            "Western Europe"
+        ],
+        "title": "Italian Flow Chemistry Symposium",
+        "url": "http://ifcs.chimfarm.unipg.it/",
+        "start_date": "31 May 2027",
+        "end_date": "01 Jun 2027",
+        "locations": [
+            "Perugia, Italy"
+        ],
+        "countries": [
+            "Italy"
+        ],
+        "uid": "italianflowchemistry31May2027_0"
     },
     {
         "themes": [
@@ -4747,6 +5151,25 @@
     },
     {
         "themes": [
+            "analytical"
+        ],
+        "regions": [
+            "UK"
+        ],
+        "title": "Analytical Research Forum ARF",
+        "url": "https://www.rsc.org/events/find-an-event/analytical-research-forum-2027-(arf27)",
+        "start_date": "14 Jun 2027",
+        "end_date": null,
+        "locations": [
+            "London, UK"
+        ],
+        "countries": [
+            "UK"
+        ],
+        "uid": "analyticalresearchfo14Jun2027_0"
+    },
+    {
+        "themes": [
             "formulation/particle science",
             "process/engineering",
             "synthesis"
@@ -5148,10 +5571,10 @@
             "pharma industry"
         ],
         "regions": [
-            "UK"
+            "Western USA"
         ],
-        "title": "EFMC Medicinal Chemistry Frontiers",
-        "url": "https://www.efmc.info/cust_events.php?langue=english&cle_menus=1187970222",
+        "title": "ACS MEDI-EFMC Medicinal Chemistry Frontiers Joint Symposium on Medicinal Chemistry",
+        "url": "https://www.medchemfrontiers.org/",
         "start_date": "21 Jun 2027",
         "end_date": "24 Jun 2027",
         "locations": [
@@ -5163,7 +5586,7 @@
         "US_state": [
             "CA"
         ],
-        "uid": "efmcmedicinalchemist21Jun2027_0"
+        "uid": "acsmediefmcmedicinal21Jun2027_0"
     },
     {
         "themes": [
@@ -5630,6 +6053,28 @@
             "France"
         ],
         "uid": "intlconferenceonmedi30Jun2027_0"
+    },
+    {
+        "themes": [
+            "analytical",
+            "environment/fuels",
+            "formulation/particle science",
+            "safety"
+        ],
+        "regions": [
+            "UK"
+        ],
+        "title": "Chemistry of the Whole Environment #EnvChem2027",
+        "url": "https://www.rsc.org/events/find-an-event/envchem2027-chemistry-of-the-whole-environment",
+        "start_date": "01 Jul 2027",
+        "end_date": "02 Jul 2027",
+        "locations": [
+            "Lancaster, UK"
+        ],
+        "countries": [
+            "UK"
+        ],
+        "uid": "chemistryofthewholee01Jul2027_0"
     },
     {
         "themes": [
@@ -6294,6 +6739,26 @@
             "UK"
         ],
         "uid": "hardenconferencemowe19Jul2027_0"
+    },
+    {
+        "themes": [
+            "careers",
+            "materials/polymers"
+        ],
+        "regions": [
+            "Western Europe"
+        ],
+        "title": "Conference on Polymers by European Early-Career Researchers PEERs",
+        "url": "https://www.uni-konstanz.de/peer-2027/",
+        "start_date": "21 Jul 2027",
+        "end_date": "23 Jul 2027",
+        "locations": [
+            "Munich, Germany"
+        ],
+        "countries": [
+            "Germany"
+        ],
+        "uid": "conferenceonpolymers21Jul2027_0"
     },
     {
         "themes": [
@@ -7099,6 +7564,27 @@
             "UK"
         ],
         "uid": "faradaydiscussiondig08Sep2027_0"
+    },
+    {
+        "themes": [
+            "automation",
+            "process/engineering",
+            "synthesis"
+        ],
+        "regions": [
+            "Asia"
+        ],
+        "title": "Flow Chemistry Japan",
+        "url": "https://flowchemistrysociety.com/flow-chemistry-japan-2027/",
+        "start_date": "08 Sep 2027",
+        "end_date": "10 Sep 2027",
+        "locations": [
+            "Tateshina, Japan"
+        ],
+        "countries": [
+            "Japan"
+        ],
+        "uid": "flowchemistryjapan08Sep2027_0"
     },
     {
         "themes": [
