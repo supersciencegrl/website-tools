@@ -396,7 +396,7 @@
         "regions": [
             "Western Europe"
         ],
-        "title": "Intl Workshop on computational physics & materials science: TOtal energy & force methods",
+        "title": "Intl Workshop on computational physics & materials science: Total energy & force methods",
         "url": "https://www.cecam.org/workshop-details/international-workshop-on-computational-physics-and-materials-science-total-energy-and-force-methods-1539",
         "start_date": "13 Jan 2027",
         "end_date": "15 Jan 2027",
@@ -556,6 +556,62 @@
             "China"
         ],
         "uid": "agenticaiforscientif18Jan2027_0"
+    },
+    {
+        "themes": [
+            "analytical",
+            "chem bio",
+            "pharma industry",
+            "process/engineering"
+        ],
+        "regions": [
+            "Western USA",
+            "Online"
+        ],
+        "title": "PepTalk: Protein science & production week",
+        "url": "https://www.chi-peptalk.com/",
+        "start_date": "18 Jan 2027",
+        "end_date": "21 Jan 2027",
+        "locations": [
+            "Carlsbad, CA, USA",
+            "Online"
+        ],
+        "countries": [
+            "USA",
+            "Online"
+        ],
+        "US_state": [
+            "CA"
+        ],
+        "uid": "peptalkproteinscienc18Jan2027_0"
+    },
+    {
+        "themes": [
+            "analytical",
+            "chem bio",
+            "pharma industry",
+            "process/engineering"
+        ],
+        "regions": [
+            "Western USA",
+            "Online"
+        ],
+        "title": "Protein & Antibody Engineering Summit PEGS AI",
+        "url": "https://www.pegsummit.com/pegs-ai",
+        "start_date": "18 Jan 2027",
+        "end_date": "21 Jan 2027",
+        "locations": [
+            "Carlsbad, CA, USA",
+            "Online"
+        ],
+        "countries": [
+            "USA",
+            "Online"
+        ],
+        "US_state": [
+            "CA"
+        ],
+        "uid": "proteinantibodyengin18Jan2027_0"
     },
     {
         "themes": [
@@ -1074,6 +1130,46 @@
             "computational/data"
         ],
         "regions": [
+            "Western Europe"
+        ],
+        "title": "Semantic Web Applications & Tools for Healthcare & Life Sciences SWAT4HCLS",
+        "url": "https://www.swat4ls.org/",
+        "start_date": "01 Feb 2027",
+        "end_date": "04 Feb 2027",
+        "locations": [
+            "Basel, Switzerland"
+        ],
+        "countries": [
+            "Switzerland"
+        ],
+        "uid": "semanticwebapplicati01Feb2027_0"
+    },
+    {
+        "themes": [
+            "business",
+            "formulation/particle science",
+            "process/engineering"
+        ],
+        "regions": [
+            "Online"
+        ],
+        "title": "Foundations of Process Chemistry Technical Transfer & Outsourcing (training course)",
+        "url": "https://www.scientificupdate.com/training/technical-transfer-and-outsourcing-for-chemists/",
+        "start_date": "02 Feb 2027",
+        "end_date": null,
+        "locations": [
+            "Online"
+        ],
+        "countries": [
+            "Online"
+        ],
+        "uid": "foundationsofprocess02Feb2027_0"
+    },
+    {
+        "themes": [
+            "computational/data"
+        ],
+        "regions": [
             "UK"
         ],
         "title": "AI Hub in Generative Models Research Showcase",
@@ -1087,27 +1183,6 @@
             "UK"
         ],
         "uid": "aihubingenerativemod03Feb2027_0"
-    },
-    {
-        "themes": [
-            "business",
-            "formulation/particle science",
-            "process/engineering"
-        ],
-        "regions": [
-            "Online"
-        ],
-        "title": "Foundations of Process Chemistry Technical Transfer & Outsourcing (training course)",
-        "url": "https://www.scientificupdate.com/training_courses/foundations-of-process-chemistry-technical-transfer-and-outsourcing/",
-        "start_date": "02 Feb 2027",
-        "end_date": null,
-        "locations": [
-            "Online"
-        ],
-        "countries": [
-            "Online"
-        ],
-        "uid": "foundationsofprocess02Feb2027_0"
     },
     {
         "themes": [
@@ -2600,6 +2675,36 @@
     },
     {
         "themes": [
+            "chem bio",
+            "computational/data",
+            "formulation/particle science",
+            "pharma industry",
+            "process/engineering",
+            "synthesis"
+        ],
+        "regions": [
+            "Eastern USA",
+            "Online"
+        ],
+        "title": "Oligonucleotide & Precision Therapeutics OPT Congress",
+        "url": "https://www.optcongress.com/",
+        "start_date": "17 Mar 2027",
+        "end_date": "19 Mar 2027",
+        "locations": [
+            "Boston, MA, USA",
+            "Online"
+        ],
+        "countries": [
+            "USA",
+            "Online"
+        ],
+        "US_state": [
+            "MA"
+        ],
+        "uid": "oligonucleotidepreci17Mar2027_0"
+    },
+    {
+        "themes": [
             "formulation/particle science",
             "pharma industry",
             "process/engineering"
@@ -3093,26 +3198,6 @@
     {
         "themes": [
             "process/engineering",
-            "synthesis"
-        ],
-        "regions": [
-            "Online"
-        ],
-        "title": "Work-Up (training course)",
-        "url": "https://www.scientificupdate.com/training_courses/work-up-and-product-isolation/",
-        "start_date": "05 Apr 2027",
-        "end_date": null,
-        "locations": [
-            "Online"
-        ],
-        "countries": [
-            "Online"
-        ],
-        "uid": "workuptrainingcourse05Apr2027_0"
-    },
-    {
-        "themes": [
-            "process/engineering",
             "safety",
             "synthesis"
         ],
@@ -3238,6 +3323,26 @@
     },
     {
         "themes": [
+            "chem bio",
+            "computational/data"
+        ],
+        "regions": [
+            "Western Europe"
+        ],
+        "title": "Computational biochemistry: efficient tools to fight diseases",
+        "url": "https://www.cecam.org/workshop-details/computational-biochemistry-efficient-tools-to-fight-diseases-1591",
+        "start_date": "05 Apr 2027",
+        "end_date": "09 Apr 2027",
+        "locations": [
+            "Zaragoza, Spain"
+        ],
+        "countries": [
+            "Spain"
+        ],
+        "uid": "computationalbiochem05Apr2027_0"
+    },
+    {
+        "themes": [
             "careers",
             "education"
         ],
@@ -3258,6 +3363,28 @@
             "PA"
         ],
         "uid": "instituteforfuturepu05Apr2027_0"
+    },
+    {
+        "themes": [
+            "chem bio",
+            "computational/data",
+            "med chem",
+            "pharma industry"
+        ],
+        "regions": [
+            "Western Europe"
+        ],
+        "title": "Drug–target binding kinetics: integrating experiments, molecular simulations and AI",
+        "url": "https://www.cecam.org/workshop-details/cecam-workshop-drug-target-binding-kinetics-integrating-experiments-molecular-simulations-and-ai-1582",
+        "start_date": "06 Apr 2027",
+        "end_date": "08 Apr 2027",
+        "locations": [
+            "Jülich, Germany"
+        ],
+        "countries": [
+            "Germany"
+        ],
+        "uid": "drug–targetbindingki06Apr2027_0"
     },
     {
         "themes": [
@@ -3668,6 +3795,57 @@
     {
         "themes": [
             "chem bio",
+            "computational/data",
+            "med chem",
+            "pharma industry"
+        ],
+        "regions": [
+            "Western Europe"
+        ],
+        "title": "Bridging AI, molecular simulations, & experiments for peptide science",
+        "url": "https://www.cecam.org/workshop-details/bridging-ai-molecular-simulations-and-experiments-for-peptide-science-1612",
+        "start_date": "19 Apr 2027",
+        "end_date": "21 Apr 2027",
+        "locations": [
+            "Lyon, France"
+        ],
+        "countries": [
+            "France"
+        ],
+        "uid": "bridgingaimoleculars19Apr2027_0"
+    },
+    {
+        "themes": [
+            "chem bio",
+            "computational/data",
+            "formulation/particle science",
+            "med chem",
+            "pharma industry"
+        ],
+        "regions": [
+            "Western USA",
+            "Online"
+        ],
+        "title": "Drug Discovery Chemistry",
+        "url": "https://www.drugdiscoverychemistry.com/",
+        "start_date": "19 Apr 2027",
+        "end_date": "22 Apr 2027",
+        "locations": [
+            "San Diego, CA, USA",
+            "Online"
+        ],
+        "countries": [
+            "USA",
+            "Online"
+        ],
+        "US_state": [
+            "CA"
+        ],
+        "uid": "drugdiscoverychemist19Apr2027_0"
+    },
+    {
+        "themes": [
+            "chem bio",
             "pharma industry"
         ],
         "regions": [
@@ -3944,6 +4122,47 @@
     },
     {
         "themes": [
+            "computational/data",
+            "physical/phys org"
+        ],
+        "regions": [
+            "Western Europe"
+        ],
+        "title": "Toward shared reporting & benchmarking practices in nonadiabatic dynamics",
+        "url": "https://www.cecam.org/workshop-details/toward-shared-reporting-and-benchmarking-practices-in-nonadiabatic-dynamics-1650",
+        "start_date": "03 May 2027",
+        "end_date": "05 May 2027",
+        "locations": [
+            "Lausanne, Switzerland"
+        ],
+        "countries": [
+            "Switzerland"
+        ],
+        "uid": "towardsharedreportin03May2027_0"
+    },
+    {
+        "themes": [
+            "catalysis",
+            "computational/data",
+            "physical/phys org"
+        ],
+        "regions": [
+            "Western Europe"
+        ],
+        "title": "Quantum & mixed quantum-classical dynamics in photochemistry",
+        "url": "https://www.cecam.org/workshop-details/quantum-and-mixed-quantum-classical-dynamics-in-photochemistry-1596",
+        "start_date": "03 May 2027",
+        "end_date": "07 May 2027",
+        "locations": [
+            "Zaragoza, Spain"
+        ],
+        "countries": [
+            "Spain"
+        ],
+        "uid": "quantummixedquantumc03May2027_0"
+    },
+    {
+        "themes": [
             "automation",
             "business",
             "computational/data"
@@ -4154,6 +4373,50 @@
     },
     {
         "themes": [
+            "computational/data",
+            "environment/fuels",
+            "inorganic/nano",
+            "materials/polymers"
+        ],
+        "regions": [
+            "Western Europe"
+        ],
+        "title": "Atomistic simulations for the design of battery & supercapacitor materials & electrolytes",
+        "url": "https://www.cecam.org/workshop-details/atomistic-simulations-for-the-design-of-battery-and-supercapacitor-materials-and-electrolytes-1614",
+        "start_date": "10 May 2027",
+        "end_date": "12 May 2027",
+        "locations": [
+            "Lyon, France"
+        ],
+        "countries": [
+            "France"
+        ],
+        "uid": "atomisticsimulations10May2027_0"
+    },
+    {
+        "themes": [
+            "chem bio",
+            "computational/data",
+            "med chem",
+            "pharma industry"
+        ],
+        "regions": [
+            "Eastern Europe"
+        ],
+        "title": "Integrating machine learning & molecular simulations for binding affinity prediction",
+        "url": "https://www.cecam.org/workshop-details/integrating-machine-learning-and-molecular-simulations-for-binding-affinity-prediction-1623",
+        "start_date": "10 May 2027",
+        "end_date": "12 May 2027",
+        "locations": [
+            "Ljubljana, Slovenia"
+        ],
+        "countries": [
+            "Slovenia"
+        ],
+        "uid": "integratingmachinele10May2027_0"
+    },
+    {
+        "themes": [
             "business",
             "chem bio",
             "pharma industry"
@@ -4175,6 +4438,34 @@
             "MD"
         ],
         "uid": "usnationalbiotechnol10May2027_0"
+    },
+    {
+        "themes": [
+            "analytical",
+            "chem bio",
+            "pharma industry",
+            "process/engineering"
+        ],
+        "regions": [
+            "Eastern USA",
+            "Online"
+        ],
+        "title": "Protein & Antibody Engineering Summit PEGS",
+        "url": "https://www.pegsummit.com/",
+        "start_date": "10 May 2027",
+        "end_date": "14 May 2027",
+        "locations": [
+            "Boston, MA, USA",
+            "Online"
+        ],
+        "countries": [
+            "USA",
+            "Online"
+        ],
+        "US_state": [
+            "MA"
+        ],
+        "uid": "proteinantibodyengin10May2027_0"
     },
     {
         "themes": [
@@ -4413,6 +4704,45 @@
     },
     {
         "themes": [
+            "computational/data",
+            "physical/phys org"
+        ],
+        "regions": [
+            "Western Europe"
+        ],
+        "title": "School on kinetics & dynamics of chemical reactions",
+        "url": "https://www.cecam.org/workshop-details/school-on-kinetics-and-dynamics-of-chemical-reactions-1594",
+        "start_date": "17 May 2027",
+        "end_date": "21 May 2027",
+        "locations": [
+            "Zaragoza, Spain"
+        ],
+        "countries": [
+            "Spain"
+        ],
+        "uid": "schoolonkineticsdyna17May2027_0"
+    },
+    {
+        "themes": [
+            "physical/phys org"
+        ],
+        "regions": [
+            "Western Europe"
+        ],
+        "title": "Ultrafast phenomena in chemistry: laser–matter interactions at the femto- & attosecond time scales",
+        "url": "https://www.cecam.org/workshop-details/ultrafast-phenomena-in-chemistry-laser-matter-interactions-at-the-femto-and-atto-second-time-scales-1597",
+        "start_date": "17 May 2027",
+        "end_date": "21 May 2027",
+        "locations": [
+            "Zaragoza, Spain"
+        ],
+        "countries": [
+            "Spain"
+        ],
+        "uid": "ultrafastphenomenain17May2027_0"
+    },
+    {
+        "themes": [
             "automation",
             "physical/phys org"
         ],
@@ -4456,6 +4786,54 @@
     },
     {
         "themes": [
+            "business",
+            "chem bio",
+            "computational/data",
+            "pharma industry"
+        ],
+        "regions": [
+            "Eastern USA",
+            "Online"
+        ],
+        "title": "Bio-IT World & Bio-Data World & Bio-Tech World",
+        "url": "https://www.bio-itworldexpo.com/",
+        "start_date": "18 May 2027",
+        "end_date": "20 May 2027",
+        "locations": [
+            "Boston, MA, USA",
+            "Online"
+        ],
+        "countries": [
+            "USA",
+            "Online"
+        ],
+        "US_state": [
+            "MA"
+        ],
+        "uid": "bioitworldbiodatawor18May2027_0"
+    },
+    {
+        "themes": [
+            "computational/data",
+            "physical/phys org"
+        ],
+        "regions": [
+            "Asia"
+        ],
+        "title": "Chemical bonding & molecular interactions",
+        "url": "https://www.cecam.org/workshop-details/chemical-bonding-and-molecular-interactions-1578",
+        "start_date": "18 May 2027",
+        "end_date": "20 May 2027",
+        "locations": [
+            "Beijing, China"
+        ],
+        "countries": [
+            "China"
+        ],
+        "uid": "chemicalbondingmolec18May2027_0"
+    },
+    {
+        "themes": [
             "analytical",
             "materials/polymers",
             "physical/phys org"
@@ -4474,6 +4852,26 @@
             "Portugal"
         ],
         "uid": "singlemoleculesensor19May2027_0"
+    },
+    {
+        "themes": [
+            "computational/data",
+            "physical/phys org"
+        ],
+        "regions": [
+            "Western Europe"
+        ],
+        "title": "Rare events across scales: machine learning of reactivity, conformational change, & kinetics",
+        "url": "https://www.cecam.org/workshop-details/rare-events-across-scales-machine-learning-of-reactivity-conformational-change-and-kinetics-1606",
+        "start_date": "24 May 2027",
+        "end_date": "26 May 2027",
+        "locations": [
+            "Paris, France"
+        ],
+        "countries": [
+            "France"
+        ],
+        "uid": "rareeventsacrossscal24May2027_0"
     },
     {
         "themes": [
@@ -4515,6 +4913,26 @@
     },
     {
         "themes": [
+            "computational/data",
+            "physical/phys org"
+        ],
+        "regions": [
+            "Western Europe"
+        ],
+        "title": "COST/ZCAM school on new computational methods for attosecond molecular processes",
+        "url": "https://www.cecam.org/workshop-details/costzcam-school-on-new-computational-methods-for-attosecond-molecular-processes-1595",
+        "start_date": "24 May 2027",
+        "end_date": "28 May 2027",
+        "locations": [
+            "Zaragoza, Spain"
+        ],
+        "countries": [
+            "Spain"
+        ],
+        "uid": "costzcamschoolonnewc24May2027_0"
+    },
+    {
+        "themes": [
             "automation",
             "chem bio"
         ],
@@ -4532,6 +4950,26 @@
             "Germany"
         ],
         "uid": "societyforlaboratory25May2027_0"
+    },
+    {
+        "themes": [
+            "computational/data",
+            "physical/phys org"
+        ],
+        "regions": [
+            "Western Europe"
+        ],
+        "title": "Time-dependent density-functional theory: prospects & applications (workshop)",
+        "url": "https://www.cecam.org/workshop-details/11th-school-and-workshop-on-time-dependent-density-functional-theory-prospects-and-applications-1593",
+        "start_date": "25 May 2027",
+        "end_date": "02 Jun 2027",
+        "locations": [
+            "Benasque, Spain"
+        ],
+        "countries": [
+            "Spain"
+        ],
+        "uid": "timedependentdensity25May2027_0"
     },
     {
         "themes": [
@@ -4593,6 +5031,27 @@
             "Germany"
         ],
         "uid": "futuredirectionsinas01Jun2027_0"
+    },
+    {
+        "themes": [
+            "computational/data",
+            "materials/polymers",
+            "physical/phys org"
+        ],
+        "regions": [
+            "Western Europe"
+        ],
+        "title": "Computational science for clathrate hydrates: bridging molecular insights to micro- & meso-scale experiments & planetary processes",
+        "url": "https://www.cecam.org/workshop-details/computational-science-for-clathrate-hydrates-bridging-molecular-insights-to-micro-and-meso-scale-experiments-and-planetary-processes-1598",
+        "start_date": "01 Jun 2027",
+        "end_date": "30 Jun 2027",
+        "locations": [
+            "Zaragoza, Spain"
+        ],
+        "countries": [
+            "Spain"
+        ],
+        "uid": "computationalscience01Jun2027_0"
     },
     {
         "themes": [
@@ -5170,6 +5629,35 @@
     },
     {
         "themes": [
+            "analytical",
+            "chem bio",
+            "computational/data",
+            "pharma industry",
+            "process/engineering"
+        ],
+        "regions": [
+            "Eastern USA",
+            "Online"
+        ],
+        "title": "Bioprocessing Summit",
+        "url": "https://www.bioprocessingsummit.com/",
+        "start_date": "14 Jun 2027",
+        "end_date": "17 Jun 2027",
+        "locations": [
+            "Boston, MA, USA",
+            "Online"
+        ],
+        "countries": [
+            "USA",
+            "Online"
+        ],
+        "US_state": [
+            "MA"
+        ],
+        "uid": "bioprocessingsummit14Jun2027_0"
+    },
+    {
+        "themes": [
             "formulation/particle science",
             "process/engineering",
             "synthesis"
@@ -5542,6 +6030,28 @@
     },
     {
         "themes": [
+            "chem bio",
+            "computational/data",
+            "med chem",
+            "pharma industry"
+        ],
+        "regions": [
+            "Western Europe"
+        ],
+        "title": "From protein networks to function: methods for modeling, predicting, & modulating allosteric regulation",
+        "url": "https://www.cecam.org/workshop-details/from-protein-networks-to-function-methods-for-modeling-predicting-and-modulating-allosteric-regulation-1618",
+        "start_date": "21 Jun 2027",
+        "end_date": "23 Jun 2027",
+        "locations": [
+            "Cagliari, Italy"
+        ],
+        "countries": [
+            "Italy"
+        ],
+        "uid": "fromproteinnetworkst21Jun2027_0"
+    },
+    {
+        "themes": [
             "analytical",
             "environment/fuels",
             "inorganic/nano",
@@ -5609,6 +6119,49 @@
             "Canada"
         ],
         "uid": "progressinantibiotic21Jun2027_0"
+    },
+    {
+        "themes": [
+            "computational/data",
+            "physical/phys org"
+        ],
+        "regions": [
+            "Eastern Europe"
+        ],
+        "title": "Algorithmic geometry for molecular modeling & simulation",
+        "url": "https://www.cecam.org/workshop-details/algorithmic-geometry-for-molecular-modeling-and-simulation-1609",
+        "start_date": "21 Jun 2027",
+        "end_date": "24 Jun 2027",
+        "locations": [
+            "Vilnius, Lithuania"
+        ],
+        "countries": [
+            "Lithuania"
+        ],
+        "uid": "algorithmicgeometryf21Jun2027_0"
+    },
+    {
+        "themes": [
+            "chem bio",
+            "computational/data",
+            "inorganic/nano",
+            "materials/polymers",
+            "physical/phys org"
+        ],
+        "regions": [
+            "Western Europe"
+        ],
+        "title": "Summer school on molecular simulations for materials science, nanotechnology, & biophysics",
+        "url": "https://www.cecam.org/workshop-details/summer-school-on-molecular-simulations-for-materials-science-nanotechnology-and-biophysics-1621",
+        "start_date": "21 Jun 2027",
+        "end_date": "02 Jul 2027",
+        "locations": [
+            "Trieste, Italy"
+        ],
+        "countries": [
+            "Italy"
+        ],
+        "uid": "summerschoolonmolecu21Jun2027_0"
     },
     {
         "themes": [
@@ -5991,6 +6544,131 @@
     },
     {
         "themes": [
+            "computational/data",
+            "materials/polymers",
+            "physical/phys org"
+        ],
+        "regions": [
+            "Western Europe"
+        ],
+        "title": "Bridging timescales: Modelling mass transport mechanisms in complex materials",
+        "url": "https://www.cecam.org/workshop-details/bridging-timescales-modeling-mass-transport-mechanisms-in-complex-materials-1639",
+        "start_date": "28 Jun 2027",
+        "end_date": "01 Jul 2027",
+        "locations": [
+            "Lausanne, Switzerland"
+        ],
+        "countries": [
+            "Switzerland"
+        ],
+        "uid": "bridgingtimescalesmo28Jun2027_0"
+    },
+    {
+        "themes": [
+            "computational/data",
+            "environment/fuels",
+            "materials/polymers"
+        ],
+        "regions": [
+            "Western Europe"
+        ],
+        "title": "Machine learning for energy materials ML4EM",
+        "url": "https://www.cecam.org/workshop-details/machine-learning-for-energy-materials-ml4em-1583",
+        "start_date": "28 Jun 2027",
+        "end_date": "01 Jul 2027",
+        "locations": [
+            "Munich, Germany"
+        ],
+        "countries": [
+            "Germany"
+        ],
+        "uid": "machinelearningforen28Jun2027_0"
+    },
+    {
+        "themes": [
+            "computational/data",
+            "materials/polymers"
+        ],
+        "regions": [
+            "Northern Europe"
+        ],
+        "title": "Open database integration for materials design",
+        "url": "https://www.cecam.org/workshop-details/open-databases-integration-for-materials-design-1600",
+        "start_date": "28 Jun 2027",
+        "end_date": "02 Jul 2027",
+        "locations": [
+            "Espoo, Finland"
+        ],
+        "countries": [
+            "Finland"
+        ],
+        "uid": "opendatabaseintegrat28Jun2027_0"
+    },
+    {
+        "themes": [
+            "computational/data",
+            "physical/phys org"
+        ],
+        "regions": [
+            "Western Europe"
+        ],
+        "title": "ETSF workshop on electronic excitations",
+        "url": "https://www.cecam.org/workshop-details/29th-etsf-workshop-on-electronic-excitations-1585",
+        "start_date": "28 Jun 2027",
+        "end_date": "02 Jul 2027",
+        "locations": [
+            "Hamburg, Germany"
+        ],
+        "countries": [
+            "Germany"
+        ],
+        "uid": "etsfworkshoponelectr28Jun2027_0"
+    },
+    {
+        "themes": [
+            "computational/data",
+            "physical/phys org"
+        ],
+        "regions": [
+            "Western USA"
+        ],
+        "title": "Statistical mechanics of electrochemical interfaces: From theory to experiment",
+        "url": "https://www.cecam.org/workshop-details/statistical-mechanics-of-electrochemical-interfaces-from-theory-to-experiment-1635",
+        "start_date": "28 Jun 2027",
+        "end_date": "02 Jul 2027",
+        "locations": [
+            "Berkeley, CA, USA"
+        ],
+        "countries": [
+            "USA"
+        ],
+        "US_state": [
+            "CA"
+        ],
+        "uid": "statisticalmechanics28Jun2027_0"
+    },
+    {
+        "themes": [
+            "computational/data",
+            "physical/phys org"
+        ],
+        "regions": [
+            "Western Europe"
+        ],
+        "title": "Quantum Monte Carlo summer school: From diffusion Monte Carlo to neural network quantum states",
+        "url": "https://www.cecam.org/workshop-details/quantum-monte-carlo-summer-school-from-diffusion-monte-carlo-to-neural-network-quantum-states-1607",
+        "start_date": "28 Jun 2027",
+        "end_date": "02 Jul 2027",
+        "locations": [
+            "Paris, France"
+        ],
+        "countries": [
+            "France"
+        ],
+        "uid": "quantummontecarlosum28Jun2027_0"
+    },
+    {
+        "themes": [
             "catalysis",
             "materials/polymers",
             "synthesis"
@@ -6160,6 +6838,27 @@
     },
     {
         "themes": [
+            "computational/data",
+            "materials/polymers",
+            "physical/phys org"
+        ],
+        "regions": [
+            "Asia"
+        ],
+        "title": "Vibrational dynamics meets ion transport: Molecular motions that move ions",
+        "url": "https://www.cecam.org/workshop-details/vibrational-dynamics-meets-ion-transport-molecular-motions-that-move-ions-1626",
+        "start_date": "05 Jul 2027",
+        "end_date": "07 Jul 2027",
+        "locations": [
+            "Tokyo, Japan"
+        ],
+        "countries": [
+            "Japan"
+        ],
+        "uid": "vibrationaldynamicsm05Jul2027_0"
+    },
+    {
+        "themes": [
             "materials/polymers"
         ],
         "regions": [
@@ -6176,6 +6875,26 @@
             "UK"
         ],
         "uid": "intlconferenceonmate05Jul2027_0"
+    },
+    {
+        "themes": [
+            "computational/data",
+            "process/engineering"
+        ],
+        "regions": [
+            "UK"
+        ],
+        "title": "Machine Learning & AI in (Bio)chemical Engineering Conference MABC",
+        "url": "https://www.mabc-cambridge.ai/",
+        "start_date": "06 Jul 2027",
+        "end_date": "07 Jul 2027",
+        "locations": [
+            "Cambridge, UK"
+        ],
+        "countries": [
+            "UK"
+        ],
+        "uid": "machinelearningaiinb06Jul2027_0"
     },
     {
         "themes": [
@@ -6523,6 +7242,70 @@
     {
         "themes": [
             "chem bio",
+            "computational/data"
+        ],
+        "regions": [
+            "Western Europe"
+        ],
+        "title": "Multiscale molecular dynamics with MiMiC: Theory & practice of advanced QM/MM MD simulations",
+        "url": "https://www.cecam.org/workshop-details/multiscale-molecular-dynamics-with-mimic-theory-and-practice-of-advanced-qmmm-md-simulations-1654",
+        "start_date": "12 Jul 2027",
+        "end_date": "16 Jul 2027",
+        "locations": [
+            "Lausanne, Switzerland"
+        ],
+        "countries": [
+            "Switzerland"
+        ],
+        "uid": "multiscalemoleculard12Jul2027_0"
+    },
+    {
+        "themes": [
+            "computational/data",
+            "physical/phys org"
+        ],
+        "regions": [
+            "Midwest USA"
+        ],
+        "title": "From many-body to many-scale quantum Monte Carlo",
+        "url": "https://www.cecam.org/workshop-details/from-many-body-to-many-scale-quantum-monte-carlo-1633",
+        "start_date": "12 Jul 2027",
+        "end_date": "16 Jul 2027",
+        "locations": [
+            "Champaign, IL, USA"
+        ],
+        "countries": [
+            "USA"
+        ],
+        "US_state": [
+            "IL"
+        ],
+        "uid": "frommanybodytomanysc12Jul2027_0"
+    },
+    {
+        "themes": [
+            "computational/data",
+            "materials/polymers",
+            "physical/phys org"
+        ],
+        "regions": [
+            "Western Europe"
+        ],
+        "title": "Simulating the electric double layer from the nanoscale to the mesoscale",
+        "url": "https://www.cecam.org/workshop-details/simulating-the-electric-double-layer-from-the-nanoscale-to-the-mesoscale-1590",
+        "start_date": "12 Jul 2027",
+        "end_date": "16 Jul 2027",
+        "locations": [
+            "Mainz, Germany"
+        ],
+        "countries": [
+            "Germany"
+        ],
+        "uid": "simulatingtheelectri12Jul2027_0"
+    },
+    {
+        "themes": [
+            "chem bio",
             "med chem",
             "pharma industry"
         ],
@@ -6721,6 +7504,26 @@
     },
     {
         "themes": [
+            "computational/data",
+            "physical/phys org"
+        ],
+        "regions": [
+            "Wales"
+        ],
+        "title": "CCP5 summer school: Molecular simulations",
+        "url": "https://summer2027.ccp5.ac.uk/",
+        "start_date": "18 Jul 2027",
+        "end_date": "29 Jul 2027",
+        "locations": [
+            "Cardiff, Wales, UK"
+        ],
+        "countries": [
+            "UK"
+        ],
+        "uid": "ccp5summerschoolmole18Jul2027_0"
+    },
+    {
+        "themes": [
             "catalysis",
             "chem bio",
             "inorganic/nano"
@@ -6742,6 +7545,48 @@
     },
     {
         "themes": [
+            "catalysis",
+            "computational/data",
+            "environment/fuels",
+            "physical/phys org"
+        ],
+        "regions": [
+            "Western Europe"
+        ],
+        "title": "SIMUL e-CAT: Atomistic modelling of electrochemical reactions at electrified interfaces",
+        "url": "https://www.cecam.org/workshop-details/simul-e-cat-atomistic-modelling-of-electrochemical-reactions-at-electrified-interfaces-1580",
+        "start_date": "19 Jul 2027",
+        "end_date": "23 Jul 2027",
+        "locations": [
+            "Jülich, Germany"
+        ],
+        "countries": [
+            "Germany"
+        ],
+        "uid": "simulecatatomisticmo19Jul2027_0"
+    },
+    {
+        "themes": [
+            "computational/data",
+            "physical/phys org"
+        ],
+        "regions": [
+            "Western Europe"
+        ],
+        "title": "Interatomic potentials & ML: a synthesis of human-learned physical & chemical understanding & machine learning",
+        "url": "https://www.cecam.org/workshop-details/interatomic-potentials-and-ml-a-synthesis-of-human-learned-physical-and-chemical-understanding-and-machine-learning-1605",
+        "start_date": "19 Jul 2027",
+        "end_date": "23 Jul 2027",
+        "locations": [
+            "Paris, France"
+        ],
+        "countries": [
+            "France"
+        ],
+        "uid": "interatomicpotential19Jul2027_0"
+    },
+    {
+        "themes": [
             "careers",
             "materials/polymers"
         ],
@@ -6759,6 +7604,30 @@
             "Germany"
         ],
         "uid": "conferenceonpolymers21Jul2027_0"
+    },
+    {
+        "themes": [
+            "computational/data",
+            "inorganic/nano",
+            "materials/polymers"
+        ],
+        "regions": [
+            "Midwest USA"
+        ],
+        "title": "Predicting the synthesis & synthesizability of AI-designed materials & microstructures",
+        "url": "https://www.cecam.org/workshop-details/predicting-the-synthesis-and-synthesizability-of-ai-designed-materials-and-microstructures-1634",
+        "start_date": "21 Jul 2027",
+        "end_date": "23 Jul 2027",
+        "locations": [
+            "Chicago, IL, USA"
+        ],
+        "countries": [
+            "USA"
+        ],
+        "US_state": [
+            "IL"
+        ],
+        "uid": "predictingthesynthes21Jul2027_0"
     },
     {
         "themes": [
@@ -7419,6 +8288,26 @@
     },
     {
         "themes": [
+            "computational/data",
+            "physical/phys org"
+        ],
+        "regions": [
+            "Western Europe"
+        ],
+        "title": "Computer simulation across the scales: Molecular simulation, continuum methods, & machine learning",
+        "url": "https://www.cecam.org/workshop-details/computer-simulation-across-the-scales-molecular-simulation-continuum-methods-and-machine-learning-1575",
+        "start_date": "23 Aug 2027",
+        "end_date": "03 Sep 2027",
+        "locations": [
+            "Vienna, Austria"
+        ],
+        "countries": [
+            "Austria"
+        ],
+        "uid": "computersimulationac23Aug2027_0"
+    },
+    {
+        "themes": [
             "catalysis",
             "computational/data",
             "process/engineering"
@@ -7459,6 +8348,25 @@
             "UK"
         ],
         "uid": "efmcsyntheticmedicin30Aug2027_0"
+    },
+    {
+        "themes": [
+            "computational/data"
+        ],
+        "regions": [
+            "UK"
+        ],
+        "title": "Machine-actionable data interoperability for the chemical sciences MADICES",
+        "url": "https://www.cecam.org/workshop-details/madices-4-machine-actionable-data-interoperability-for-the-chemical-sciences-1631",
+        "start_date": "31 Aug 2027",
+        "end_date": "03 Sep 2027",
+        "locations": [
+            "Daresbury, UK"
+        ],
+        "countries": [
+            "UK"
+        ],
+        "uid": "machineactionabledat31Aug2027_0"
     },
     {
         "themes": [
@@ -7589,6 +8497,27 @@
     {
         "themes": [
             "chem bio",
+            "computational/data",
+            "physical/phys org"
+        ],
+        "regions": [
+            "Western Europe"
+        ],
+        "title": "Multiscale modelling of radiation damage phenomena in biomolecular systems",
+        "url": "https://www.cecam.org/workshop-details/multiscale-modelling-of-radiation-damage-phenomena-in-biomolecular-systems-1645",
+        "start_date": "08 Sep 2027",
+        "end_date": "10 Sep 2027",
+        "locations": [
+            "Lausanne, Switzerland"
+        ],
+        "countries": [
+            "Switzerland"
+        ],
+        "uid": "multiscalemodellingo08Sep2027_0"
+    },
+    {
+        "themes": [
+            "chem bio",
             "med chem",
             "pharma industry"
         ],
@@ -7690,6 +8619,47 @@
             "UK"
         ],
         "uid": "europeancongressofch13Sep2027_0"
+    },
+    {
+        "themes": [
+            "computational/data",
+            "formulation/particle science",
+            "physical/phys org"
+        ],
+        "regions": [
+            "Western Europe"
+        ],
+        "title": "Phase transitions beyond idealized nucleation: Transport, open systems, & reactive pathways in crystallization & self-assembly",
+        "url": "https://www.cecam.org/workshop-details/phase-transitions-beyond-idealized-nucleation-transport-open-systems-and-reactive-pathways-in-crystallization-and-self-assembly-1653",
+        "start_date": "13 Sep 2027",
+        "end_date": "16 Sep 2027",
+        "locations": [
+            "Lausanne, Switzerland"
+        ],
+        "countries": [
+            "Switzerland"
+        ],
+        "uid": "phasetransitionsbeyo13Sep2027_0"
+    },
+    {
+        "themes": [
+            "computational/data",
+            "physical/phys org"
+        ],
+        "regions": [
+            "Western Europe"
+        ],
+        "title": "Molecular kinetics in the era of AI & multiscale modeling",
+        "url": "https://www.cecam.org/workshop-details/molecular-kinetics-in-the-era-of-ai-and-multiscale-modeling-1584",
+        "start_date": "13 Sep 2027",
+        "end_date": "17 Sep 2027",
+        "locations": [
+            "Berlin, Germany"
+        ],
+        "countries": [
+            "Germany"
+        ],
+        "uid": "molecularkineticsint13Sep2027_0"
     },
     {
         "themes": [
@@ -7811,6 +8781,27 @@
             "UK"
         ],
         "uid": "faradaydiscussioncha15Sep2027_0"
+    },
+    {
+        "themes": [
+            "analytical",
+            "chem bio",
+            "computational/data"
+        ],
+        "regions": [
+            "Western Europe"
+        ],
+        "title": "From the triple helix to the extracellular matrix: Collagen molecular modelling",
+        "url": "https://www.cecam.org/workshop-details/from-the-triple-helix-to-the-extracellular-matrix-1587",
+        "start_date": "15 Sep 2027",
+        "end_date": "18 Sep 2027",
+        "locations": [
+            "Mainz, Germany"
+        ],
+        "countries": [
+            "Germany"
+        ],
+        "uid": "fromthetriplehelixto15Sep2027_0"
     },
     {
         "themes": [
@@ -7977,6 +8968,27 @@
     },
     {
         "themes": [
+            "analytical",
+            "chem bio",
+            "computational/data"
+        ],
+        "regions": [
+            "Western Europe"
+        ],
+        "title": "Computational approaches for AFM data analysis in biomolecular systems",
+        "url": "https://www.cecam.org/workshop-details/computational-approaches-for-afm-data-analysis-in-biomolecular-systems-1611",
+        "start_date": "21 Sep 2027",
+        "end_date": "24 Sep 2027",
+        "locations": [
+            "Grenoble, France"
+        ],
+        "countries": [
+            "France"
+        ],
+        "uid": "computationalapproac21Sep2027_0"
+    },
+    {
+        "themes": [
             "automation",
             "process/engineering",
             "synthesis"
@@ -7995,6 +9007,26 @@
             "India"
         ],
         "uid": "industrialflowchemis22Sep2027_0"
+    },
+    {
+        "themes": [
+            "chem bio",
+            "computational/data"
+        ],
+        "regions": [
+            "Western Europe"
+        ],
+        "title": "Multiscale simulations of DNA in the era of model standardisation: From atomistic, through coarse-grained, to mesoscopic approaches",
+        "url": "https://www.cecam.org/workshop-details/multiscale-simulations-of-dna-in-the-era-of-model-standardisation-from-atomistic-through-coarse-grained-to-mesoscopic-approaches-1651",
+        "start_date": "22 Sep 2027",
+        "end_date": "24 Sep 2027",
+        "locations": [
+            "Lausanne, Switzerland"
+        ],
+        "countries": [
+            "Switzerland"
+        ],
+        "uid": "multiscalesimulation22Sep2027_0"
     },
     {
         "themes": [
@@ -8081,6 +9113,27 @@
     },
     {
         "themes": [
+            "computational/data",
+            "materials/polymers",
+            "physical/phys org"
+        ],
+        "regions": [
+            "Western Europe"
+        ],
+        "title": "Decoding glass & water: From hidden structures to emergent dynamics",
+        "url": "https://www.cecam.org/workshop-details/decoding-glass-and-water-from-hidden-structures-to-emergent-dynamics-1622",
+        "start_date": "27 Sep 2027",
+        "end_date": "01 Oct 2027",
+        "locations": [
+            "Trieste, Italy"
+        ],
+        "countries": [
+            "Italy"
+        ],
+        "uid": "decodingglasswaterfr27Sep2027_0"
+    },
+    {
+        "themes": [
             "environment/fuels",
             "materials/polymers",
             "process/engineering"
@@ -8102,6 +9155,26 @@
             "MT"
         ],
         "uid": "intlhydrogenconferen03Oct2027_0"
+    },
+    {
+        "themes": [
+            "computational/data",
+            "physical/phys org"
+        ],
+        "regions": [
+            "Western Europe"
+        ],
+        "title": "Time arrow in molecular systems: understanding energy dissipation & irreversibility at microscopic scales through computation, theory, & data science",
+        "url": "https://www.cecam.org/workshop-details/time-arrow-in-molecular-systems-understanding-energy-dissipation-and-irreversibility-at-microscopic-scales-through-computation-theory-and-data-science-1649",
+        "start_date": "04 Oct 2027",
+        "end_date": "06 Oct 2027",
+        "locations": [
+            "Lausanne, Switzerland"
+        ],
+        "countries": [
+            "Switzerland"
+        ],
+        "uid": "timearrowinmolecular04Oct2027_0"
     },
     {
         "themes": [
@@ -8150,6 +9223,27 @@
     },
     {
         "themes": [
+            "computational/data",
+            "materials/polymers",
+            "physical/phys org"
+        ],
+        "regions": [
+            "Western Europe"
+        ],
+        "title": "Machine learning methods for coarse-graining & soft matter simulations with ESPResSo",
+        "url": "https://www.cecam.org/workshop-details/machine-learning-methods-for-coarse-graining-and-soft-matter-simulations-with-espresso-1588",
+        "start_date": "11 Oct 2027",
+        "end_date": "15 Oct 2027",
+        "locations": [
+            "Stuttgart, Germany"
+        ],
+        "countries": [
+            "Germany"
+        ],
+        "uid": "machinelearningmetho11Oct2027_0"
+    },
+    {
+        "themes": [
             "catalysis",
             "environment/fuels",
             "process/engineering"
@@ -8187,6 +9281,26 @@
             "Netherlands"
         ],
         "uid": "innovationsinmilkpro12Oct2027_0"
+    },
+    {
+        "themes": [
+            "computational/data",
+            "materials/polymers"
+        ],
+        "regions": [
+            "Western Europe"
+        ],
+        "title": "Molecular Simulation & Engineering MolSimEng 2027",
+        "url": "https://www.cecam.org/workshop-details/molsimeng-2027-1616",
+        "start_date": "15 Oct 2027",
+        "end_date": null,
+        "locations": [
+            "Milan, Italy"
+        ],
+        "countries": [
+            "Italy"
+        ],
+        "uid": "molecularsimulatione15Oct2027_0"
     },
     {
         "themes": [
@@ -8272,6 +9386,27 @@
             "Switzerland"
         ],
         "uid": "cellpresssymposiumfu25Oct2027_0"
+    },
+    {
+        "themes": [
+            "computational/data",
+            "environment/fuels",
+            "materials/polymers"
+        ],
+        "regions": [
+            "Western Europe"
+        ],
+        "title": "Multiscale molecular modeling for energy & environment",
+        "url": "https://www.cecam.org/workshop-details/multiscale-molecular-modeling-for-energy-and-environment-1641",
+        "start_date": "27 Oct 2027",
+        "end_date": "29 Oct 2027",
+        "locations": [
+            "Lugano, Switzerland"
+        ],
+        "countries": [
+            "Switzerland"
+        ],
+        "uid": "multiscalemolecularm27Oct2027_0"
     },
     {
         "themes": [
@@ -8412,6 +9547,27 @@
     },
     {
         "themes": [
+            "careers",
+            "computational/data",
+            "physical/phys org"
+        ],
+        "regions": [
+            "Western Europe"
+        ],
+        "title": "Electronic Structure Library: Collaboration in an era of accelerated innovation (workshop)",
+        "url": "https://www.cecam.org/workshop-details/electronic-structure-library-collaboration-in-an-era-of-accelerated-innovation-1599",
+        "start_date": "09 Nov 2027",
+        "end_date": "11 Nov 2027",
+        "locations": [
+            "Trieste, Italy"
+        ],
+        "countries": [
+            "Italy"
+        ],
+        "uid": "electronicstructurel09Nov2027_0"
+    },
+    {
+        "themes": [
             "analytical",
             "automation",
             "careers",
@@ -8510,6 +9666,111 @@
     },
     {
         "themes": [
+            "computational/data",
+            "physical/phys org"
+        ],
+        "regions": [
+            "Western Europe"
+        ],
+        "title": "Mathematics for quantum dynamics",
+        "url": "https://www.cecam.org/workshop-details/mathematics-for-quantum-dynamics-1486",
+        "start_date": "23 Nov 2027",
+        "end_date": "25 Nov 2027",
+        "locations": [
+            "Lausanne, Switzerland"
+        ],
+        "countries": [
+            "Switzerland"
+        ],
+        "uid": "mathematicsforquantu23Nov2027_0"
+    },
+    {
+        "themes": [
+            "chem bio",
+            "computational/data",
+            "formulation/particle science",
+            "med chem",
+            "pharma industry"
+        ],
+        "regions": [
+            "Western Europe"
+        ],
+        "title": "Multiscale modeling for drug discovery & formulation",
+        "url": "https://www.cecam.org/workshop-details/multiscale-modeling-for-drug-discovery-and-formulation-1648",
+        "start_date": "01 Dec 2027",
+        "end_date": "03 Dec 2027",
+        "locations": [
+            "Lausanne, Switzerland"
+        ],
+        "countries": [
+            "Switzerland"
+        ],
+        "uid": "multiscalemodelingfo01Dec2027_0"
+    },
+    {
+        "themes": [
+            "chem bio",
+            "computational/data",
+            "med chem",
+            "pharma industry"
+        ],
+        "regions": [
+            "Western Europe"
+        ],
+        "title": "Therapeutic peptide design: From computational prediction to experimental validation",
+        "url": "https://www.cecam.org/workshop-details/therapeutic-peptide-design-from-computational-prediction-to-experimental-validation-1644",
+        "start_date": "14 Dec 2027",
+        "end_date": "16 Dec 2027",
+        "locations": [
+            "Lugano, Switzerland"
+        ],
+        "countries": [
+            "Switzerland"
+        ],
+        "uid": "therapeuticpeptidede14Dec2027_0"
+    },
+    {
+        "themes": [
+            "computational/data",
+            "physical/phys org"
+        ],
+        "regions": [
+            "Western Europe"
+        ],
+        "title": "Molecular Simulations MolSim 2028",
+        "url": "https://www.cecam.org/workshop-details/molsim-2028-1619",
+        "start_date": "03 Jan 2028",
+        "end_date": "14 Jan 2028",
+        "locations": [
+            "Amsterdam, Netherlands"
+        ],
+        "countries": [
+            "Netherlands"
+        ],
+        "uid": "molecularsimulations03Jan2028_0"
+    },
+    {
+        "themes": [
+            "computational/data",
+            "physical/phys org"
+        ],
+        "regions": [
+            "Western Europe"
+        ],
+        "title": "Frontiers in atomistic modelling of matter under electric bias",
+        "url": "https://www.cecam.org/workshop-details/frontiers-in-atomistic-modeling-of-matter-under-electric-bias-1652",
+        "start_date": "18 Jan 2028",
+        "end_date": "21 Jan 2028",
+        "locations": [
+            "Lausanne, Switzerland"
+        ],
+        "countries": [
+            "Switzerland"
+        ],
+        "uid": "frontiersinatomistic18Jan2028_0"
+    },
+    {
+        "themes": [
             "automation",
             "chem bio"
         ],
@@ -8584,6 +9845,27 @@
     {
         "themes": [
             "chem bio",
+            "computational/data",
+            "physical/phys org"
+        ],
+        "regions": [
+            "Western Europe"
+        ],
+        "title": "WaterEurope: Multiscale approach for large-scale simulations in hydrated bio-nano systems",
+        "url": "https://www.cecam.org/workshop-details/watereurope-multiscale-approach-for-large-scale-simulations-in-hydrated-bio-nano-systems-1640",
+        "start_date": "06 Mar 2028",
+        "end_date": "08 Mar 2028",
+        "locations": [
+            "Lausanne, Switzerland"
+        ],
+        "countries": [
+            "Switzerland"
+        ],
+        "uid": "watereuropemultiscal06Mar2028_0"
+    },
+    {
+        "themes": [
+            "chem bio",
             "safety"
         ],
         "regions": [
@@ -8603,6 +9885,46 @@
             "TN"
         ],
         "uid": "societyoftoxicologya19Mar2028_0"
+    },
+    {
+        "themes": [
+            "computational/data",
+            "physical/phys org"
+        ],
+        "regions": [
+            "Western Europe"
+        ],
+        "title": "From nonadiabatic couplings to electron–phonon matrix elements: Excited-state dynamics across molecules & materials",
+        "url": "https://www.cecam.org/workshop-details/from-nonadiabatic-couplings-to-electron-phonon-matrix-elements-excited-state-dynamics-across-molecules-and-materials-1638",
+        "start_date": "20 Mar 2028",
+        "end_date": "22 Mar 2028",
+        "locations": [
+            "Lausanne, Switzerland"
+        ],
+        "countries": [
+            "Switzerland"
+        ],
+        "uid": "fromnonadiabaticcoup20Mar2028_0"
+    },
+    {
+        "themes": [
+            "computational/data",
+            "physical/phys org"
+        ],
+        "regions": [
+            "Western Europe"
+        ],
+        "title": "Theoretical polaritonics: New perspectives, challenges, & directions",
+        "url": "https://www.cecam.org/workshop-details/theoretical-polaritonics-new-perspectives-challenges-and-directions-1647",
+        "start_date": "27 Mar 2028",
+        "end_date": "30 Mar 2028",
+        "locations": [
+            "Lausanne, Switzerland"
+        ],
+        "countries": [
+            "Switzerland"
+        ],
+        "uid": "theoreticalpolariton27Mar2028_0"
     },
     {
         "themes": [
@@ -8627,6 +9949,27 @@
             "TX"
         ],
         "uid": "aichespringmeetinggl02Apr2028_0"
+    },
+    {
+        "themes": [
+            "analytical",
+            "chem bio",
+            "computational/data"
+        ],
+        "regions": [
+            "Western Europe"
+        ],
+        "title": "Nanopores: From basic sciences to applications",
+        "url": "https://www.cecam.org/workshop-details/nanopores-from-basic-sciences-to-applications-1643",
+        "start_date": "03 Apr 2028",
+        "end_date": "06 Apr 2028",
+        "locations": [
+            "Lausanne, Switzerland"
+        ],
+        "countries": [
+            "Switzerland"
+        ],
+        "uid": "nanoporesfrombasicsc03Apr2028_0"
     },
     {
         "themes": [
