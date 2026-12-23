@@ -1,27 +1,6 @@
 [
     {
         "themes": [
-            "catalysis",
-            "materials/polymers",
-            "synthesis"
-        ],
-        "regions": [
-            "UK"
-        ],
-        "title": "Macrocyclic & supramolecular chemistry MASC meeting",
-        "url": "https://www.rsc.org/events/find-an-event/macrocyclic-and-supramolecular-chemistry-meeting-2026",
-        "start_date": "21 Dec 2026",
-        "end_date": "22 Dec 2026",
-        "locations": [
-            "Sheffield, UK"
-        ],
-        "countries": [
-            "UK"
-        ],
-        "uid": "macrocyclicsupramole21Dec2026_0"
-    },
-    {
-        "themes": [
             "computational/data",
             "physical/phys org"
         ],
@@ -10296,5 +10275,250 @@
             "AZ"
         ],
         "uid": "americaninstituteofc12Nov2028_0"
+    },
+    {
+        "themes": [
+            "automation",
+            "chem bio"
+        ],
+        "regions": [
+            "Western USA"
+        ],
+        "title": "Society for Laboratory Automation & Screening SLAS 2029",
+        "url": "https://www.slas.org/events-calendar/slas2029-international-conference-exhibition/",
+        "start_date": "03 Feb 2029",
+        "end_date": "07 Feb 2029",
+        "locations": [
+            "San Diego, CA, USA"
+        ],
+        "countries": [
+            "USA"
+        ],
+        "US_state": [
+            "CA"
+        ],
+        "uid": "societyforlaboratory03Feb2029_0"
+    },
+    {
+        "themes": [
+            "chem bio",
+            "safety"
+        ],
+        "regions": [
+            "Western USA"
+        ],
+        "title": "Society of Toxicology Annual Meeting & ToxExpo",
+        "url": "https://www.toxicology.org/about/history/annualmeeting.asp",
+        "start_date": "18 Mar 2029",
+        "end_date": "21 Mar 2029",
+        "locations": [
+            "Anaheim, CA, USA"
+        ],
+        "countries": [
+            "USA"
+        ],
+        "US_state": [
+            "CA"
+        ],
+        "uid": "societyoftoxicologya18Mar2029_0"
+    },
+    {
+        "themes": [
+            "analytical",
+            "physical/phys org"
+        ],
+        "regions": [
+            "Southern USA"
+        ],
+        "title": "American Society for Mass Spectrometry ASMS Annual Conference",
+        "url": "https://www.asms.org/conferences/annual-conference/future-annual-conferences",
+        "start_date": "03 Jun 2029",
+        "end_date": "07 Jun 2029",
+        "locations": [
+            "New Orleans, LA, USA"
+        ],
+        "countries": [
+            "USA"
+        ],
+        "US_state": [
+            "LA"
+        ],
+        "uid": "americansocietyforma03Jun2029_0"
+    },
+    {
+        "themes": [
+            "automation",
+            "chem bio"
+        ],
+        "regions": [
+            "Western Europe"
+        ],
+        "title": "Society for Laboratory Automation & Screening SLAS Europe 2029",
+        "url": "https://www.slas.org/events-calendar/slas-europe-2029-conference-and-exhibition/",
+        "start_date": "12 Jun 2029",
+        "end_date": "14 Jun 2029",
+        "locations": [
+            "Hamburg, Germany"
+        ],
+        "countries": [
+            "Germany"
+        ],
+        "uid": "societyforlaboratory12Jun2029_0"
+    },
+    {
+        "themes": [
+            "chem bio",
+            "computational/data",
+            "law/policy",
+            "pharma industry"
+        ],
+        "regions": [
+            "Eastern USA"
+        ],
+        "title": "BIO Intl Convention",
+        "url": "https://convention.bio.org/future-dates",
+        "start_date": "18 Jun 2029",
+        "end_date": "21 Jun 2029",
+        "locations": [
+            "Boston, MA, USA"
+        ],
+        "countries": [
+            "USA"
+        ],
+        "US_state": [
+            "MA"
+        ],
+        "uid": "biointlconvention18Jun2029_0"
+    },
+    {
+        "themes": [
+            "catalysis",
+            "materials/polymers",
+            "med chem",
+            "process/engineering",
+            "synthesis"
+        ],
+        "regions": [
+            "Eastern Europe"
+        ],
+        "title": "European Symposium on Organic Chemistry ESOC",
+        "url": "https://www.shd.org.rs/evropski-simpozijum-organske-hemije-25th-european-symposium-on-organic-chemistry-esoc/",
+        "start_date": "24 Jun 2029",
+        "end_date": "28 Jun 2029",
+        "locations": [
+            "Belgrade, Serbia"
+        ],
+        "countries": [
+            "Serbia"
+        ],
+        "uid": "europeansymposiumono24Jun2029_0"
+    },
+    {
+        "themes": [
+            "agrochemistry",
+            "analytical",
+            "automation",
+            "business",
+            "careers",
+            "catalysis",
+            "chem bio",
+            "computational/data",
+            "diversity",
+            "education",
+            "environment/fuels",
+            "formulation/particle science",
+            "history/philosophy",
+            "inorganic/nano",
+            "law/policy",
+            "materials/polymers",
+            "med chem",
+            "pharma industry",
+            "physical/phys org",
+            "process/engineering",
+            "safety",
+            "synthesis"
+        ],
+        "regions": [
+            "Western Europe"
+        ],
+        "title": "ILMAC (trade fair)",
+        "url": "https://scg.ch/component/eventbooking/ilmac29",
+        "start_date": "25 Sep 2029",
+        "end_date": "27 Sep 2029",
+        "locations": [
+            "Basel, Switzerland"
+        ],
+        "countries": [
+            "Switzerland"
+        ],
+        "uid": "ilmactradefair25Sep2029_0"
+    },
+    {
+        "themes": [
+            "chem bio",
+            "med chem",
+            "pharma industry"
+        ],
+        "regions": [
+            "Northern England"
+        ],
+        "title": "ELRIG Drug Discovery",
+        "url": "https://elrig.org/portfolio/drug-discovery-2029/",
+        "start_date": "24 Oct 2029",
+        "end_date": "25 Oct 2029",
+        "locations": [
+            "Liverpool, UK"
+        ],
+        "countries": [
+            "UK"
+        ],
+        "uid": "elrigdrugdiscovery24Oct2029_0"
+    },
+    {
+        "themes": [
+            "environment/fuels",
+            "process/engineering"
+        ],
+        "regions": [
+            "Eastern USA"
+        ],
+        "title": "AIChE Annual Meeting",
+        "url": "https://www.aiche.org/conferences/aiche-annual-meeting/2029",
+        "start_date": "28 Oct 2029",
+        "end_date": "01 Nov 2029",
+        "locations": [
+            "Boston, MA, USA"
+        ],
+        "countries": [
+            "USA"
+        ],
+        "US_state": [
+            "MA"
+        ],
+        "uid": "aicheannualmeeting28Oct2029_0"
+    },
+    {
+        "themes": [
+            "analytical",
+            "environment/fuels",
+            "safety"
+        ],
+        "regions": [
+            "North America"
+        ],
+        "title": "Society for Environmental Toxicology & Chemistry SETAC North America Annual Meeting",
+        "url": "https://www.setac.org/discover-events/global-meetings/setac-north-america-50th-annual-meeting.html",
+        "start_date": "05 Oct 2029",
+        "end_date": "08 Nov 2029",
+        "locations": [
+            "Honolulu, HI, USA"
+        ],
+        "countries": [
+            "USA"
+        ],
+        "US_state": [
+            "HI"
+        ],
+        "uid": "societyforenvironmen05Oct2029_0"
     }
 ]
