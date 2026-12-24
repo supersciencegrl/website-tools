@@ -2905,6 +2905,28 @@
     {
         "themes": [
             "chem bio",
+            "med chem",
+            "pharma industry",
+            "safety"
+        ],
+        "regions": [
+            "UK"
+        ],
+        "title": "Chemistry essentials for DMPK scientists (training course)",
+        "url": "https://www.dmdg.org/events/20270322/introduction.asp",
+        "start_date": "22 Mar 2027",
+        "end_date": "24 Mar 2027",
+        "locations": [
+            "Loughborough, UK"
+        ],
+        "countries": [
+            "UK"
+        ],
+        "uid": "chemistryessentialsf22Mar2027_0"
+    },
+    {
+        "themes": [
+            "chem bio",
             "safety"
         ],
         "regions": [
@@ -3792,6 +3814,28 @@
             "France"
         ],
         "uid": "bridgingaimoleculars19Apr2027_0"
+    },
+    {
+        "themes": [
+            "chem bio",
+            "med chem",
+            "pharma industry",
+            "safety"
+        ],
+        "regions": [
+            "UK"
+        ],
+        "title": "Intro to pharmacokinetic/pharmacodynamic concepts PK/PD (training course)",
+        "url": "https://www.dmdg.org/events/20270419/introduction.asp",
+        "start_date": "19 Apr 2027",
+        "end_date": "21 Apr 2027",
+        "locations": [
+            "Loughborough, UK"
+        ],
+        "countries": [
+            "UK"
+        ],
+        "uid": "introtopharmacokinet19Apr2027_0"
     },
     {
         "themes": [
@@ -5659,6 +5703,29 @@
     {
         "themes": [
             "careers",
+            "chem bio",
+            "med chem",
+            "pharma industry",
+            "safety"
+        ],
+        "regions": [
+            "UK"
+        ],
+        "title": "Drug Metabolism Discussion Group DMDG Early Career Meeting",
+        "url": "https://www.dmdg.org/events/",
+        "start_date": "15 Jun 2027",
+        "end_date": null,
+        "locations": [
+            "Nottingham, UK"
+        ],
+        "countries": [
+            "UK"
+        ],
+        "uid": "drugmetabolismdiscus15Jun2027_0"
+    },
+    {
+        "themes": [
+            "careers",
             "catalysis",
             "diversity",
             "med chem",
@@ -6118,6 +6185,29 @@
             "Lithuania"
         ],
         "uid": "algorithmicgeometryf21Jun2027_0"
+    },
+    {
+        "themes": [
+            "analytical",
+            "chem bio",
+            "med chem",
+            "pharma industry",
+            "safety"
+        ],
+        "regions": [
+            "UK"
+        ],
+        "title": "Methods for bioanalysis & drug metabolism (training course)",
+        "url": "https://www.dmdg.org/events/",
+        "start_date": "21 Jun 2027",
+        "end_date": "24 Jun 2027",
+        "locations": [
+            "Loughborough, UK"
+        ],
+        "countries": [
+            "UK"
+        ],
+        "uid": "methodsforbioanalysi21Jun2027_0"
     },
     {
         "themes": [
@@ -8349,6 +8439,27 @@
     },
     {
         "themes": [
+            "analytical",
+            "catalysis",
+            "materials/polymers"
+        ],
+        "regions": [
+            "Western Europe"
+        ],
+        "title": "Intl Symposium on Nano & Supramolecular Chemistry ISNSC2027",
+        "url": "https://www.isnsc2027.com/",
+        "start_date": "31 Aug 2027",
+        "end_date": "03 Sep 2027",
+        "locations": [
+            "Trieste, Italy"
+        ],
+        "countries": [
+            "Italy"
+        ],
+        "uid": "intlsymposiumonnanos31Aug2027_0"
+    },
+    {
+        "themes": [
             "materials/polymers",
             "synthesis"
         ],
@@ -8410,6 +8521,27 @@
     },
     {
         "themes": [
+            "analytical",
+            "chem bio",
+            "physical/phys org"
+        ],
+        "regions": [
+            "Western Europe"
+        ],
+        "title": "Intl Biophysics Congress",
+        "url": "https://www.iupab-ebsa-2027.org/",
+        "start_date": "05 Sep 2027",
+        "end_date": "09 Sep 2027",
+        "locations": [
+            "Berlin, Germany"
+        ],
+        "countries": [
+            "Germany"
+        ],
+        "uid": "intlbiophysicscongre05Sep2027_0"
+    },
+    {
+        "themes": [
             "catalysis",
             "environment/fuels"
         ],
@@ -8427,6 +8559,29 @@
             "Spain"
         ],
         "uid": "intlconferenceonsust06Sep2027_0"
+    },
+    {
+        "themes": [
+            "analytical",
+            "chem bio",
+            "med chem",
+            "pharma industry",
+            "safety"
+        ],
+        "regions": [
+            "UK"
+        ],
+        "title": "Drug Metabolism Discussion Group Open Meeting",
+        "url": "https://www.dmdg.org/events/",
+        "start_date": "07 Sep 2027",
+        "end_date": "09 Sep 2027",
+        "locations": [
+            "Cambridge, UK"
+        ],
+        "countries": [
+            "UK"
+        ],
+        "uid": "drugmetabolismdiscus07Sep2027_0"
     },
     {
         "themes": [
@@ -9182,6 +9337,29 @@
         "themes": [
             "analytical",
             "chem bio",
+            "med chem",
+            "pharma industry",
+            "safety"
+        ],
+        "regions": [
+            "UK"
+        ],
+        "title": "Fundamentals of DMPK (training course)",
+        "url": "https://www.dmdg.org/events/",
+        "start_date": "05 Oct 2027",
+        "end_date": "07 Oct 2027",
+        "locations": [
+            "Loughborough, UK"
+        ],
+        "countries": [
+            "UK"
+        ],
+        "uid": "fundamentalsofdmpktr05Oct2027_0"
+    },
+    {
+        "themes": [
+            "analytical",
+            "chem bio",
             "computational/data",
             "pharma industry"
         ],
@@ -9365,6 +9543,29 @@
             "Switzerland"
         ],
         "uid": "cellpresssymposiumfu25Oct2027_0"
+    },
+    {
+        "themes": [
+            "analytical",
+            "chem bio",
+            "med chem",
+            "pharma industry",
+            "safety"
+        ],
+        "regions": [
+            "UK"
+        ],
+        "title": "Drug Metabolism Discussion Group: Large Molecules (training course)",
+        "url": "https://www.dmdg.org/events/",
+        "start_date": "25 Oct 2027",
+        "end_date": "28 Oct 2027",
+        "locations": [
+            "Loughborough, UK"
+        ],
+        "countries": [
+            "UK"
+        ],
+        "uid": "drugmetabolismdiscus25Oct2027_0"
     },
     {
         "themes": [
@@ -9642,6 +9843,26 @@
             " Online"
         ],
         "uid": "stemlgbtqyou19Nov2027_0"
+    },
+    {
+        "themes": [
+            "analytical",
+            "environment/fuels"
+        ],
+        "regions": [
+            "Australasia"
+        ],
+        "title": "Surface Ocean–Lower Atmosphere Study SOLAS Open Science Conference",
+        "url": "https://solas.aconf.org/",
+        "start_date": "20 Nov 2027",
+        "end_date": "21 Nov 2027",
+        "locations": [
+            "Christchurch, New Zealand"
+        ],
+        "countries": [
+            "New Zealand"
+        ],
+        "uid": "surfaceocean–lowerat20Nov2027_0"
     },
     {
         "themes": [
@@ -10507,8 +10728,8 @@
             "North America"
         ],
         "title": "Society for Environmental Toxicology & Chemistry SETAC North America Annual Meeting",
-        "url": "https://www.setac.org/discover-events/global-meetings/setac-north-america-50th-annual-meeting.html",
-        "start_date": "05 Oct 2029",
+        "url": "https://www.setac.org/discover-events/ems-event-calendar/setac-north-america-50th-annual-meeting.html",
+        "start_date": "05 Nov 2029",
         "end_date": "08 Nov 2029",
         "locations": [
             "Honolulu, HI, USA"
@@ -10519,6 +10740,6 @@
         "US_state": [
             "HI"
         ],
-        "uid": "societyforenvironmen05Oct2029_0"
+        "uid": "societyforenvironmen05Nov2029_0"
     }
 ]
