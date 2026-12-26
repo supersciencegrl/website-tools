@@ -22,6 +22,29 @@
     {
         "themes": [
             "analytical",
+            "automation",
+            "computational/data",
+            "environment/fuels",
+            "materials/polymers"
+        ],
+        "regions": [
+            "UK"
+        ],
+        "title": "High-throughput materials science for solar fuels & chemicals",
+        "url": "https://www.uksaf.net/",
+        "start_date": "05 Jan 2027",
+        "end_date": null,
+        "locations": [
+            "London, UK"
+        ],
+        "countries": [
+            "UK"
+        ],
+        "uid": "highthroughputmateri05Jan2027_0"
+    },
+    {
+        "themes": [
+            "analytical",
             "chem bio",
             "history/philosophy",
             "materials/polymers",
@@ -240,6 +263,50 @@
     },
     {
         "themes": [
+            "analytical",
+            "environment/fuels"
+        ],
+        "regions": [
+            "Asia"
+        ],
+        "title": "Marine sensing technologies",
+        "url": "https://natureconferences.streamgo.live/marine-sensing-technologies/lobby",
+        "start_date": "11 Jan 2027",
+        "end_date": "12 Jan 2027",
+        "locations": [
+            "Guangzhou, China"
+        ],
+        "countries": [
+            "China"
+        ],
+        "uid": "marinesensingtechnol11Jan2027_0"
+    },
+    {
+        "themes": [
+            "business",
+            "chem bio",
+            "pharma industry"
+        ],
+        "regions": [
+            "Western USA"
+        ],
+        "title": "Biotech Showcase (partnering/expo; in-person)",
+        "url": "https://informaconnect.com/biotech-showcase/",
+        "start_date": "11 Jan 2027",
+        "end_date": "13 Jan 2027",
+        "locations": [
+            "San Francisco, CA, USA"
+        ],
+        "countries": [
+            "USA"
+        ],
+        "US_state": [
+            "CA"
+        ],
+        "uid": "biotechshowcasepartn11Jan2027_0"
+    },
+    {
+        "themes": [
             "chem bio",
             "computational/data",
             "physical/phys org"
@@ -409,6 +476,48 @@
     },
     {
         "themes": [
+            "business",
+            "chem bio",
+            "pharma industry"
+        ],
+        "regions": [
+            "UK"
+        ],
+        "title": "York & North Yorkshire life sciences forum",
+        "url": "https://bionow.glueup.com/event/york-and-north-yorkshire-life-sciences-forum-2027-197831/",
+        "start_date": "14 Jan 2027",
+        "end_date": null,
+        "locations": [
+            "York, UK"
+        ],
+        "countries": [
+            "UK"
+        ],
+        "uid": "yorknorthyorkshireli14Jan2027_0"
+    },
+    {
+        "themes": [
+            "formulation/particle science",
+            "pharma industry",
+            "process/engineering"
+        ],
+        "regions": [
+            "Western Europe"
+        ],
+        "title": "Emulsionen von der Entwicklung bis zur Produktion (German language)",
+        "url": "https://www.apv-mainz.de/veranstaltungen/seminare/details/seminar/7091.html",
+        "start_date": "14 Jan 2027",
+        "end_date": "15 Jan 2027",
+        "locations": [
+            "Neuenburg am Rhein, Germany"
+        ],
+        "countries": [
+            "Germany"
+        ],
+        "uid": "emulsionenvonderentw14Jan2027_0"
+    },
+    {
+        "themes": [
             "careers",
             "computational/data",
             "physical/phys org"
@@ -471,6 +580,26 @@
             "CA"
         ],
         "uid": "gordonresearchconfer17Jan2027_0"
+    },
+    {
+        "themes": [
+            "careers",
+            "education"
+        ],
+        "regions": [
+            "Asia"
+        ],
+        "title": "RSC Meet the Editors",
+        "url": "https://www.rsc.org/events/find-an-event/rsc-meet-the-editors-iisc-bangalore,-india",
+        "start_date": "18 Jan 2027",
+        "end_date": null,
+        "locations": [
+            "Bangalore, India"
+        ],
+        "countries": [
+            "India"
+        ],
+        "uid": "rscmeettheeditors18Jan2027_0"
     },
     {
         "themes": [
@@ -634,13 +763,34 @@
     },
     {
         "themes": [
+            "business",
+            "chem bio",
+            "pharma industry"
+        ],
+        "regions": [
+            "Online"
+        ],
+        "title": "Biotech Showcase (partnering/expo; online)",
+        "url": "https://informaconnect.com/biotech-showcase/",
+        "start_date": "19 Jan 2027",
+        "end_date": "20 Jan 2027",
+        "locations": [
+            "Online"
+        ],
+        "countries": [
+            "Online"
+        ],
+        "uid": "biotechshowcasepartn19Jan2027_0"
+    },
+    {
+        "themes": [
             "formulation/particle science",
             "pharma industry"
         ],
         "regions": [
             "Western USA"
         ],
-        "title": "Opthalmic drug delivery summit",
+        "title": "Ophthalmic drug delivery summit",
         "url": "https://ophthalmic-drug-delivery.com/",
         "start_date": "19 Jan 2027",
         "end_date": "21 Jan 2027",
@@ -653,7 +803,48 @@
         "US_state": [
             "CA"
         ],
-        "uid": "opthalmicdrugdeliver19Jan2027_0"
+        "uid": "ophthalmicdrugdelive19Jan2027_0"
+    },
+    {
+        "themes": [
+            "analytical",
+            "materials/polymers",
+            "physical/phys org"
+        ],
+        "regions": [
+            "Asia"
+        ],
+        "title": "Atomic-level characterizations for new materials and devices ALC-W'27",
+        "url": "https://microbeamanalysis.jp/alc-w/",
+        "start_date": "19 Jan 2027",
+        "end_date": "23 Jan 2027",
+        "locations": [
+            "Hokkaido, Japan"
+        ],
+        "countries": [
+            "Japan"
+        ],
+        "uid": "atomiclevelcharacter19Jan2027_0"
+    },
+    {
+        "themes": [
+            "careers",
+            "education"
+        ],
+        "regions": [
+            "Asia"
+        ],
+        "title": "RSC Meet the Editors",
+        "url": "https://www.rsc.org/events/find-an-event/rsc-meet-the-editors-iit-madras,-india",
+        "start_date": "20 Jan 2027",
+        "end_date": null,
+        "locations": [
+            "Chennai, India"
+        ],
+        "countries": [
+            "India"
+        ],
+        "uid": "rscmeettheeditors20Jan2027_0"
     },
     {
         "themes": [
@@ -714,6 +905,50 @@
             "India"
         ],
         "uid": "intlconferenceonnano21Jan2027_0"
+    },
+    {
+        "themes": [
+            "analytical",
+            "chem bio",
+            "physical/phys org"
+        ],
+        "regions": [
+            "UK"
+        ],
+        "title": "British Mass Spectrometry Society BMSS Biomacromolecular Structure Special Interest Group SIG Meeting",
+        "url": "https://www.bmss.org.uk/biomacromolecular-structure-sig-meeting-2027/",
+        "start_date": "21 Jan 2027",
+        "end_date": "22 Jan 2027",
+        "locations": [
+            "Manchester, UK"
+        ],
+        "countries": [
+            "UK"
+        ],
+        "uid": "britishmassspectrome21Jan2027_0"
+    },
+    {
+        "themes": [
+            "automation",
+            "computational/data",
+            "formulation/particle science",
+            "pharma industry",
+            "process/engineering"
+        ],
+        "regions": [
+            "Western Europe"
+        ],
+        "title": "Arbeitsgemeinschaft für Pharmazeutische Verfahrenstechnik APV winter conference: AI/ML in drug product development & manufacturing",
+        "url": "https://www.apv-mainz.de/veranstaltungen/seminare/details/seminar/7094.html",
+        "start_date": "21 Jan 2027",
+        "end_date": "22 Jan 2027",
+        "locations": [
+            "Frankfurt, Germany"
+        ],
+        "countries": [
+            "Germany"
+        ],
+        "uid": "arbeitsgemeinschaftf21Jan2027_0"
     },
     {
         "themes": [
@@ -797,6 +1032,46 @@
     },
     {
         "themes": [
+            "careers",
+            "education"
+        ],
+        "regions": [
+            "Asia"
+        ],
+        "title": "RSC Meet the Editors",
+        "url": "https://www.rsc.org/events/find-an-event/rsc-meet-the-editors-iit-guwahati,-india",
+        "start_date": "22 Jan 2027",
+        "end_date": null,
+        "locations": [
+            "Guwahati, India"
+        ],
+        "countries": [
+            "India"
+        ],
+        "uid": "rscmeettheeditors22Jan2027_0"
+    },
+    {
+        "themes": [
+            "analytical",
+            "physical/phys org"
+        ],
+        "regions": [
+            "Northern Europe"
+        ],
+        "title": "Norwegian Meeting in Mass Spectrometry NSMS",
+        "url": "https://kemisamfundet.se/event/20th-norwegian-meeting-in-mass-spectrometry-in-geilo-24-27-jan-2027/",
+        "start_date": "24 Jan 2027",
+        "end_date": "27 Jan 2027",
+        "locations": [
+            "Geilo, Norway"
+        ],
+        "countries": [
+            "Norway"
+        ],
+        "uid": "norwegianmeetinginma24Jan2027_0"
+    },
+    {
+        "themes": [
             "catalysis",
             "chem bio",
             "inorganic/nano"
@@ -869,7 +1144,7 @@
             "physical/phys org"
         ],
         "regions": [
-            "Western USA"
+            "Western Europe"
         ],
         "title": "Automating atomistic machine learning",
         "url": "https://www.cecam.org/workshop-details/automating-atomistic-machine-learning-1494",
@@ -916,7 +1191,7 @@
         "regions": [
             "Eastern USA"
         ],
-        "title": "NIST Fundamentals of Metrology Seminar",
+        "title": "NIST Fundamentals of Metrology",
         "url": "https://www.nist.gov/news-events/events/2027/01/nist-owm-fundamentals-metrology-seminar-january-2027",
         "start_date": "25 Jan 2027",
         "end_date": "29 Jan 2027",
@@ -974,6 +1249,49 @@
     },
     {
         "themes": [
+            "analytical",
+            "physical/phys org"
+        ],
+        "regions": [
+            "UK"
+        ],
+        "title": "British Mass Spectrometry Society BMSS Ambient Ionization Special Interest Group SIG Meeting",
+        "url": "https://www.bmss.org.uk/bmss-ambient-ionisation-sig-meeting-2027/",
+        "start_date": "27 Jan 2027",
+        "end_date": null,
+        "locations": [
+            "Leicester, UK"
+        ],
+        "countries": [
+            "UK"
+        ],
+        "uid": "britishmassspectrome27Jan2027_0"
+    },
+    {
+        "themes": [
+            "chem bio",
+            "materials/polymers",
+            "med chem",
+            "pharma industry",
+            "synthesis"
+        ],
+        "regions": [
+            "Western Europe"
+        ],
+        "title": "Encuentro Peptídico Ibérico EPI: Iberian peptide meeting",
+        "url": "https://www.eurpepsoc.com/events/xx-iberian-peptide-meeting-epi-26/",
+        "start_date": "27 Jan 2027",
+        "end_date": "29 Jan 2027",
+        "locations": [
+            "Barcelona, Spain"
+        ],
+        "countries": [
+            "Spain"
+        ],
+        "uid": "encuentropeptídicoib27Jan2027_0"
+    },
+    {
+        "themes": [
             "chem bio",
             "computational/data",
             "pharma industry"
@@ -1015,6 +1333,26 @@
             "UK"
         ],
         "uid": "newstartersinaiforch28Jan2027_0"
+    },
+    {
+        "themes": [
+            "careers",
+            "education"
+        ],
+        "regions": [
+            "Northern Europe"
+        ],
+        "title": "Berzeliusdagarna (high school outreach)",
+        "url": "https://berzeliusdagarna.se/",
+        "start_date": "29 Jan 2027",
+        "end_date": "30 Jan 2027",
+        "locations": [
+            "Stockholm, Sweden"
+        ],
+        "countries": [
+            "Sweden"
+        ],
+        "uid": "berzeliusdagarnahigh29Jan2027_0"
     },
     {
         "themes": [
@@ -1183,6 +1521,28 @@
             "UK"
         ],
         "uid": "pfasalternativesshow03Feb2027_0"
+    },
+    {
+        "themes": [
+            "business",
+            "careers",
+            "chem bio",
+            "pharma industry"
+        ],
+        "regions": [
+            "UK"
+        ],
+        "title": "Biotech & Beers (networking)",
+        "url": "https://bionow.glueup.com/event/biotech-beers-2027-liverpool-197784/",
+        "start_date": "03 Feb 2027",
+        "end_date": null,
+        "locations": [
+            "Liverpool, UK"
+        ],
+        "countries": [
+            "UK"
+        ],
+        "uid": "biotechbeersnetworki03Feb2027_0"
     },
     {
         "themes": [
@@ -1381,7 +1741,7 @@
         "regions": [
             "Western Europe"
         ],
-        "title": "Expanding the landscape of membrane-bound targets, GPCR's, & beyond",
+        "title": "Expanding the landscape of membrane-bound targets, GPCRs, & beyond",
         "url": "https://elrig.org/portfolio/expanding-the-landscape-of-membrane-bound-targets-gpcrs-and-beyond/",
         "start_date": "11 Feb 2027",
         "end_date": null,
@@ -1392,6 +1752,49 @@
             "Germany"
         ],
         "uid": "expandingthelandscap11Feb2027_0"
+    },
+    {
+        "themes": [
+            "business",
+            "careers",
+            "chem bio",
+            "pharma industry"
+        ],
+        "regions": [
+            "Scotland"
+        ],
+        "title": "Biotech & Beers (networking)",
+        "url": "https://bionow.glueup.com/event/biotech-beers-2027-edinburgh-203462/",
+        "start_date": "11 Feb 2027",
+        "end_date": null,
+        "locations": [
+            "Edinburgh, Scotland, UK"
+        ],
+        "countries": [
+            "UK"
+        ],
+        "uid": "biotechbeersnetworki11Feb2027_0"
+    },
+    {
+        "themes": [
+            "analytical",
+            "chem bio",
+            "process/engineering"
+        ],
+        "regions": [
+            "Western Europe"
+        ],
+        "title": "Day of life sciences: Sensing the future: Advances in process analytics",
+        "url": "https://scg.ch/component/eventbooking/dls27",
+        "start_date": "11 Feb 2027",
+        "end_date": null,
+        "locations": [
+            "Wädenswil, Switzerland"
+        ],
+        "countries": [
+            "Switzerland"
+        ],
+        "uid": "dayoflifesciencessen11Feb2027_0"
     },
     {
         "themes": [
@@ -1479,6 +1882,26 @@
             "Global"
         ],
         "uid": "iupacglobalwomensbre16Feb2027_0"
+    },
+    {
+        "themes": [
+            "formulation/particle science",
+            "pharma industry"
+        ],
+        "regions": [
+            "Online"
+        ],
+        "title": "Insights into nose-to-brain drug delivery",
+        "url": "https://www.apv-mainz.de/veranstaltungen/seminare/details/seminar/7095.html",
+        "start_date": "16 Feb 2027",
+        "end_date": null,
+        "locations": [
+            "Online"
+        ],
+        "countries": [
+            "Online"
+        ],
+        "uid": "insightsintonosetobr16Feb2027_0"
     },
     {
         "themes": [
@@ -1754,6 +2177,71 @@
     },
     {
         "themes": [
+            "analytical",
+            "automation",
+            "pharma industry",
+            "process/engineering"
+        ],
+        "regions": [
+            "Western Europe"
+        ],
+        "title": "Continuous manufacturing conference",
+        "url": "https://www.apv-mainz.de/veranstaltungen/seminare/details/seminar/7096.html",
+        "start_date": "23 Feb 2027",
+        "end_date": "24 Feb 2027",
+        "locations": [
+            "Ghent, Belgium"
+        ],
+        "countries": [
+            "Belgium"
+        ],
+        "uid": "continuousmanufactur23Feb2027_0"
+    },
+    {
+        "themes": [
+            "analytical",
+            "chem bio",
+            "environment/fuels",
+            "law/policy"
+        ],
+        "regions": [
+            "Online"
+        ],
+        "title": "Emerging directions in agrochemical & crop protection science",
+        "url": "https://www.acs.org/events/all-events/emerging-directions-in-agrochemical-and-crop-protection-science.html",
+        "start_date": "23 Feb 2027",
+        "end_date": "26 Feb 2027",
+        "locations": [
+            "Online"
+        ],
+        "countries": [
+            "Online"
+        ],
+        "uid": "emergingdirectionsin23Feb2027_0"
+    },
+    {
+        "themes": [
+            "law/policy",
+            "pharma industry",
+            "process/engineering"
+        ],
+        "regions": [
+            "Online"
+        ],
+        "title": "Grundlagenseminar Sekundärpackmittel am Beispiel Faltschachteln und Packungsbeilagen (German language)",
+        "url": "https://www.apv-mainz.de/veranstaltungen/seminare/details/seminar/7090.html",
+        "start_date": "24 Feb 2027",
+        "end_date": null,
+        "locations": [
+            "Online"
+        ],
+        "countries": [
+            "Online"
+        ],
+        "uid": "grundlagenseminarsek24Feb2027_0"
+    },
+    {
+        "themes": [
             "chem bio",
             "formulation/particle science",
             "pharma industry",
@@ -1773,6 +2261,31 @@
             "Ireland"
         ],
         "uid": "oligospeptidesconfex24Feb2027_0"
+    },
+    {
+        "themes": [
+            "computational/data",
+            "inorganic/nano",
+            "materials/polymers",
+            "physical/phys org"
+        ],
+        "regions": [
+            "Southern USA"
+        ],
+        "title": "Quantum matters in materials science QMMS (workshop)",
+        "url": "https://www.nist.gov/news-events/events/2027/02/6th-nist-quantum-matters-material-sciences-qmms-workshop",
+        "start_date": "24 Feb 2027",
+        "end_date": "25 Feb 2027",
+        "locations": [
+            "Gaithersburg, MD, USA"
+        ],
+        "countries": [
+            "USA"
+        ],
+        "US_state": [
+            "MD"
+        ],
+        "uid": "quantummattersinmate24Feb2027_0"
     },
     {
         "themes": [
@@ -1844,6 +2357,29 @@
     {
         "themes": [
             "chem bio",
+            "formulation/particle science",
+            "materials/polymers",
+            "pharma industry",
+            "physical/phys org"
+        ],
+        "regions": [
+            "Asia"
+        ],
+        "title": "Gel Symposium: Joint Intl Symposium on Polymer Gels & Biomedical Polymers",
+        "url": "https://gelsymposium.com/",
+        "start_date": "28 Feb 2027",
+        "end_date": "03 Mar 2027",
+        "locations": [
+            "Taipei, Taiwan"
+        ],
+        "countries": [
+            "Taiwan"
+        ],
+        "uid": "gelsymposiumjointint28Feb2027_0"
+    },
+    {
+        "themes": [
+            "chem bio",
             "computational/data",
             "safety"
         ],
@@ -1869,29 +2405,6 @@
         "themes": [
             "chem bio",
             "pharma industry"
-        ],
-        "regions": [
-            "Western USA"
-        ],
-        "title": "Gordon Research Conference: IGF & Insulin System in Physiology & Disease",
-        "url": "https://www.grc.org/igf-and-insulin-system-in-physiology-and-disease-conference/2027/",
-        "start_date": "28 Feb 2027",
-        "end_date": "05 Mar 2027",
-        "locations": [
-            "Ventura, CA, USA"
-        ],
-        "countries": [
-            "USA"
-        ],
-        "US_state": [
-            "CA"
-        ],
-        "uid": "gordonresearchconfer28Feb2027_0"
-    },
-    {
-        "themes": [
-            "analytical",
-            "materials/polymers"
         ],
         "regions": [
             "Western USA"
@@ -2059,6 +2572,51 @@
     },
     {
         "themes": [
+            "chem bio",
+            "med chem",
+            "pharma industry"
+        ],
+        "regions": [
+            "Eastern USA"
+        ],
+        "title": "GPCRs-Targeted Drug Discovery Summit",
+        "url": "https://gpcrs-drugdiscovery.com/",
+        "start_date": "02 Mar 2027",
+        "end_date": "04 Mar 2027",
+        "locations": [
+            "Boston, MA, USA"
+        ],
+        "countries": [
+            "USA"
+        ],
+        "US_state": [
+            "MA"
+        ],
+        "uid": "gpcrstargeteddrugdis02Mar2027_0"
+    },
+    {
+        "themes": [
+            "inorganic/nano",
+            "materials/polymers",
+            "physical/phys org"
+        ],
+        "regions": [
+            "Asia"
+        ],
+        "title": "Intl Symposium on Advanced Plasma Science & its Applications for Nitrides & Nanomaterials/Intl Conference on Plasma-Nano Technology & Science",
+        "url": "https://www.isplasma.jp/index.html",
+        "start_date": "02 Mar 2027",
+        "end_date": "06 Mar 2027",
+        "locations": [
+            "Nagoya, Japan"
+        ],
+        "countries": [
+            "Japan"
+        ],
+        "uid": "intlsymposiumonadvan02Mar2027_0"
+    },
+    {
+        "themes": [
             "catalysis",
             "inorganic/nano",
             "materials/polymers",
@@ -2098,6 +2656,27 @@
             "UK"
         ],
         "uid": "bionowawardsceremony04Mar2027_0"
+    },
+    {
+        "themes": [
+            "business",
+            "environment/fuels",
+            "materials/polymers"
+        ],
+        "regions": [
+            "Asia"
+        ],
+        "title": "Solar & Storage Live",
+        "url": "https://www.terrapinn.com/exhibition/solar-storage-live-thailand",
+        "start_date": "04 Mar 2027",
+        "end_date": "05 Mar 2027",
+        "locations": [
+            "Bangkok, Thailand"
+        ],
+        "countries": [
+            "Thailand"
+        ],
+        "uid": "solarstoragelive04Mar2027_0"
     },
     {
         "themes": [
@@ -2313,6 +2892,27 @@
     },
     {
         "themes": [
+            "chem bio",
+            "med chem",
+            "pharma industry"
+        ],
+        "regions": [
+            "UK"
+        ],
+        "title": "Advanced Therapies UK 2027",
+        "url": "https://www.terrapinn.com/congress/advanced-therapies",
+        "start_date": "09 Mar 2027",
+        "end_date": "10 Mar 2027",
+        "locations": [
+            "London, UK"
+        ],
+        "countries": [
+            "UK"
+        ],
+        "uid": "advancedtherapiesuk209Mar2027_0"
+    },
+    {
+        "themes": [
             "automation",
             "computational/data",
             "process/engineering"
@@ -2398,6 +2998,47 @@
     },
     {
         "themes": [
+            "formulation/particle science"
+        ],
+        "regions": [
+            "UK"
+        ],
+        "title": "Innovations in road & bridge infrastructure",
+        "url": "https://www.soci.org/events/construction-materials-group/2027/innovations-in-road-and-bridge-infrastructure",
+        "start_date": "10 Mar 2027",
+        "end_date": null,
+        "locations": [
+            "London, UK"
+        ],
+        "countries": [
+            "UK"
+        ],
+        "uid": "innovationsinroadbri10Mar2027_0"
+    },
+    {
+        "themes": [
+            "business",
+            "computational/data",
+            "formulation/particle science",
+            "materials/polymers"
+        ],
+        "regions": [
+            "Western Europe"
+        ],
+        "title": "Frontiers in digital chemistry: Polymers & consumer packaged goods CPG industry summit",
+        "url": "https://events.bizzabo.com/EU_IndustrySummit2027",
+        "start_date": "10 Mar 2027",
+        "end_date": "11 Mar 2027",
+        "locations": [
+            "Heidelberg, Germany"
+        ],
+        "countries": [
+            "Germany"
+        ],
+        "uid": "frontiersindigitalch10Mar2027_0"
+    },
+    {
+        "themes": [
             "computational/data",
             "materials/polymers"
         ],
@@ -2415,6 +3056,27 @@
             "France"
         ],
         "uid": "selfassemblyofmateri10Mar2027_0"
+    },
+    {
+        "themes": [
+            "business",
+            "careers",
+            "chem bio"
+        ],
+        "regions": [
+            "Online"
+        ],
+        "title": "Bionow life sciences online careers fair",
+        "url": "https://bionow.glueup.com/event/bionow-life-sciences-online-careers-fair-2027-198165/",
+        "start_date": "11 Mar 2027",
+        "end_date": null,
+        "locations": [
+            "Online"
+        ],
+        "countries": [
+            "Online"
+        ],
+        "uid": "bionowlifescienceson11Mar2027_0"
     },
     {
         "themes": [
@@ -2436,6 +3098,30 @@
             "UK"
         ],
         "uid": "whosnewinseparations12Mar2027_0"
+    },
+    {
+        "themes": [
+            "careers",
+            "education",
+            "process/engineering"
+        ],
+        "regions": [
+            "Southern USA"
+        ],
+        "title": "AIChE Southwest student regional conference",
+        "url": "https://www.aiche.org/conferences/students-southwest-regional-conference/2027",
+        "start_date": "12 Mar 2027",
+        "end_date": "13 Mar 2027",
+        "locations": [
+            "Lake Charles, LA, USA"
+        ],
+        "countries": [
+            "USA"
+        ],
+        "US_state": [
+            "LA"
+        ],
+        "uid": "aichesouthweststuden12Mar2027_0"
     },
     {
         "themes": [
@@ -2484,6 +3170,26 @@
     {
         "themes": [
             "environment/fuels",
+            "process/engineering"
+        ],
+        "regions": [
+            "Asia"
+        ],
+        "title": "Intl conference on bioresource technology for bioenergy, bioproducts, & environmental sustainability",
+        "url": "https://www.elsevier.com/en-in/events/conferences/all/international-conference-on-bioresource-technology-for-bioenergy-bioproducts-and-environmental-sustainability",
+        "start_date": "15 Mar 2027",
+        "end_date": "17 Mar 2027",
+        "locations": [
+            "Kuala Lumpur, Malaysia"
+        ],
+        "countries": [
+            "Malaysia"
+        ],
+        "uid": "intlconferenceonbior15Mar2027_0"
+    },
+    {
+        "themes": [
+            "environment/fuels",
             "process/engineering",
             "safety"
         ],
@@ -2507,32 +3213,55 @@
     },
     {
         "themes": [
-            "agrochemistry",
-            "analytical",
-            "automation",
-            "business",
-            "careers",
-            "catalysis",
-            "chem bio",
-            "computational/data",
-            "diversity",
-            "education",
-            "environment/fuels",
             "formulation/particle science",
-            "history/philosophy",
-            "inorganic/nano",
-            "law/policy",
             "materials/polymers",
-            "med chem",
             "pharma industry",
-            "physical/phys org",
-            "process/engineering",
-            "safety",
-            "synthesis"
+            "process/engineering"
         ],
         "regions": [
-            "Southern USA",
-            "Online"
+            "Western Europe"
+        ],
+        "title": "Introduction to amorphous solid dispersions: Fundamentals & laboratory practice",
+        "url": "https://www.apv-mainz.de/veranstaltungen/seminare/details/seminar/7110.html",
+        "start_date": "16 Mar 2027",
+        "end_date": "17 Mar 2027",
+        "locations": [
+            "Dortmund, Germany"
+        ],
+        "countries": [
+            "Germany"
+        ],
+        "uid": "introductiontoamorph16Mar2027_0"
+    },
+    {
+        "themes": [
+            "computational/data",
+            "formulation/particle science",
+            "pharma industry"
+        ],
+        "regions": [
+            "Western Europe"
+        ],
+        "title": "Computer-aided drug product design",
+        "url": "https://www.apv-mainz.de/veranstaltungen/seminare/details/seminar/7105.html",
+        "start_date": "16 Mar 2027",
+        "end_date": "17 Mar 2027",
+        "locations": [
+            "Braunschweig, Germany"
+        ],
+        "countries": [
+            "Germany"
+        ],
+        "uid": "computeraideddrugpro16Mar2027_0"
+    },
+    {
+        "themes": [
+            "automation",
+            "business",
+            "computational/data"
+        ],
+        "regions": [
+            "Western Europe"
         ],
         "title": "Paperless Lab Academy Europe",
         "url": "https://www.paperlesslabacademy.com/europe-2027/",
@@ -2545,6 +3274,27 @@
             "Spain"
         ],
         "uid": "paperlesslabacademye16Mar2027_0"
+    },
+    {
+        "themes": [
+            "business",
+            "environment/fuels",
+            "materials/polymers"
+        ],
+        "regions": [
+            "Africa"
+        ],
+        "title": "Solar & Storage Live Africa 2027",
+        "url": "https://www.terrapinn.com/exhibition/solar-storage-live-africa",
+        "start_date": "16 Mar 2027",
+        "end_date": "18 Mar 2027",
+        "locations": [
+            "Johannesburg, South Africa"
+        ],
+        "countries": [
+            "South Africa"
+        ],
+        "uid": "solarstorageliveafri16Mar2027_0"
     },
     {
         "themes": [
@@ -2654,6 +3404,28 @@
     },
     {
         "themes": [
+            "formulation/particle science",
+            "materials/polymers",
+            "pharma industry",
+            "process/engineering"
+        ],
+        "regions": [
+            "Western Europe"
+        ],
+        "title": "Mastering amorphous solid dispersions from materials science to robust manufacturing",
+        "url": "https://www.apv-mainz.de/veranstaltungen/seminare/details/seminar/7111.html",
+        "start_date": "17 Mar 2027",
+        "end_date": "18 Mar 2027",
+        "locations": [
+            "Mainz, Germany"
+        ],
+        "countries": [
+            "Germany"
+        ],
+        "uid": "masteringamorphousso17Mar2027_0"
+    },
+    {
+        "themes": [
             "chem bio",
             "computational/data",
             "formulation/particle science",
@@ -2728,6 +3500,27 @@
     },
     {
         "themes": [
+            "business",
+            "chem bio",
+            "pharma industry"
+        ],
+        "regions": [
+            "UK"
+        ],
+        "title": "NextGen Biomed: Unlocking future insights in biologics R&D",
+        "url": "https://oxfordglobal.com/nextgen-biomed/events/nextgen-biomed",
+        "start_date": "18 Mar 2027",
+        "end_date": "19 Mar 2027",
+        "locations": [
+            "London, UK"
+        ],
+        "countries": [
+            "UK"
+        ],
+        "uid": "nextgenbiomedunlocki18Mar2027_0"
+    },
+    {
+        "themes": [
             "chem bio",
             "pharma industry"
         ],
@@ -2766,6 +3559,51 @@
             "UK"
         ],
         "uid": "bmcssymposiumonmaste19Mar2027_0"
+    },
+    {
+        "themes": [
+            "chem bio",
+            "formulation/particle science",
+            "physical/phys org"
+        ],
+        "regions": [
+            "Scotland"
+        ],
+        "title": "SCI Colloid & Surface Chemistry/RSC Colloid & Interface Science McBain Medal Symposium",
+        "url": "https://www.soci.org/events/colloid-and-surface-chemistry-group/2027/mcbain-medal-2026",
+        "start_date": "19 Mar 2027",
+        "end_date": null,
+        "locations": [
+            "Edinburgh, Scotland, UK"
+        ],
+        "countries": [
+            "UK"
+        ],
+        "uid": "scicolloidsurfaceche19Mar2027_0"
+    },
+    {
+        "themes": [
+            "careers",
+            "education",
+            "process/engineering"
+        ],
+        "regions": [
+            "Eastern USA"
+        ],
+        "title": "AIChE Mid-Atlantic student regional conference",
+        "url": "https://www.aiche.org/conferences/students-mid-atlantic-student-regional-conference/2027",
+        "start_date": "20 Mar 2027",
+        "end_date": "21 Mar 2027",
+        "locations": [
+            "Princeton, NJ, USA"
+        ],
+        "countries": [
+            "USA"
+        ],
+        "US_state": [
+            "NJ"
+        ],
+        "uid": "aichemidatlanticstud20Mar2027_0"
     },
     {
         "themes": [
@@ -2904,6 +3742,26 @@
     },
     {
         "themes": [
+            "analytical",
+            "physical/phys org"
+        ],
+        "regions": [
+            "Scotland"
+        ],
+        "title": "Thermal Analysis & Calorimetry Conference TAC2027",
+        "url": "https://www.rsc.org/events/find-an-event/tac2027",
+        "start_date": "22 Mar 2027",
+        "end_date": "24 Mar 2027",
+        "locations": [
+            "Aberdeen, Scotland, UK"
+        ],
+        "countries": [
+            "UK"
+        ],
+        "uid": "thermalanalysiscalor22Mar2027_0"
+    },
+    {
+        "themes": [
             "chem bio",
             "med chem",
             "pharma industry",
@@ -2953,7 +3811,7 @@
             "physical/phys org"
         ],
         "regions": [
-            "Western USA"
+            "Western Europe"
         ],
         "title": "Challenges in ionic fluids: Theory, simulation, & experiment",
         "url": "https://www.cecam.org/workshop-details/challenges-in-ionic-fluids-theory-simulation-and-experiment-1483",
@@ -3012,6 +3870,50 @@
     },
     {
         "themes": [
+            "materials/polymers",
+            "physical/phys org"
+        ],
+        "regions": [
+            "Asia"
+        ],
+        "title": "Fibre-based electronics & photonics",
+        "url": "https://natureconferences.streamgo.live/fiber-based-electronics-and-photonics/lobby",
+        "start_date": "23 Mar 2027",
+        "end_date": "24 Mar 2027",
+        "locations": [
+            "Hong Kong, China"
+        ],
+        "countries": [
+            "China"
+        ],
+        "uid": "fibrebasedelectronic23Mar2027_0"
+    },
+    {
+        "themes": [
+            "business",
+            "computational/data",
+            "materials/polymers"
+        ],
+        "regions": [
+            "Eastern USA"
+        ],
+        "title": "Schrödinger Frontiers in digital chemistry",
+        "url": "https://www.schrodinger.com/materials-science/resources/event/frontiers-in-digital-chemistry-industry-summit-new-york/",
+        "start_date": "23 Mar 2027",
+        "end_date": "25 Mar 2027",
+        "locations": [
+            "New York, NY, USA"
+        ],
+        "countries": [
+            "USA"
+        ],
+        "US_state": [
+            "NY"
+        ],
+        "uid": "schrödingerfrontiers23Mar2027_0"
+    },
+    {
+        "themes": [
             "analytical",
             "environment/fuels"
         ],
@@ -3029,6 +3931,27 @@
             "UK"
         ],
         "uid": "foreverandeverpfas24Mar2027_0"
+    },
+    {
+        "themes": [
+            "environment/fuels",
+            "law/policy",
+            "materials/polymers"
+        ],
+        "regions": [
+            "Asia"
+        ],
+        "title": "Intl Conference on Renewable Energy & Sustainable Technologies",
+        "url": "https://renewable.noblescienceconsortium.com/",
+        "start_date": "24 Mar 2027",
+        "end_date": "25 Mar 2027",
+        "locations": [
+            "Osaka, Japan"
+        ],
+        "countries": [
+            "Japan"
+        ],
+        "uid": "intlconferenceonrene24Mar2027_0"
     },
     {
         "themes": [
@@ -3056,7 +3979,30 @@
             "computational/data"
         ],
         "regions": [
-            "Southern USA"
+            "Western USA"
+        ],
+        "title": "How to train your model: Winter RosettaCon bootcamp/hackathon (ML for protein design)",
+        "url": "https://sites.google.com/rosettacommons.org/httym-wrc27/",
+        "start_date": "28 Mar 2027",
+        "end_date": "02 Apr 2027",
+        "locations": [
+            "Santa Fe, NM, USA"
+        ],
+        "countries": [
+            "USA"
+        ],
+        "US_state": [
+            "NM"
+        ],
+        "uid": "howtotrainyourmodelw28Mar2027_0"
+    },
+    {
+        "themes": [
+            "chem bio",
+            "computational/data"
+        ],
+        "regions": [
+            "Asia"
         ],
         "title": "Winter RosettaCon (biomolecule design & engineering)",
         "url": "https://rosettacommons.org/events/wrc/",
@@ -3092,6 +4038,28 @@
             "NM"
         ],
         "uid": "computationaldesignm29Mar2027_0"
+    },
+    {
+        "themes": [
+            "process/engineering"
+        ],
+        "regions": [
+            "Midwest USA"
+        ],
+        "title": "AIChE Midwest regional conference",
+        "url": "https://www.aiche.org/conferences/midwest-regional-conference/2027",
+        "start_date": "30 Mar 2027",
+        "end_date": null,
+        "locations": [
+            "Chicago, IL, USA"
+        ],
+        "countries": [
+            "USA"
+        ],
+        "US_state": [
+            "IL"
+        ],
+        "uid": "aichemidwestregional30Mar2027_0"
     },
     {
         "themes": [
@@ -3155,6 +4123,73 @@
             "Taiwan"
         ],
         "uid": "aneesrahman100thenex01Apr2027_0"
+    },
+    {
+        "themes": [
+            "careers",
+            "education",
+            "process/engineering"
+        ],
+        "regions": [
+            "Midwest USA"
+        ],
+        "title": "AIChE North Central student regional conference",
+        "url": "https://www.aiche.org/conferences/students-north-central-student-regional-conference/2027",
+        "start_date": "02 Apr 2027",
+        "end_date": "03 Apr 2027",
+        "locations": [
+            "Ann Arbor, MI, USA"
+        ],
+        "countries": [
+            "USA"
+        ],
+        "US_state": [
+            "MI"
+        ],
+        "uid": "aichenorthcentralstu02Apr2027_0"
+    },
+    {
+        "themes": [
+            "careers",
+            "education",
+            "process/engineering"
+        ],
+        "regions": [
+            "Western USA"
+        ],
+        "title": "AIChE Rocky Mountain student regional conference",
+        "url": "https://www.aiche.org/conferences/students-rocky-mountain-regional-conference/2027",
+        "start_date": "02 Apr 2027",
+        "end_date": "03 Apr 2027",
+        "locations": [
+            "Las Cruces, NM, USA"
+        ],
+        "countries": [
+            "USA"
+        ],
+        "US_state": [
+            "NM"
+        ],
+        "uid": "aicherockymountainst02Apr2027_0"
+    },
+    {
+        "themes": [
+            "materials/polymers"
+        ],
+        "regions": [
+            "North America"
+        ],
+        "title": "Intl conference on wear of materials & biotribology conference",
+        "url": "https://www.wearofmaterialsconference.com/",
+        "start_date": "04 Apr 2027",
+        "end_date": "08 Apr 2027",
+        "locations": [
+            "Banff, Canada"
+        ],
+        "countries": [
+            "Canada"
+        ],
+        "uid": "intlconferenceonwear04Apr2027_0"
     },
     {
         "themes": [
@@ -3240,6 +4275,32 @@
     },
     {
         "themes": [
+            "analytical",
+            "chem bio",
+            "environment/fuels",
+            "law/policy",
+            "safety"
+        ],
+        "regions": [
+            "Midwest USA"
+        ],
+        "title": "Society for Environmental Toxicity & Chemistry SETAC Midwest regional chapter annual meeting",
+        "url": "https://www.setac.org/discover-events/ems-event-calendar/midwest-regional-chapter-2027-annual-meeting.html",
+        "start_date": "05 Apr 2027",
+        "end_date": "06 Apr 2027",
+        "locations": [
+            "Welch, MN, USA"
+        ],
+        "countries": [
+            "USA"
+        ],
+        "US_state": [
+            "MN"
+        ],
+        "uid": "societyforenvironmen05Apr2027_0"
+    },
+    {
+        "themes": [
             "analytical"
         ],
         "regions": [
@@ -3256,6 +4317,26 @@
             "Germany"
         ],
         "uid": "anakonanalyticalchem05Apr2027_0"
+    },
+    {
+        "themes": [
+            "analytical",
+            "physical/phys org"
+        ],
+        "regions": [
+            "UK"
+        ],
+        "title": "Annual Intl Meeting of the RSC Electron Spin Resonance ESR Spectroscopy Group",
+        "url": "https://www.esr-group.org/conferences/2027-conference-manchester/",
+        "start_date": "05 Apr 2027",
+        "end_date": "08 Apr 2027",
+        "locations": [
+            "Manchester, UK"
+        ],
+        "countries": [
+            "UK"
+        ],
+        "uid": "annualintlmeetingoft05Apr2027_0"
     },
     {
         "themes": [
@@ -3287,7 +4368,7 @@
         "regions": [
             "Eastern USA"
         ],
-        "title": "NIST Fundamentals of Metrology Seminar",
+        "title": "NIST Fundamentals of Metrology",
         "url": "https://www.nist.gov/news-events/events/2027/04/nist-owm-fundamentals-metrology-seminar-april-2027",
         "start_date": "05 Apr 2027",
         "end_date": "09 Apr 2027",
@@ -3368,6 +4449,28 @@
     {
         "themes": [
             "chem bio",
+            "formulation/particle science",
+            "pharma industry",
+            "process/engineering"
+        ],
+        "regions": [
+            "Northern Europe"
+        ],
+        "title": "European conference on pharmaceutics",
+        "url": "https://www.apv-mainz.de/veranstaltungen/seminare/details/seminar/1127.html",
+        "start_date": "06 Apr 2027",
+        "end_date": "07 Apr 2027",
+        "locations": [
+            "Malmö, Sweden"
+        ],
+        "countries": [
+            "Sweden"
+        ],
+        "uid": "europeanconferenceon06Apr2027_0"
+    },
+    {
+        "themes": [
+            "chem bio",
             "computational/data",
             "med chem",
             "pharma industry"
@@ -3413,7 +4516,7 @@
             "synthesis"
         ],
         "regions": [
-            "Eastern USA"
+            "Eastern Europe"
         ],
         "title": "Croatian Meeting of Chemists & Chemical Engineers 30HSKIKI",
         "url": "https://30hskiki.org/",
@@ -3448,6 +4551,26 @@
             "UK"
         ],
         "uid": "scirscworkshoponcomp07Apr2027_0"
+    },
+    {
+        "themes": [
+            "analytical",
+            "formulation/particle science"
+        ],
+        "regions": [
+            "Scotland"
+        ],
+        "title": "The Forge (RSC Particle Characterization Interest Group Meeting)",
+        "url": "https://pcig.co.uk/the-forge-2027/",
+        "start_date": "07 Apr 2027",
+        "end_date": "08 Apr 2027",
+        "locations": [
+            "Glasgow, Scotland, UK"
+        ],
+        "countries": [
+            "UK"
+        ],
+        "uid": "theforgerscparticlec07Apr2027_0"
     },
     {
         "themes": [
@@ -3494,15 +4617,38 @@
     },
     {
         "themes": [
+            "computational/data",
+            "physical/phys org",
+            "process/engineering"
+        ],
+        "regions": [
+            "UK"
+        ],
+        "title": "Industrial Physical Chemistry Group Symposium: Industrial Chemistry Development in a Digital Era",
+        "url": "https://www.rsc.org/events/find-an-event/industrial-physical-chemistry-group-symposium-industrial-chemistry-development-in-a-digital-era",
+        "start_date": "08 Apr 2027",
+        "end_date": "09 Apr 2027",
+        "locations": [
+            "London, UK"
+        ],
+        "countries": [
+            "UK"
+        ],
+        "uid": "industrialphysicalch08Apr2027_0"
+    },
+    {
+        "themes": [
             "analytical",
+            "chem bio",
             "environment/fuels",
+            "law/policy",
             "safety"
         ],
         "regions": [
             "Southern USA"
         ],
-        "title": "South-Central Society for Environmental Toxicology & Chemistry SETAC Regional Meeting",
-        "url": "https://www.setac.org/discover-events/ems-event-calendar/south-central-setac-regional-chapter-2027-meeting.html",
+        "title": "Society of Environmental Toxicology & Chemistry SETAC South-Central regional chapter annual meeting",
+        "url": "https://www.setac.org/discover-events/ems-event-calendar/south-central-regional-chapter-2027-annual-meeting.html",
         "start_date": "08 Apr 2027",
         "end_date": "10 Apr 2027",
         "locations": [
@@ -3514,7 +4660,102 @@
         "US_state": [
             "TX"
         ],
-        "uid": "southcentralsocietyf08Apr2027_0"
+        "uid": "societyofenvironment08Apr2027_0"
+    },
+    {
+        "themes": [
+            "careers",
+            "education",
+            "process/engineering"
+        ],
+        "regions": [
+            "Southern USA"
+        ],
+        "title": "AIChE Southern student regional conference",
+        "url": "https://www.aiche.org/conferences/students-southern-regional-conference/2027",
+        "start_date": "08 Apr 2027",
+        "end_date": "11 Apr 2027",
+        "locations": [
+            "Tuscaloosa, AL, USA"
+        ],
+        "countries": [
+            "USA"
+        ],
+        "US_state": [
+            "AL"
+        ],
+        "uid": "aichesouthernstudent08Apr2027_0"
+    },
+    {
+        "themes": [
+            "analytical",
+            "chem bio",
+            "environment/fuels",
+            "law/policy",
+            "safety"
+        ],
+        "regions": [
+            "Southern USA"
+        ],
+        "title": "Society of Environmental Toxicology & Chemistry SETAC Chesapeake-Potomac regional chapter annual meeting",
+        "url": "https://www.setac.org/discover-events/ems-event-calendar/chesapeake-potomac-regional-chapter-2027-annual-meeting.html",
+        "start_date": "09 Apr 2027",
+        "end_date": null,
+        "locations": [
+            "Princess Anne, MD, USA"
+        ],
+        "countries": [
+            "USA"
+        ],
+        "US_state": [
+            "MD"
+        ],
+        "uid": "societyofenvironment09Apr2027_0"
+    },
+    {
+        "themes": [
+            "careers",
+            "education",
+            "process/engineering"
+        ],
+        "regions": [
+            "North America"
+        ],
+        "title": "AIChE Pacific Northwest student regional conference",
+        "url": "https://www.aiche.org/conferences/students-pacific-northwest-regional-conference/2027",
+        "start_date": "09 Apr 2027",
+        "end_date": "10 Apr 2027",
+        "locations": [
+            "Vancouver, Canada"
+        ],
+        "countries": [
+            "Canada"
+        ],
+        "uid": "aichepacificnorthwes09Apr2027_0"
+    },
+    {
+        "themes": [
+            "careers",
+            "education",
+            "process/engineering"
+        ],
+        "regions": [
+            "Midwest USA"
+        ],
+        "title": "AIChE Mid-America student regional conference",
+        "url": "https://www.aiche.org/conferences/students-mid-america-student-regional-conference/2027",
+        "start_date": "09 Apr 2027",
+        "end_date": "10 Apr 2027",
+        "locations": [
+            "Lawrence, KS, USA"
+        ],
+        "countries": [
+            "USA"
+        ],
+        "US_state": [
+            "KS"
+        ],
+        "uid": "aichemidamericastude09Apr2027_0"
     },
     {
         "themes": [
@@ -3523,7 +4764,7 @@
             "pharma industry"
         ],
         "regions": [
-            "UK"
+            "Western Europe"
         ],
         "title": "EFMC Short Course on Medicinal Chemistry",
         "url": "https://www.efmcshortcourses.org/",
@@ -3602,6 +4843,29 @@
             "Netherlands"
         ],
         "uid": "eulabliveformerlyeur13Apr2027_0"
+    },
+    {
+        "themes": [
+            "chem bio",
+            "pharma industry"
+        ],
+        "regions": [
+            "Eastern USA"
+        ],
+        "title": "Festival of Biologics USA 2027",
+        "url": "https://www.terrapinn.com/conference/festival-of-biologics-usa",
+        "start_date": "13 Apr 2027",
+        "end_date": "14 Apr 2027",
+        "locations": [
+            "Boston, MA, USA"
+        ],
+        "countries": [
+            "USA"
+        ],
+        "US_state": [
+            "MA"
+        ],
+        "uid": "festivalofbiologicsu13Apr2027_0"
     },
     {
         "themes": [
@@ -3690,6 +4954,69 @@
     },
     {
         "themes": [
+            "business",
+            "environment/fuels",
+            "materials/polymers"
+        ],
+        "regions": [
+            "UK"
+        ],
+        "title": "Solar & Storage Live London",
+        "url": "https://www.terrapinn.com/exhibition/solar-storage-live-london",
+        "start_date": "14 Apr 2027",
+        "end_date": "15 Apr 2027",
+        "locations": [
+            "London, UK"
+        ],
+        "countries": [
+            "UK"
+        ],
+        "uid": "solarstoragelivelond14Apr2027_0"
+    },
+    {
+        "themes": [
+            "business",
+            "environment/fuels",
+            "materials/polymers"
+        ],
+        "regions": [
+            "Asia"
+        ],
+        "title": "Solar & Storage Live Malaysia",
+        "url": "https://www.terrapinn.com/exhibition/solar-storage-live-malaysia",
+        "start_date": "14 Apr 2027",
+        "end_date": "15 Apr 2027",
+        "locations": [
+            "Kuala Lumpur, Malaysia"
+        ],
+        "countries": [
+            "Malaysia"
+        ],
+        "uid": "solarstoragelivemala14Apr2027_0"
+    },
+    {
+        "themes": [
+            "business",
+            "environment/fuels",
+            "law/policy"
+        ],
+        "regions": [
+            "UK"
+        ],
+        "title": "Climatech London",
+        "url": "https://www.terrapinn.com/exhibition/climatech-london",
+        "start_date": "14 Apr 2027",
+        "end_date": "15 Apr 2027",
+        "locations": [
+            "London, UK"
+        ],
+        "countries": [
+            "UK"
+        ],
+        "uid": "climatechlondon14Apr2027_0"
+    },
+    {
+        "themes": [
             "analytical",
             "physical/phys org"
         ],
@@ -3752,6 +5079,32 @@
     },
     {
         "themes": [
+            "analytical",
+            "chem bio",
+            "environment/fuels",
+            "law/policy",
+            "safety"
+        ],
+        "regions": [
+            "Western USA"
+        ],
+        "title": "Society of Environmental Toxicology & Chemistry SETAC Pacific Northwest regional chapter annual meeting",
+        "url": "https://www.setac.org/discover-events/ems-event-calendar/pacific-northwest-regional-chapter-2027-annual-meeting.html",
+        "start_date": "14 Apr 2027",
+        "end_date": "16 Apr 2027",
+        "locations": [
+            "Silverton, OR, USA"
+        ],
+        "countries": [
+            "USA"
+        ],
+        "US_state": [
+            "OR"
+        ],
+        "uid": "societyofenvironment14Apr2027_0"
+    },
+    {
+        "themes": [
             "automation",
             "business",
             "computational/data",
@@ -3760,7 +5113,7 @@
         "regions": [
             "Western Europe"
         ],
-        "title": "Freiburger Symposium: Enabling technologie: Connecting science & chemical manufacturing",
+        "title": "Freiburger Symposium: Enabling technologies: Connecting science & chemical manufacturing",
         "url": "https://scg.ch/component/eventbooking/18-freiburger-symposium-2027",
         "start_date": "15 Apr 2027",
         "end_date": "16 Apr 2027",
@@ -3771,6 +5124,67 @@
             "Switzerland"
         ],
         "uid": "freiburgersymposiume15Apr2027_0"
+    },
+    {
+        "themes": [
+            "materials/polymers",
+            "physical/phys org"
+        ],
+        "regions": [
+            "Asia"
+        ],
+        "title": "Dynamic chemistry: lighting up materials",
+        "url": "https://natureconferences.streamgo.live/dynamic-chemistry-lighting-up-materials/lobby",
+        "start_date": "15 Apr 2027",
+        "end_date": "16 Apr 2027",
+        "locations": [
+            "Shanghai, China"
+        ],
+        "countries": [
+            "China"
+        ],
+        "uid": "dynamicchemistryligh15Apr2027_0"
+    },
+    {
+        "themes": [
+            "catalysis",
+            "environment/fuels"
+        ],
+        "regions": [
+            "Asia"
+        ],
+        "title": "Solar fuels",
+        "url": "https://natureconferences.streamgo.live/solar-fuels/lobby",
+        "start_date": "17 Apr 2027",
+        "end_date": "19 Apr 2027",
+        "locations": [
+            "Wuhan, China"
+        ],
+        "countries": [
+            "China"
+        ],
+        "uid": "solarfuels17Apr2027_0"
+    },
+    {
+        "themes": [
+            "business",
+            "environment/fuels",
+            "materials/polymers"
+        ],
+        "regions": [
+            "Africa"
+        ],
+        "title": "Solar & Storage Live",
+        "url": "https://www.terrapinn.com/exhibition/solar-storage-live-egypt",
+        "start_date": "18 Apr 2027",
+        "end_date": "19 Apr 2027",
+        "locations": [
+            "New Cairo, Egypt"
+        ],
+        "countries": [
+            "Egypt"
+        ],
+        "uid": "solarstoragelive18Apr2027_0"
     },
     {
         "themes": [
@@ -3975,6 +5389,30 @@
     },
     {
         "themes": [
+            "careers",
+            "education",
+            "process/engineering"
+        ],
+        "regions": [
+            "Western USA"
+        ],
+        "title": "AIChE Western student regional conference",
+        "url": "https://www.aiche.org/conferences/students-western-regional-conference/2027",
+        "start_date": "24 Apr 2027",
+        "end_date": "25 Apr 2027",
+        "locations": [
+            "Davis, CA, USA"
+        ],
+        "countries": [
+            "USA"
+        ],
+        "US_state": [
+            "CA"
+        ],
+        "uid": "aichewesternstudentr24Apr2027_0"
+    },
+    {
+        "themes": [
             "analytical",
             "automation",
             "business",
@@ -4080,6 +5518,31 @@
     },
     {
         "themes": [
+            "business",
+            "formulation/particle science",
+            "law/policy",
+            "pharma industry"
+        ],
+        "regions": [
+            "Eastern USA"
+        ],
+        "title": "Pre-filled syringes PFS & injectable drug devices East Coast",
+        "url": "https://www.smgconferences.com/pharmaceuticals/northamerica/conference/prefilled-syringes-east-coast",
+        "start_date": "26 Apr 2027",
+        "end_date": "28 Apr 2027",
+        "locations": [
+            "Boston, MA, USA"
+        ],
+        "countries": [
+            "USA"
+        ],
+        "US_state": [
+            "MA"
+        ],
+        "uid": "prefilledsyringespfs26Apr2027_0"
+    },
+    {
+        "themes": [
             "analytical",
             "process/engineering"
         ],
@@ -4103,6 +5566,71 @@
     },
     {
         "themes": [
+            "chem bio",
+            "med chem",
+            "pharma industry"
+        ],
+        "regions": [
+            "UK"
+        ],
+        "title": "Radiopharmaceuticals, discovery, & translation",
+        "url": "https://elrig.org/portfolio/radiopharmaceuticals-discovery-and-translation/",
+        "start_date": "27 Apr 2027",
+        "end_date": null,
+        "locations": [
+            "Manchester, UK"
+        ],
+        "countries": [
+            "UK"
+        ],
+        "uid": "radiopharmaceuticals27Apr2027_0"
+    },
+    {
+        "themes": [
+            "law/policy",
+            "pharma industry",
+            "process/engineering"
+        ],
+        "regions": [
+            "Online"
+        ],
+        "title": "GMP-Basistraining (German language)",
+        "url": "https://www.apv-mainz.de/veranstaltungen/seminare/details/seminar/7092.html",
+        "start_date": "27 Apr 2027",
+        "end_date": null,
+        "locations": [
+            "Online"
+        ],
+        "countries": [
+            "Online"
+        ],
+        "uid": "gmpbasistraininggerm27Apr2027_0"
+    },
+    {
+        "themes": [
+            "automation",
+            "business",
+            "chem bio",
+            "computational/data",
+            "pharma industry"
+        ],
+        "regions": [
+            "UK"
+        ],
+        "title": "Bionow BioAI summit",
+        "url": "https://bionow.glueup.com/event/bionow-bioai-summit-2027-197848/",
+        "start_date": "28 Apr 2027",
+        "end_date": null,
+        "locations": [
+            "Manchester, UK"
+        ],
+        "countries": [
+            "UK"
+        ],
+        "uid": "bionowbioaisummit28Apr2027_0"
+    },
+    {
+        "themes": [
             "careers",
             "catalysis",
             "chem bio",
@@ -4122,6 +5650,77 @@
             "UK"
         ],
         "uid": "nextgenbiocat2027ear28Apr2027_0"
+    },
+    {
+        "themes": [
+            "business",
+            "computational/data",
+            "pharma industry"
+        ],
+        "regions": [
+            "UK"
+        ],
+        "title": "Adventures in Pharma (AI for pharma business)",
+        "url": "https://adventuresinpharma.com/",
+        "start_date": "29 Apr 2027",
+        "end_date": null,
+        "locations": [
+            "London, UK"
+        ],
+        "countries": [
+            "UK"
+        ],
+        "uid": "adventuresinpharmaai29Apr2027_0"
+    },
+    {
+        "themes": [
+            "environment/fuels",
+            "law/policy",
+            "safety"
+        ],
+        "regions": [
+            "UK"
+        ],
+        "title": "POPsNet: Persistent Organic Pollutants",
+        "url": "https://www.rsc.org/events/find-an-event/popsnet-2027",
+        "start_date": "30 Apr 2027",
+        "end_date": null,
+        "locations": [
+            "London, UK"
+        ],
+        "countries": [
+            "UK"
+        ],
+        "uid": "popsnetpersistentorg30Apr2027_0"
+    },
+    {
+        "themes": [
+            "analytical",
+            "chem bio",
+            "computational/data",
+            "education",
+            "environment/fuels",
+            "materials/polymers",
+            "pharma industry",
+            "process/engineering"
+        ],
+        "regions": [
+            "Africa",
+            "Online"
+        ],
+        "title": "ACS Nigeria Annual Symposium: Chemistry at the interface of biotechnology & sustainability",
+        "url": "https://12annualsymposium.acsnigeria.org/",
+        "start_date": "02 May 2027",
+        "end_date": "05 May 2027",
+        "locations": [
+            "Calabar, Nigeria",
+            "Online"
+        ],
+        "countries": [
+            "Nigeria",
+            "Online"
+        ],
+        "uid": "acsnigeriaannualsymp02May2027_0"
     },
     {
         "themes": [
@@ -4186,6 +5785,28 @@
     },
     {
         "themes": [
+            "analytical",
+            "law/policy",
+            "pharma industry",
+            "process/engineering"
+        ],
+        "regions": [
+            "Online"
+        ],
+        "title": "Basistraining Reinigungsvalidierung (German language)",
+        "url": "https://www.apv-mainz.de/veranstaltungen/seminare/details/seminar/7093.html",
+        "start_date": "04 May 2027",
+        "end_date": null,
+        "locations": [
+            "Online"
+        ],
+        "countries": [
+            "Online"
+        ],
+        "uid": "basistrainingreinigu04May2027_0"
+    },
+    {
+        "themes": [
             "automation",
             "business",
             "computational/data"
@@ -4232,6 +5853,27 @@
     },
     {
         "themes": [
+            "business",
+            "environment/fuels",
+            "materials/polymers"
+        ],
+        "regions": [
+            "Australasia"
+        ],
+        "title": "Smart Energy 2027",
+        "url": "https://www.terrapinn.com/exhibition/smart-energy",
+        "start_date": "05 May 2027",
+        "end_date": "06 May 2027",
+        "locations": [
+            "Sydney, Australia"
+        ],
+        "countries": [
+            "Australia"
+        ],
+        "uid": "smartenergy202705May2027_0"
+    },
+    {
+        "themes": [
             "catalysis",
             "chem bio",
             "computational/data",
@@ -4272,6 +5914,29 @@
             "India"
         ],
         "uid": "chemicalprocessengin06May2027_0"
+    },
+    {
+        "themes": [
+            "catalysis",
+            "environment/fuels",
+            "inorganic/nano",
+            "materials/polymers",
+            "process/engineering"
+        ],
+        "regions": [
+            "Eastern Europe"
+        ],
+        "title": "Baltic Conferenceon Intellectual Cooperation BCIC: Nanomaterials & nanotechnology through time",
+        "url": "https://bcic.chgf.vu.lt/",
+        "start_date": "06 May 2027",
+        "end_date": "07 May 2027",
+        "locations": [
+            "Vilnius, Lithuania"
+        ],
+        "countries": [
+            "Lithuania"
+        ],
+        "uid": "balticconferenceonin06May2027_0"
     },
     {
         "themes": [
@@ -4582,6 +6247,27 @@
     },
     {
         "themes": [
+            "business",
+            "environment/fuels",
+            "materials/polymers"
+        ],
+        "regions": [
+            "Western Europe"
+        ],
+        "title": "Solar & Storage Live España 2027",
+        "url": "https://www.terrapinn.com/exhibition/solar-storage-live-espana",
+        "start_date": "12 May 2027",
+        "end_date": "13 May 2027",
+        "locations": [
+            "Valencia, Spain"
+        ],
+        "countries": [
+            "Spain"
+        ],
+        "uid": "solarstorageliveespa12May2027_0"
+    },
+    {
+        "themes": [
             "analytical",
             "chem bio",
             "computational/data",
@@ -4604,6 +6290,28 @@
     },
     {
         "themes": [
+            "business",
+            "formulation/particle science",
+            "pharma industry",
+            "process/engineering"
+        ],
+        "regions": [
+            "UK"
+        ],
+        "title": "Formulation & Delivery UK",
+        "url": "https://oxfordglobal.com/discovery-development/events/fdduk",
+        "start_date": "13 May 2027",
+        "end_date": "14 May 2027",
+        "locations": [
+            "London, UK"
+        ],
+        "countries": [
+            "UK"
+        ],
+        "uid": "formulationdeliveryu13May2027_0"
+    },
+    {
+        "themes": [
             "environment/fuels",
             "process/engineering"
         ],
@@ -4621,6 +6329,29 @@
             "Canada"
         ],
         "uid": "canadianchemicalengi16May2027_0"
+    },
+    {
+        "themes": [
+            "analytical",
+            "chem bio"
+        ],
+        "regions": [
+            "Eastern USA"
+        ],
+        "title": "Intelligent Microscopy for Biological Discovery",
+        "url": "https://www.janelia.org/you-janelia/conferences/intelligent-microscopy-for-biological-discovery",
+        "start_date": "16 May 2027",
+        "end_date": "19 May 2027",
+        "locations": [
+            "Ashburn, VA, USA"
+        ],
+        "countries": [
+            "USA"
+        ],
+        "US_state": [
+            "VA"
+        ],
+        "uid": "intelligentmicroscop16May2027_0"
     },
     {
         "themes": [
@@ -4708,13 +6439,15 @@
     {
         "themes": [
             "analytical",
+            "catalysis",
+            "inorganic/nano",
             "materials/polymers"
         ],
         "regions": [
-            "Western Europe"
+            "Asia"
         ],
         "title": "Intl Workshop on Semiconductor Oxides IWSO12",
-        "url": "https://www.european-mrs.com/meetings/2027-spring-meeting-exhibit",
+        "url": "https://iwso2027.jp/",
         "start_date": "17 May 2027",
         "end_date": "21 May 2027",
         "locations": [
@@ -4772,7 +6505,7 @@
         "regions": [
             "Eastern USA"
         ],
-        "title": "NIST Mass Metrology Seminar",
+        "title": "NIST Mass Metrology",
         "url": "https://www.nist.gov/news-events/events/2027/05/nist-owm-mass-metrology-seminar-may-2027",
         "start_date": "17 May 2027",
         "end_date": "28 May 2027",
@@ -4785,7 +6518,53 @@
         "US_state": [
             "MD"
         ],
-        "uid": "nistmassmetrologysem17May2027_0"
+        "uid": "nistmassmetrology17May2027_0"
+    },
+    {
+        "themes": [
+            "automation",
+            "computational/data",
+            "pharma industry",
+            "process/engineering"
+        ],
+        "regions": [
+            "Eastern USA"
+        ],
+        "title": "Pharmaceutical Development to Manufacturing PD2M: AI & automation for pharmaceutical development conference",
+        "url": "https://www.aiche.org/conferences/pd2m-ai-pharma/2027",
+        "start_date": "18 May 2027",
+        "end_date": "19 May 2027",
+        "locations": [
+            "Cambridge, MA, USA"
+        ],
+        "countries": [
+            "USA"
+        ],
+        "US_state": [
+            "MA"
+        ],
+        "uid": "pharmaceuticaldevelo18May2027_0"
+    },
+    {
+        "themes": [
+            "business",
+            "environment/fuels",
+            "materials/polymers"
+        ],
+        "regions": [
+            "Asia"
+        ],
+        "title": "Solar & Storage Live",
+        "url": "https://www.terrapinn.com/exhibition/solar-storage-live-philippines",
+        "start_date": "18 May 2027",
+        "end_date": "19 May 2027",
+        "locations": [
+            "Pasay City, Philippines"
+        ],
+        "countries": [
+            "Philippines"
+        ],
+        "uid": "solarstoragelive18May2027_0"
     },
     {
         "themes": [
@@ -4875,6 +6654,28 @@
             "Portugal"
         ],
         "uid": "singlemoleculesensor19May2027_0"
+    },
+    {
+        "themes": [
+            "chem bio",
+            "environment/fuels",
+            "materials/polymers",
+            "process/engineering"
+        ],
+        "regions": [
+            "Western Europe"
+        ],
+        "title": "Bio-char: Production, characterization, & applications",
+        "url": "https://engconf.org/conferences/biotechnology/biochar-v-production-characterization-and-applications/",
+        "start_date": "23 May 2027",
+        "end_date": "27 May 2027",
+        "locations": [
+            "Cetraro, Italy"
+        ],
+        "countries": [
+            "Italy"
+        ],
+        "uid": "biocharproductioncha23May2027_0"
     },
     {
         "themes": [
@@ -4976,6 +6777,27 @@
     },
     {
         "themes": [
+            "inorganic/nano",
+            "materials/polymers",
+            "physical/phys org"
+        ],
+        "regions": [
+            "Asia"
+        ],
+        "title": "Perovskite & emerging optoelectronics",
+        "url": "https://natureconferences.streamgo.live/perovskite-and-emerging-optoelectronics/lobby",
+        "start_date": "25 May 2027",
+        "end_date": "27 May 2027",
+        "locations": [
+            "Hangzhou, China"
+        ],
+        "countries": [
+            "China"
+        ],
+        "uid": "perovskiteemergingop25May2027_0"
+    },
+    {
+        "themes": [
             "computational/data",
             "physical/phys org"
         ],
@@ -4993,6 +6815,25 @@
             "Spain"
         ],
         "uid": "timedependentdensity25May2027_0"
+    },
+    {
+        "themes": [
+            "formulation/particle science"
+        ],
+        "regions": [
+            "Western Europe"
+        ],
+        "title": "Foods: Intl Conference on Foods",
+        "url": "https://sciforum.net/event/FOODS2027#foods-2027-the-8th-international-conference-on-foo",
+        "start_date": "26 May 2027",
+        "end_date": "28 May 2027",
+        "locations": [
+            "Barcelona, Spain"
+        ],
+        "countries": [
+            "Spain"
+        ],
+        "uid": "foodsintlconferenceo26May2027_0"
     },
     {
         "themes": [
@@ -5034,6 +6875,27 @@
             "Italy"
         ],
         "uid": "italianflowchemistry31May2027_0"
+    },
+    {
+        "themes": [
+            "formulation/particle science",
+            "pharma industry",
+            "process/engineering"
+        ],
+        "regions": [
+            "Western Europe"
+        ],
+        "title": "Minitablets: Current use & future opportunities",
+        "url": "https://www.apv-mainz.de/veranstaltungen/seminare/details/seminar/7104.html",
+        "start_date": "01 Jun 2027",
+        "end_date": "02 Jun 2027",
+        "locations": [
+            "Wommelgem, Belgium"
+        ],
+        "countries": [
+            "Belgium"
+        ],
+        "uid": "minitabletscurrentus01Jun2027_0"
     },
     {
         "themes": [
@@ -5109,12 +6971,32 @@
         "start_date": "02 Jun 2027",
         "end_date": "04 Jun 2027",
         "locations": [
-            "Seoul, S Korea"
+            "Seoul, South Korea"
         ],
         "countries": [
-            "S Korea"
+            "South Korea"
         ],
         "uid": "sensingtechnologiesb02Jun2027_0"
+    },
+    {
+        "themes": [
+            "formulation/particle science",
+            "physical/phys org"
+        ],
+        "regions": [
+            "Western Europe"
+        ],
+        "title": "Intl colloids conference",
+        "url": "https://www.elsevier.com/events/conferences/all/international-colloids-conference",
+        "start_date": "06 Jun 2027",
+        "end_date": "09 Jun 2027",
+        "locations": [
+            "Sitges, Spain"
+        ],
+        "countries": [
+            "Spain"
+        ],
+        "uid": "intlcolloidsconferen06Jun2027_0"
     },
     {
         "themes": [
@@ -5276,6 +7158,72 @@
     },
     {
         "themes": [
+            "materials/polymers",
+            "process/engineering"
+        ],
+        "regions": [
+            "Northern Europe"
+        ],
+        "title": "Innovative materials & methods for additive manufacturing IM2AM",
+        "url": "https://engconf.org/conferences/mechanical-and-nanomechanical-engineering/innovative-materials-and-methods-for-additive-manufacturing-iv-im2am/",
+        "start_date": "06 Jun 2027",
+        "end_date": "11 Jun 2027",
+        "locations": [
+            "Espoo, Finland"
+        ],
+        "countries": [
+            "Finland"
+        ],
+        "uid": "innovativematerialsm06Jun2027_0"
+    },
+    {
+        "themes": [
+            "analytical",
+            "catalysis",
+            "environment/fuels",
+            "materials/polymers",
+            "physical/phys org",
+            "process/engineering"
+        ],
+        "regions": [
+            "Western Europe"
+        ],
+        "title": "Global Summit on Advanced Materials for Energy Applications GAMSE27",
+        "url": "https://gamse27.materialsummit.com/",
+        "start_date": "07 Jun 2027",
+        "end_date": "08 Jun 2027",
+        "locations": [
+            "Aveiro, Portugal"
+        ],
+        "countries": [
+            "Portugal"
+        ],
+        "uid": "globalsummitonadvanc07Jun2027_0"
+    },
+    {
+        "themes": [
+            "chem bio",
+            "med chem",
+            "pharma industry",
+            "synthesis"
+        ],
+        "regions": [
+            "Western Europe"
+        ],
+        "title": "Peptide therapeutics forum",
+        "url": "https://scg.ch/component/eventbooking/peptide-therapeutics-forum-2027",
+        "start_date": "07 Jun 2027",
+        "end_date": "08 Jun 2027",
+        "locations": [
+            "Basel, Switzerland"
+        ],
+        "countries": [
+            "Switzerland"
+        ],
+        "uid": "peptidetherapeuticsf07Jun2027_0"
+    },
+    {
+        "themes": [
             "formulation/particle science",
             "pharma industry",
             "process/engineering"
@@ -5294,6 +7242,31 @@
             "Germany"
         ],
         "uid": "drugdeliveryformulat07Jun2027_0"
+    },
+    {
+        "themes": [
+            "business",
+            "formulation/particle science",
+            "law/policy",
+            "pharma industry"
+        ],
+        "regions": [
+            "Western USA"
+        ],
+        "title": "Pre-filled syringes PFS & injectable drug devices West Coast",
+        "url": "https://www.smgconferences.com/pharmaceuticals/northamerica/conference/Pre-Filled-Syringes-West-Coast",
+        "start_date": "07 Jun 2027",
+        "end_date": "09 Jun 2027",
+        "locations": [
+            "San Jose, CA, USA"
+        ],
+        "countries": [
+            "USA"
+        ],
+        "US_state": [
+            "CA"
+        ],
+        "uid": "prefilledsyringespfs07Jun2027_0"
     },
     {
         "themes": [
@@ -5322,6 +7295,70 @@
     },
     {
         "themes": [
+            "chem bio",
+            "process/engineering"
+        ],
+        "regions": [
+            "Southern USA"
+        ],
+        "title": "Synthetic biology: Engineering, evolution, & design SEED",
+        "url": "https://www.aiche.org/sbe/conferences/synthetic-biology-engineering-evolution-design-seed/2027",
+        "start_date": "07 Jun 2027",
+        "end_date": "10 Jun 2027",
+        "locations": [
+            "New Orleans, LA, USA"
+        ],
+        "countries": [
+            "USA"
+        ],
+        "US_state": [
+            "LA"
+        ],
+        "uid": "syntheticbiologyengi07Jun2027_0"
+    },
+    {
+        "themes": [
+            "analytical"
+        ],
+        "regions": [
+            "Western Europe"
+        ],
+        "title": "Swiss Chemical Society SCS summer school on analytical sciences Anasci",
+        "url": "https://scg.ch/component/eventbooking/scs-summer-school-on-analytical-sciences-anasci-2027",
+        "start_date": "07 Jun 2027",
+        "end_date": "10 Jun 2027",
+        "locations": [
+            "Stoos, Switzerland"
+        ],
+        "countries": [
+            "Switzerland"
+        ],
+        "uid": "swisschemicalsociety07Jun2027_0"
+    },
+    {
+        "themes": [
+            "analytical",
+            "automation",
+            "business",
+            "computational/data"
+        ],
+        "regions": [
+            "Asia"
+        ],
+        "title": "ARABLAB Live 2027",
+        "url": "https://www.terrapinn.com/exhibition/arablabksa",
+        "start_date": "08 Jun 2027",
+        "end_date": "09 Jun 2027",
+        "locations": [
+            "Riyadh, Saudi Arabia"
+        ],
+        "countries": [
+            "Saudi Arabia"
+        ],
+        "uid": "arablablive202708Jun2027_0"
+    },
+    {
+        "themes": [
             "computational/data",
             "med chem"
         ],
@@ -5339,6 +7376,46 @@
             "Belgium"
         ],
         "uid": "schrödingerusergroup08Jun2027_0"
+    },
+    {
+        "themes": [
+            "agrochemistry",
+            "analytical",
+            "automation",
+            "business",
+            "careers",
+            "catalysis",
+            "chem bio",
+            "computational/data",
+            "diversity",
+            "education",
+            "environment/fuels",
+            "formulation/particle science",
+            "history/philosophy",
+            "inorganic/nano",
+            "law/policy",
+            "materials/polymers",
+            "med chem",
+            "pharma industry",
+            "physical/phys org",
+            "process/engineering",
+            "safety",
+            "synthesis"
+        ],
+        "regions": [
+            "Asia"
+        ],
+        "title": "Asian Chemical Congress ACC",
+        "url": "https://www.acc2027.org/",
+        "start_date": "08 Jun 2027",
+        "end_date": "12 Jun 2027",
+        "locations": [
+            "Kuala Lumpur, Malaysia"
+        ],
+        "countries": [
+            "Malaysia"
+        ],
+        "uid": "asianchemicalcongres08Jun2027_0"
     },
     {
         "themes": [
@@ -5360,6 +7437,27 @@
             "UK"
         ],
         "uid": "ukjmpusergroup09Jun2027_0"
+    },
+    {
+        "themes": [
+            "formulation/particle science",
+            "law/policy",
+            "pharma industry"
+        ],
+        "regions": [
+            "Western Europe"
+        ],
+        "title": "Conference on drug-device combination products for parenteral use",
+        "url": "https://www.apv-mainz.de/veranstaltungen/seminare/details/seminar/7106.html",
+        "start_date": "09 Jun 2027",
+        "end_date": "10 Jun 2027",
+        "locations": [
+            "Basel, Switzerland"
+        ],
+        "countries": [
+            "Switzerland"
+        ],
+        "uid": "conferenceondrugdevi09Jun2027_0"
     },
     {
         "themes": [
@@ -5618,7 +7716,9 @@
             "chem bio",
             "environment/fuels"
         ],
-        "regions": [],
+        "regions": [
+            "Western Europe"
+        ],
         "title": "Gordon Research Conference: Plant Metabolic Engineering",
         "url": "https://www.grc.org/plant-metabolic-engineering-conference/2027/",
         "start_date": "13 Jun 2027",
@@ -5681,6 +7781,28 @@
     },
     {
         "themes": [
+            "analytical",
+            "inorganic/nano",
+            "materials/polymers",
+            "physical/phys org"
+        ],
+        "regions": [
+            "North America"
+        ],
+        "title": "Intl Conference on Molecular Magnetism ICMM",
+        "url": "https://icmm2027ottawa.com/",
+        "start_date": "14 Jun 2027",
+        "end_date": "18 Jun 2027",
+        "locations": [
+            "Ottawa, Canada"
+        ],
+        "countries": [
+            "Canada"
+        ],
+        "uid": "intlconferenceonmole14Jun2027_0"
+    },
+    {
+        "themes": [
             "formulation/particle science",
             "process/engineering",
             "synthesis"
@@ -5725,6 +7847,27 @@
     },
     {
         "themes": [
+            "computational/data",
+            "formulation/particle science",
+            "process/engineering"
+        ],
+        "regions": [
+            "UK"
+        ],
+        "title": "Formulation 4.0: Modelling & Simulation",
+        "url": "https://formulation.org.uk/formulation-4-0-series-home/",
+        "start_date": "15 Jun 2027",
+        "end_date": null,
+        "locations": [
+            "Birmingham, UK"
+        ],
+        "countries": [
+            "UK"
+        ],
+        "uid": "formulation40modelli15Jun2027_0"
+    },
+    {
+        "themes": [
             "careers",
             "catalysis",
             "diversity",
@@ -5746,6 +7889,26 @@
             "Germany"
         ],
         "uid": "empoweringwomeninorg15Jun2027_0"
+    },
+    {
+        "themes": [
+            "chem bio",
+            "materials/polymers"
+        ],
+        "regions": [
+            "Eastern Europe"
+        ],
+        "title": "Biomaterials in translation",
+        "url": "https://natureconferences.streamgo.live/biomaterials-in-translation/lobby",
+        "start_date": "15 Jun 2027",
+        "end_date": "16 Jun 2027",
+        "locations": [
+            "Belgrade, Serbia"
+        ],
+        "countries": [
+            "Serbia"
+        ],
+        "uid": "biomaterialsintransl15Jun2027_0"
     },
     {
         "themes": [
@@ -5810,7 +7973,28 @@
     },
     {
         "themes": [
-            "chem bio"
+            "inorganic/nano",
+            "materials/polymers"
+        ],
+        "regions": [
+            "Asia"
+        ],
+        "title": "Atomic-level manufacturing: From atomic precision to engineering applications",
+        "url": "https://conferences.nature.com/",
+        "start_date": "16 Jun 2027",
+        "end_date": "18 Jun 2027",
+        "locations": [
+            "Nanjing, China"
+        ],
+        "countries": [
+            "China"
+        ],
+        "uid": "atomiclevelmanufactu16Jun2027_0"
+    },
+    {
+        "themes": [
+            "chem bio",
+            "process/engineering"
         ],
         "regions": [
             "North America"
@@ -6036,6 +8220,32 @@
     },
     {
         "themes": [
+            "analytical",
+            "chem bio",
+            "environment/fuels",
+            "law/policy",
+            "safety"
+        ],
+        "regions": [
+            "Eastern USA"
+        ],
+        "title": "Society of Environmental Toxicology & Chemistry SETAC North Atlantic regional chapter annual meeting",
+        "url": "https://www.setac.org/discover-events/ems-event-calendar/north-atlantic-regional-chapter-2027-annual-meeting.html",
+        "start_date": "21 Jun 2027",
+        "end_date": "22 Jun 2027",
+        "locations": [
+            "Kingston, RI, USA"
+        ],
+        "countries": [
+            "USA"
+        ],
+        "US_state": [
+            "RI"
+        ],
+        "uid": "societyofenvironment21Jun2027_0"
+    },
+    {
+        "themes": [
             "catalysis",
             "computational/data",
             "physical/phys org"
@@ -6054,25 +8264,6 @@
             "UK"
         ],
         "uid": "faradaydiscussionund21Jun2027_0"
-    },
-    {
-        "themes": [
-            "computational/data"
-        ],
-        "regions": [
-            "UK"
-        ],
-        "title": "North of England Chemoinformatics Meeting",
-        "url": "https://www.leachresearchgroup.net/home/chemoinformatics-conference-2027",
-        "start_date": "21 Jun 2027",
-        "end_date": "23 Jun 2027",
-        "locations": [
-            "Manchester, UK"
-        ],
-        "countries": [
-            "UK"
-        ],
-        "uid": "northofenglandchemoi21Jun2027_0"
     },
     {
         "themes": [
@@ -6234,6 +8425,50 @@
     },
     {
         "themes": [
+            "automation",
+            "business",
+            "chem bio",
+            "med chem",
+            "pharma industry"
+        ],
+        "regions": [
+            "Western Europe"
+        ],
+        "title": "Oxford Global Drug Discovery Europe",
+        "url": "https://oxfordglobal.com/discovery-development/events/ddeurope",
+        "start_date": "22 Jun 2027",
+        "end_date": "23 Jun 2027",
+        "locations": [
+            "Basel, Switzerland"
+        ],
+        "countries": [
+            "Switzerland"
+        ],
+        "uid": "oxfordglobaldrugdisc22Jun2027_0"
+    },
+    {
+        "themes": [
+            "chem bio",
+            "formulation/particle science",
+            "pharma industry"
+        ],
+        "regions": [
+            "Western Europe"
+        ],
+        "title": "Skin Forum annual meeting (topical/transdermal drug delivery)",
+        "url": "https://www.apv-mainz.de/veranstaltungen/seminare/details/seminar/7107.html",
+        "start_date": "22 Jun 2027",
+        "end_date": "23 Jun 2027",
+        "locations": [
+            "Barcelona, Spain"
+        ],
+        "countries": [
+            "Spain"
+        ],
+        "uid": "skinforumannualmeeti22Jun2027_0"
+    },
+    {
+        "themes": [
             "formulation/particle science",
             "pharma industry"
         ],
@@ -6251,6 +8486,49 @@
             "UK"
         ],
         "uid": "nextgenformulationre23Jun2027_0"
+    },
+    {
+        "themes": [
+            "business",
+            "careers",
+            "chem bio",
+            "pharma industry"
+        ],
+        "regions": [
+            "UK"
+        ],
+        "title": "Biotech & Beers (networking)",
+        "url": "https://bionow.glueup.com/event/biotech-beers-2027-newcastle-upon-tyne-198349/",
+        "start_date": "23 Jun 2027",
+        "end_date": null,
+        "locations": [
+            "Newcastle upon Tyne, UK"
+        ],
+        "countries": [
+            "UK"
+        ],
+        "uid": "biotechbeersnetworki23Jun2027_0"
+    },
+    {
+        "themes": [
+            "business",
+            "chem bio",
+            "pharma industry"
+        ],
+        "regions": [
+            "UK"
+        ],
+        "title": "Bionow BioFocus conference",
+        "url": "https://bionow.glueup.com/event/bionow-biofocus-2027-conference-198148/",
+        "start_date": "24 Jun 2027",
+        "end_date": null,
+        "locations": [
+            "Newcastle upon Tyne, UK"
+        ],
+        "countries": [
+            "UK"
+        ],
+        "uid": "bionowbiofocusconfer24Jun2027_0"
     },
     {
         "themes": [
@@ -6280,7 +8558,7 @@
         "regions": [
             "Western USA"
         ],
-        "title": "ACS Northern Regional Meeting",
+        "title": "ACS Northwest Regional Meeting",
         "url": "https://norm2027.org/",
         "start_date": "27 Jun 2027",
         "end_date": "30 Jun 2027",
@@ -6293,7 +8571,7 @@
         "US_state": [
             "OR"
         ],
-        "uid": "acsnorthernregionalm27Jun2027_0"
+        "uid": "acsnorthwestregional27Jun2027_0"
     },
     {
         "themes": [
@@ -6613,6 +8891,27 @@
     },
     {
         "themes": [
+            "catalysis",
+            "inorganic/nano",
+            "materials/polymers"
+        ],
+        "regions": [
+            "Western Europe"
+        ],
+        "title": "Intl symposium on single-atom catalysis ISSAC",
+        "url": "https://scg.ch/component/eventbooking/issac-5",
+        "start_date": "28 Jun 2027",
+        "end_date": "30 Jun 2027",
+        "locations": [
+            "Zürich, Switzerland"
+        ],
+        "countries": [
+            "Switzerland"
+        ],
+        "uid": "intlsymposiumonsingl28Jun2027_0"
+    },
+    {
+        "themes": [
             "computational/data",
             "materials/polymers",
             "physical/phys org"
@@ -6738,6 +9037,48 @@
     },
     {
         "themes": [
+            "analytical",
+            "environment/fuels",
+            "process/engineering"
+        ],
+        "regions": [
+            "Western Europe"
+        ],
+        "title": "Intl Ozone Association IO3A World Congress",
+        "url": "https://www.ioa-ea3g.org/congress/",
+        "start_date": "28 Jun 2027",
+        "end_date": "02 Jul 2027",
+        "locations": [
+            "Paris, France"
+        ],
+        "countries": [
+            "France"
+        ],
+        "uid": "intlozoneassociation28Jun2027_0"
+    },
+    {
+        "themes": [
+            "materials/polymers",
+            "physical/phys org",
+            "synthesis"
+        ],
+        "regions": [
+            "Western Europe"
+        ],
+        "title": "Intl Conference on Noncovalent Interactions ICNA",
+        "url": "https://congresosalcala.fgua.es/icni2027/",
+        "start_date": "28 Jun 2027",
+        "end_date": "02 Jul 2027",
+        "locations": [
+            "Alcalá de Henares, Spain"
+        ],
+        "countries": [
+            "Spain"
+        ],
+        "uid": "intlconferenceonnonc28Jun2027_0"
+    },
+    {
+        "themes": [
             "catalysis",
             "materials/polymers",
             "synthesis"
@@ -6778,6 +9119,48 @@
             "Japan"
         ],
         "uid": "intlsymposiumonphoto29Jun2027_0"
+    },
+    {
+        "themes": [
+            "med chem",
+            "pharma industry",
+            "synthesis"
+        ],
+        "regions": [
+            "UK"
+        ],
+        "title": "Macrocyclic peptide discovery",
+        "url": "https://elrig.org/portfolio/macrocyclic-peptide-discovery/",
+        "start_date": "30 Jun 2027",
+        "end_date": null,
+        "locations": [
+            "Cambridge, UK"
+        ],
+        "countries": [
+            "UK"
+        ],
+        "uid": "macrocyclicpeptidedi30Jun2027_0"
+    },
+    {
+        "themes": [
+            "business",
+            "environment/fuels",
+            "materials/polymers"
+        ],
+        "regions": [
+            "Asia"
+        ],
+        "title": "Solar & Storage Live",
+        "url": "https://www.terrapinn.com/exhibition/solar-storage-live-vietnam",
+        "start_date": "30 Jun 2027",
+        "end_date": "01 Jul 2027",
+        "locations": [
+            "Ho Chi Minh City, Vietnam"
+        ],
+        "countries": [
+            "Vietnam"
+        ],
+        "uid": "solarstoragelive30Jun2027_0"
     },
     {
         "themes": [
@@ -6874,7 +9257,7 @@
         "regions": [
             "Western Europe"
         ],
-        "title": "Micro-nano plastics (MNP) in water: Engineered solutions",
+        "title": "Micro-nano plastics MNP in water: Engineered solutions",
         "url": "https://engconf.org/conferences/civil-and-environmental-engineering/micro-nano-plastics-in-water/",
         "start_date": "04 Jul 2027",
         "end_date": "08 Jul 2027",
@@ -6928,22 +9311,23 @@
     },
     {
         "themes": [
+            "inorganic/nano",
             "materials/polymers"
         ],
         "regions": [
-            "Wales"
+            "Asia"
         ],
-        "title": "Intl Conference on Materials Chemistry MC18",
-        "url": "https://www.rsc.org/events/find-an-event/18th-international-conference-on-materials-chemistry-(mc18)",
-        "start_date": "05 Jul 2027",
-        "end_date": "08 Jul 2027",
+        "title": "Nature Forum: Nanotechnology for the people",
+        "url": "https://conferences.nature.com/",
+        "start_date": "06 Jul 2027",
+        "end_date": null,
         "locations": [
-            "Cardiff, Wales, UK"
+            "Seoul, South Korea"
         ],
         "countries": [
-            "UK"
+            "South Korea"
         ],
-        "uid": "intlconferenceonmate05Jul2027_0"
+        "uid": "natureforumnanotechn06Jul2027_0"
     },
     {
         "themes": [
@@ -6983,6 +9367,69 @@
             "Latvia"
         ],
         "uid": "intlconferenceonnano06Jul2027_0"
+    },
+    {
+        "themes": [
+            "chem bio",
+            "med chem",
+            "synthesis"
+        ],
+        "regions": [
+            "Western Europe"
+        ],
+        "title": "Tetrahedron symposium (organic chemistry, chemical biology, med chem)",
+        "url": "https://www.elsevier.com/events/conferences/all/tetrahedron-symposium",
+        "start_date": "06 Jul 2027",
+        "end_date": "09 Jul 2027",
+        "locations": [
+            "Sitges, Spain"
+        ],
+        "countries": [
+            "Spain"
+        ],
+        "uid": "tetrahedronsymposium06Jul2027_0"
+    },
+    {
+        "themes": [
+            "inorganic/nano",
+            "materials/polymers",
+            "physical/phys org"
+        ],
+        "regions": [
+            "Asia"
+        ],
+        "title": "From layered materials to intelligent systems: Devices, integration, & applications",
+        "url": "https://natureconferences.streamgo.live/from-layered-materials-to-intelligent-systems-devices-integration-and-applications/lobby",
+        "start_date": "07 Jul 2027",
+        "end_date": "08 Jul 2027",
+        "locations": [
+            "Shanghai, China"
+        ],
+        "countries": [
+            "China"
+        ],
+        "uid": "fromlayeredmaterials07Jul2027_0"
+    },
+    {
+        "themes": [
+            "chem bio",
+            "med chem",
+            "pharma industry"
+        ],
+        "regions": [
+            "UK"
+        ],
+        "title": "RSC Nucleic Acids Forum (talks from academia only)",
+        "url": "https://www.rsc.org/events/find-an-event/23rd-rsc-nucleic-acids-forum-%E2%80%93-2027",
+        "start_date": "09 Jul 2027",
+        "end_date": null,
+        "locations": [
+            "London, UK"
+        ],
+        "countries": [
+            "UK"
+        ],
+        "uid": "rscnucleicacidsforum09Jul2027_0"
     },
     {
         "themes": [
@@ -7374,6 +9821,89 @@
     },
     {
         "themes": [
+            "analytical",
+            "chem bio",
+            "materials/polymers",
+            "physical/phys org"
+        ],
+        "regions": [
+            "Northern Europe"
+        ],
+        "title": "Nanoscale, Single-molecule, & related spectroscopies NSM27",
+        "url": "https://www.nsm2027.org/",
+        "start_date": "12 Jul 2027",
+        "end_date": "16 Jul 2027",
+        "locations": [
+            "Lund, Sweden"
+        ],
+        "countries": [
+            "Sweden"
+        ],
+        "uid": "nanoscalesinglemolec12Jul2027_0"
+    },
+    {
+        "themes": [
+            "business",
+            "environment/fuels",
+            "materials/polymers"
+        ],
+        "regions": [
+            "Africa"
+        ],
+        "title": "Solar & Storage Live",
+        "url": "https://www.terrapinn.com/exhibition/solar-storage-live-nigeria",
+        "start_date": "13 Jul 2027",
+        "end_date": "14 Jul 2027",
+        "locations": [
+            "Lagos, Nigeria"
+        ],
+        "countries": [
+            "Nigeria"
+        ],
+        "uid": "solarstoragelive13Jul2027_0"
+    },
+    {
+        "themes": [
+            "chem bio",
+            "computational/data"
+        ],
+        "regions": [
+            "Western Europe"
+        ],
+        "title": "Beilstein glyco-bioinformatics symposium: Shaping the future of glycoscience in the big data era",
+        "url": "https://www.beilstein-institut.de/en/symposia/glyco-bioinformatics/",
+        "start_date": "13 Jul 2027",
+        "end_date": "15 Jul 2027",
+        "locations": [
+            "Limburg, Germany"
+        ],
+        "countries": [
+            "Germany"
+        ],
+        "uid": "beilsteinglycobioinf13Jul2027_0"
+    },
+    {
+        "themes": [
+            "materials/polymers",
+            "physical/phys org"
+        ],
+        "regions": [
+            "North America"
+        ],
+        "title": "META 2027: Intl conference on metamaterials, photonic crystals, & plasmonics",
+        "url": "https://metaconferences.org/",
+        "start_date": "13 Jul 2027",
+        "end_date": "16 Jul 2027",
+        "locations": [
+            "Niagara Falls, Canada"
+        ],
+        "countries": [
+            "Canada"
+        ],
+        "uid": "meta2027intlconferen13Jul2027_0"
+    },
+    {
+        "themes": [
             "chem bio",
             "med chem",
             "pharma industry"
@@ -7656,6 +10186,27 @@
     },
     {
         "themes": [
+            "catalysis",
+            "inorganic/nano",
+            "synthesis"
+        ],
+        "regions": [
+            "Western Europe"
+        ],
+        "title": "IUPAC Intl symposium on organometallic chemistry OMCOS",
+        "url": "https://scg.ch/component/eventbooking/23rd-iupac-international-symposium-on-organometallic-chemistry-omcos-2027",
+        "start_date": "19 Jul 2027",
+        "end_date": "23 Jul 2027",
+        "locations": [
+            "Lausanne, Switzerland"
+        ],
+        "countries": [
+            "Switzerland"
+        ],
+        "uid": "iupacintlsymposiumon19Jul2027_0"
+    },
+    {
+        "themes": [
             "careers",
             "materials/polymers"
         ],
@@ -7697,6 +10248,27 @@
             "IL"
         ],
         "uid": "predictingthesynthes21Jul2027_0"
+    },
+    {
+        "themes": [
+            "med chem",
+            "pharma industry",
+            "synthesis"
+        ],
+        "regions": [
+            "Western Europe"
+        ],
+        "title": "Nucleic Acids Conference",
+        "url": "https://fusion-conferences.com/conference/217",
+        "start_date": "24 Jul 2027",
+        "end_date": "27 Jul 2027",
+        "locations": [
+            "Lisbon, Portugal"
+        ],
+        "countries": [
+            "Portugal"
+        ],
+        "uid": "nucleicacidsconferen24Jul2027_0"
     },
     {
         "themes": [
@@ -7930,6 +10502,30 @@
     },
     {
         "themes": [
+            "careers",
+            "education",
+            "process/engineering"
+        ],
+        "regions": [
+            "Midwest USA"
+        ],
+        "title": "ASEE/AIChE summer school for engineering faculty",
+        "url": "https://www.aiche.org/conferences/faculty-chemical-engineering-summer-school/2027",
+        "start_date": "01 Aug 2027",
+        "end_date": "05 Aug 2027",
+        "locations": [
+            "St Louis, MO, USA"
+        ],
+        "countries": [
+            "USA"
+        ],
+        "US_state": [
+            "MO"
+        ],
+        "uid": "aseeaichesummerschoo01Aug2027_0"
+    },
+    {
+        "themes": [
             "chem bio",
             "pharma industry"
         ],
@@ -8113,6 +10709,30 @@
     },
     {
         "themes": [
+            "analytical",
+            "careers",
+            "chem bio",
+            "environment/fuels",
+            "law/policy",
+            "safety"
+        ],
+        "regions": [
+            "Eastern Europe"
+        ],
+        "title": "Society of Environmental Toxicology & Chemistry SETAC young environmental scientist meeting",
+        "url": "https://www.setac.org/discover-events/ems-event-calendar/setac-15th-young-environmental-scientists-meeting.html",
+        "start_date": "02 Aug 2027",
+        "end_date": "05 Aug 2027",
+        "locations": [
+            "Prague, Czechia"
+        ],
+        "countries": [
+            "Czechia"
+        ],
+        "uid": "societyofenvironment02Aug2027_0"
+    },
+    {
+        "themes": [
             "automation",
             "chem bio",
             "computational/data",
@@ -8175,6 +10795,29 @@
             "Austria"
         ],
         "uid": "mixedconductingnonst08Aug2027_0"
+    },
+    {
+        "themes": [
+            "chem bio",
+            "computational/data"
+        ],
+        "regions": [
+            "Western USA"
+        ],
+        "title": "Summer RosettaCon: Observing & controlling living systems with biomolecular design",
+        "url": "https://rosettacommons.org/events/src/",
+        "start_date": "09 Aug 2027",
+        "end_date": "13 Aug 2027",
+        "locations": [
+            "Seattle, WA, USA"
+        ],
+        "countries": [
+            "USA"
+        ],
+        "US_state": [
+            "WA"
+        ],
+        "uid": "summerrosettaconobse09Aug2027_0"
     },
     {
         "themes": [
@@ -8247,6 +10890,26 @@
     },
     {
         "themes": [
+            "materials/polymers",
+            "physical/phys org"
+        ],
+        "regions": [
+            "Western Europe"
+        ],
+        "title": "Dynamic polymer networks DPN meeting",
+        "url": "https://scg.ch/component/eventbooking/dpn27",
+        "start_date": "17 Aug 2027",
+        "end_date": "20 Aug 2027",
+        "locations": [
+            "Dübendorf, Switzerland"
+        ],
+        "countries": [
+            "Switzerland"
+        ],
+        "uid": "dynamicpolymernetwor17Aug2027_0"
+    },
+    {
+        "themes": [
             "catalysis",
             "synthesis"
         ],
@@ -8291,7 +10954,7 @@
             "synthesis"
         ],
         "regions": [
-            "Midwest USA",
+            "Western USA",
             "Online"
         ],
         "title": "ACS Fall US National Meeting",
@@ -8336,6 +10999,29 @@
     },
     {
         "themes": [
+            "chem bio",
+            "process/engineering"
+        ],
+        "regions": [
+            "Midwest USA"
+        ],
+        "title": "Cell-free systems conference",
+        "url": "https://www.aiche.org/sbe/conferences/cell-free-systems-conference/2027",
+        "start_date": "23 Aug 2027",
+        "end_date": "25 Aug 2027",
+        "locations": [
+            "Minneapolis, MN, USA"
+        ],
+        "countries": [
+            "USA"
+        ],
+        "US_state": [
+            "MN"
+        ],
+        "uid": "cellfreesystemsconfe23Aug2027_0"
+    },
+    {
+        "themes": [
             "analytical",
             "environment/fuels",
             "safety"
@@ -8348,7 +11034,7 @@
         "start_date": "23 Aug 2027",
         "end_date": "27 Aug 2027",
         "locations": [
-            "Coffs Harbour, NSW, Australia"
+            "Coffs Harbour, Australia"
         ],
         "countries": [
             "Australia"
@@ -8374,6 +11060,50 @@
             "Austria"
         ],
         "uid": "computersimulationac23Aug2027_0"
+    },
+    {
+        "themes": [
+            "inorganic/nano",
+            "materials/polymers",
+            "physical/phys org"
+        ],
+        "regions": [
+            "Western Europe"
+        ],
+        "title": "Intl conference on diamond & carbon materials",
+        "url": "https://www.elsevier.com/events/conferences/all/international-conference-on-diamond-and-carbon-materials",
+        "start_date": "29 Aug 2027",
+        "end_date": "02 Sep 2027",
+        "locations": [
+            "Sitges, Spain"
+        ],
+        "countries": [
+            "Spain"
+        ],
+        "uid": "intlconferenceondiam29Aug2027_0"
+    },
+    {
+        "themes": [
+            "analytical",
+            "chem bio",
+            "med chem",
+            "pharma industry",
+            "synthesis"
+        ],
+        "regions": [
+            "Asia"
+        ],
+        "title": "IUPAC Intl Symposium on the Chemistry of Natural Products ISCNP/Intl Congress on Biodiversity ICOB",
+        "url": "https://iscnp33-icob13.com/",
+        "start_date": "29 Aug 2027",
+        "end_date": "02 Sep 2027",
+        "locations": [
+            "Sapporo, Japan"
+        ],
+        "countries": [
+            "Japan"
+        ],
+        "uid": "iupacintlsymposiumon29Aug2027_0"
     },
     {
         "themes": [
@@ -8406,7 +11136,7 @@
         "regions": [
             "Scotland"
         ],
-        "title": "EFMC Synthetic & Medicinal Chemistry",
+        "title": "EFMC Intl symposium on advances in synthetic & medicinal chemistry",
         "url": "https://www.efmc.info/cust_events.php?langue=english&cle_menus=1187970221",
         "start_date": "30 Aug 2027",
         "end_date": "02 Sep 2027",
@@ -8416,7 +11146,7 @@
         "countries": [
             "UK"
         ],
-        "uid": "efmcsyntheticmedicin30Aug2027_0"
+        "uid": "efmcintlsymposiumona30Aug2027_0"
     },
     {
         "themes": [
@@ -8460,13 +11190,14 @@
     },
     {
         "themes": [
-            "materials/polymers",
-            "synthesis"
+            "careers",
+            "chem bio",
+            "med chem"
         ],
         "regions": [
             "UK"
         ],
-        "title": "EFMC Young Scientists' Symposium",
+        "title": "EFMC Young Medicinal Chemists' Symposium",
         "url": "https://www.efmc-ymcs.org/",
         "start_date": "02 Sep 2027",
         "end_date": "03 Sep 2027",
@@ -8476,7 +11207,7 @@
         "countries": [
             "UK"
         ],
-        "uid": "efmcyoungscientistss02Sep2027_0"
+        "uid": "efmcyoungmedicinalch02Sep2027_0"
     },
     {
         "themes": [
@@ -8528,7 +11259,7 @@
         "regions": [
             "Western Europe"
         ],
-        "title": "Intl Biophysics Congress",
+        "title": "IUPAB/EBSA Intl Biophysics Congress",
         "url": "https://www.iupab-ebsa-2027.org/",
         "start_date": "05 Sep 2027",
         "end_date": "09 Sep 2027",
@@ -8538,7 +11269,29 @@
         "countries": [
             "Germany"
         ],
-        "uid": "intlbiophysicscongre05Sep2027_0"
+        "uid": "iupabebsaintlbiophys05Sep2027_0"
+    },
+    {
+        "themes": [
+            "catalysis",
+            "environment/fuels",
+            "inorganic/nano",
+            "materials/polymers"
+        ],
+        "regions": [
+            "Western Europe"
+        ],
+        "title": "European Inorganic Chemistry Conference EICC8",
+        "url": "https://www.eicc8.com/",
+        "start_date": "05 Sep 2027",
+        "end_date": "09 Sep 2027",
+        "locations": [
+            "Barcelona, Spain"
+        ],
+        "countries": [
+            "Spain"
+        ],
+        "uid": "europeaninorganicche05Sep2027_0"
     },
     {
         "themes": [
@@ -8562,6 +11315,27 @@
     },
     {
         "themes": [
+            "business",
+            "environment/fuels",
+            "materials/polymers"
+        ],
+        "regions": [
+            "Asia"
+        ],
+        "title": "Solar & Storage Live Middle East",
+        "url": "https://www.terrapinn.com/exhibition/solar-storage-live-dubai",
+        "start_date": "07 Sep 2027",
+        "end_date": "08 Sep 2027",
+        "locations": [
+            "Dubai, UAE"
+        ],
+        "countries": [
+            "UAE"
+        ],
+        "uid": "solarstoragelivemidd07Sep2027_0"
+    },
+    {
+        "themes": [
             "analytical",
             "chem bio",
             "med chem",
@@ -8582,6 +11356,31 @@
             "UK"
         ],
         "uid": "drugmetabolismdiscus07Sep2027_0"
+    },
+    {
+        "themes": [
+            "automation",
+            "business",
+            "computational/data",
+            "pharma industry"
+        ],
+        "regions": [
+            "Eastern USA"
+        ],
+        "title": "BioTechX USA 2027",
+        "url": "https://www.terrapinn.com/conference/biotechxusa",
+        "start_date": "08 Sep 2027",
+        "end_date": "09 Sep 2027",
+        "locations": [
+            "Boston, MA, USA"
+        ],
+        "countries": [
+            "USA"
+        ],
+        "US_state": [
+            "MA"
+        ],
+        "uid": "biotechxusa202708Sep2027_0"
     },
     {
         "themes": [
@@ -8678,20 +11477,65 @@
         "regions": [
             "Midwest USA"
         ],
-        "title": "Annual Safety in Ammonia Plants & Related Facilities Symposium",
+        "title": "Annual Safety in Ammonia NH3 Plants & Related Facilities Symposium",
         "url": "https://www.aiche.org/conferences/annual-safety-ammonia-plants-and-related-facilities-symposium/2027",
         "start_date": "12 Sep 2027",
         "end_date": "16 Sep 2027",
         "locations": [
-            "Seattle, CO, USA"
+            "Seattle, WA, USA"
         ],
         "countries": [
             "USA"
         ],
         "US_state": [
-            "CO"
+            "WA"
         ],
         "uid": "annualsafetyinammoni12Sep2027_0"
+    },
+    {
+        "themes": [
+            "catalysis",
+            "education",
+            "environment/fuels",
+            "law/policy",
+            "materials/polymers",
+            "pharma industry"
+        ],
+        "regions": [
+            "Asia"
+        ],
+        "title": "Commonwealth Chemistry Congress CCC2027",
+        "url": "https://commonwealthchemistry.org/event/ccc2027/",
+        "start_date": "12 Sep 2027",
+        "end_date": "16 Sep 2027",
+        "locations": [
+            "Agra, India"
+        ],
+        "countries": [
+            "India"
+        ],
+        "uid": "commonwealthchemistr12Sep2027_0"
+    },
+    {
+        "themes": [
+            "chem bio",
+            "pharma industry",
+            "process/engineering"
+        ],
+        "regions": [
+            "North America"
+        ],
+        "title": "Integrated continuous biomanufacturing",
+        "url": "https://engconf.org/conferences/biotechnology/integrated-continuous-biomanufacturing-viii/",
+        "start_date": "12 Sep 2027",
+        "end_date": "16 Sep 2027",
+        "locations": [
+            "Whistler, Canada"
+        ],
+        "countries": [
+            "Canada"
+        ],
+        "uid": "integratedcontinuous12Sep2027_0"
     },
     {
         "themes": [
@@ -8756,6 +11600,27 @@
     },
     {
         "themes": [
+            "careers",
+            "catalysis",
+            "chem bio"
+        ],
+        "regions": [
+            "Western Europe"
+        ],
+        "title": "Beilstein young enzymologists' forum & enzymology symposium: metabolic crossroads: how enzyme diversity shapes cellular life",
+        "url": "https://www.beilstein-institut.de/en/symposia/enzymology/",
+        "start_date": "13 Sep 2027",
+        "end_date": "16 Sep 2027",
+        "locations": [
+            "Rüdesheim, Germany"
+        ],
+        "countries": [
+            "Germany"
+        ],
+        "uid": "beilsteinyoungenzymo13Sep2027_0"
+    },
+    {
+        "themes": [
             "computational/data",
             "formulation/particle science",
             "physical/phys org"
@@ -8774,6 +11639,29 @@
             "Switzerland"
         ],
         "uid": "phasetransitionsbeyo13Sep2027_0"
+    },
+    {
+        "themes": [
+            "analytical",
+            "law/policy"
+        ],
+        "regions": [
+            "Southern USA"
+        ],
+        "title": "NIST Fundamentals of metrology",
+        "url": "https://www.nist.gov/news-events/events/2027/09/nist-owm-fundamentals-metrology-seminar-class-2113-september-2027",
+        "start_date": "13 Sep 2027",
+        "end_date": "17 Sep 2027",
+        "locations": [
+            "Gaithersburg, MD, USA"
+        ],
+        "countries": [
+            "USA"
+        ],
+        "US_state": [
+            "MD"
+        ],
+        "uid": "nistfundamentalsofme13Sep2027_0"
     },
     {
         "themes": [
@@ -8797,38 +11685,22 @@
     },
     {
         "themes": [
-            "agrochemistry",
             "analytical",
-            "automation",
-            "business",
-            "careers",
-            "catalysis",
             "chem bio",
-            "computational/data",
-            "diversity",
-            "education",
-            "environment/fuels",
-            "formulation/particle science",
-            "history/philosophy",
             "inorganic/nano",
-            "law/policy",
             "materials/polymers",
-            "med chem",
-            "pharma industry",
             "physical/phys org",
-            "process/engineering",
-            "safety",
             "synthesis"
         ],
         "regions": [
             "Western Europe"
         ],
-        "title": "Swiss Chemical Society SCS Fall Meeting",
-        "url": "https://fm26.scg.ch/",
+        "title": "Swiss Chemical Society SCS fall meeting",
+        "url": "https://scg.ch/component/eventbooking/scs-fall-meeting-2027",
         "start_date": "14 Sep 2027",
         "end_date": null,
         "locations": [
-            "Bern, Switzerland"
+            "Fribourg, Switzerland"
         ],
         "countries": [
             "Switzerland"
@@ -8869,7 +11741,7 @@
         "start_date": "14 Sep 2027",
         "end_date": "17 Sep 2027",
         "locations": [
-            "Medellin, Colombia"
+            "Medellín, Colombia"
         ],
         "countries": [
             "Colombia"
@@ -8895,6 +11767,27 @@
             "Spain"
         ],
         "uid": "aceclinicaltrialssum15Sep2027_0"
+    },
+    {
+        "themes": [
+            "business",
+            "environment/fuels",
+            "materials/polymers"
+        ],
+        "regions": [
+            "Western Europe"
+        ],
+        "title": "Solar & Storage Live",
+        "url": "https://www.terrapinn.com/exhibition/solar-storage-live-switzerland",
+        "start_date": "15 Sep 2027",
+        "end_date": "16 Sep 2027",
+        "locations": [
+            "Zürich, Switzerland"
+        ],
+        "countries": [
+            "Switzerland"
+        ],
+        "uid": "solarstoragelive15Sep2027_0"
     },
     {
         "themes": [
@@ -8978,6 +11871,27 @@
     },
     {
         "themes": [
+            "business",
+            "environment/fuels",
+            "materials/polymers"
+        ],
+        "regions": [
+            "Africa"
+        ],
+        "title": "Solar & Storage Live",
+        "url": "https://www.terrapinn.com/exhibition/solar-storage-live-ethiopia",
+        "start_date": "20 Sep 2027",
+        "end_date": "21 Sep 2027",
+        "locations": [
+            "Addis Ababa, Ethiopia"
+        ],
+        "countries": [
+            "Ethiopia"
+        ],
+        "uid": "solarstoragelive20Sep2027_0"
+    },
+    {
+        "themes": [
             "computational/data",
             "materials/polymers",
             "med chem"
@@ -8996,6 +11910,49 @@
             "UK"
         ],
         "uid": "artificialintelligen20Sep2027_0"
+    },
+    {
+        "themes": [
+            "analytical"
+        ],
+        "regions": [
+            "Southern USA"
+        ],
+        "title": "NIST Volume metrology",
+        "url": "https://www.nist.gov/news-events/events/2027/09/nist-owm-volume-metrology-seminar-class-2114-september-2027",
+        "start_date": "20 Sep 2027",
+        "end_date": "24 Sep 2027",
+        "locations": [
+            "Gaithersburg, MD, USA"
+        ],
+        "countries": [
+            "USA"
+        ],
+        "US_state": [
+            "MD"
+        ],
+        "uid": "nistvolumemetrology20Sep2027_0"
+    },
+    {
+        "themes": [
+            "formulation/particle science",
+            "law/policy",
+            "pharma industry"
+        ],
+        "regions": [
+            "Northern Europe"
+        ],
+        "title": "Intl Pharmaceutical Excipients Council IPEC Europe excipient conference",
+        "url": "https://www.apv-mainz.de/veranstaltungen/seminare/details/seminar/3342.html",
+        "start_date": "21 Sep 2027",
+        "end_date": "22 Sep 2027",
+        "locations": [
+            "Malmö, Sweden"
+        ],
+        "countries": [
+            "Sweden"
+        ],
+        "uid": "intlpharmaceuticalex21Sep2027_0"
     },
     {
         "themes": [
@@ -9059,6 +12016,7 @@
     {
         "themes": [
             "analytical",
+            "inorganic/nano",
             "materials/polymers",
             "physical/phys org"
         ],
@@ -9076,6 +12034,52 @@
             "Germany"
         ],
         "uid": "interfacesinultrafin21Sep2027_0"
+    },
+    {
+        "themes": [
+            "business",
+            "chem bio",
+            "pharma industry",
+            "process/engineering"
+        ],
+        "regions": [
+            "Eastern USA"
+        ],
+        "title": "Intl conference on accelerating biopharmaceutical development AccBio",
+        "url": "https://www.aiche.org/sbe/conferences/accelerating-biopharmaceutical-development/2027",
+        "start_date": "21 Sep 2027",
+        "end_date": "23 Sep 2027",
+        "locations": [
+            "Cambridge, MA, USA"
+        ],
+        "countries": [
+            "USA"
+        ],
+        "US_state": [
+            "MA"
+        ],
+        "uid": "intlconferenceonacce21Sep2027_0"
+    },
+    {
+        "themes": [
+            "business",
+            "environment/fuels",
+            "materials/polymers"
+        ],
+        "regions": [
+            "UK"
+        ],
+        "title": "Solar & Storage Live",
+        "url": "https://www.terrapinn.com/exhibition/solar-storage-live",
+        "start_date": "21 Sep 2027",
+        "end_date": "23 Sep 2027",
+        "locations": [
+            "Birmingham, UK"
+        ],
+        "countries": [
+            "UK"
+        ],
+        "uid": "solarstoragelive21Sep2027_0"
     },
     {
         "themes": [
@@ -9212,7 +12216,7 @@
             "safety"
         ],
         "regions": [
-            "South America"
+            "Africa"
         ],
         "title": "Society of Environmental Toxicology & Chemistry SETAC Africa Conference",
         "url": "https://www.setac.org/discover-events/global-meetings/setac-africa-13th-biennial-conference.html",
@@ -9247,6 +12251,28 @@
     },
     {
         "themes": [
+            "catalysis",
+            "materials/polymers",
+            "physical/phys org",
+            "synthesis"
+        ],
+        "regions": [
+            "Western Europe"
+        ],
+        "title": "Intl Symposium on Deep Eutectic Solvents ISYDES",
+        "url": "https://isydes27.com/",
+        "start_date": "27 Sep 2027",
+        "end_date": "30 Sep 2027",
+        "locations": [
+            "Alicante, Spain"
+        ],
+        "countries": [
+            "Spain"
+        ],
+        "uid": "intlsymposiumondeepe27Sep2027_0"
+    },
+    {
+        "themes": [
             "computational/data",
             "materials/polymers",
             "physical/phys org"
@@ -9265,6 +12291,74 @@
             "Italy"
         ],
         "uid": "decodingglasswaterfr27Sep2027_0"
+    },
+    {
+        "themes": [
+            "analytical",
+            "automation",
+            "business",
+            "computational/data"
+        ],
+        "regions": [
+            "Eastern USA"
+        ],
+        "title": "US Lab Live 2027",
+        "url": "https://www.terrapinn.com/exhibition/uslab-live",
+        "start_date": "29 Sep 2027",
+        "end_date": "30 Sep 2027",
+        "locations": [
+            "Philadelphia, PA, USA"
+        ],
+        "countries": [
+            "USA"
+        ],
+        "US_state": [
+            "PA"
+        ],
+        "uid": "uslablive202729Sep2027_0"
+    },
+    {
+        "themes": [
+            "agrochemistry",
+            "analytical",
+            "automation",
+            "business",
+            "careers",
+            "catalysis",
+            "chem bio",
+            "computational/data",
+            "diversity",
+            "education",
+            "environment/fuels",
+            "formulation/particle science",
+            "history/philosophy",
+            "inorganic/nano",
+            "law/policy",
+            "materials/polymers",
+            "med chem",
+            "pharma industry",
+            "physical/phys org",
+            "process/engineering",
+            "safety",
+            "synthesis"
+        ],
+        "regions": [
+            "Southern USA"
+        ],
+        "title": "ACS Southeastern regional meeting SERMACS",
+        "url": "https://www.acs.org/events/all-events/2027-southeastern-regional-meeting.html",
+        "start_date": "03 Oct 2027",
+        "end_date": "06 Oct 2027",
+        "locations": [
+            "Virginia Beach, VA, USA"
+        ],
+        "countries": [
+            "USA"
+        ],
+        "US_state": [
+            "VA"
+        ],
+        "uid": "acssoutheasternregio03Oct2027_0"
     },
     {
         "themes": [
@@ -9358,6 +12452,26 @@
     },
     {
         "themes": [
+            "chem bio",
+            "pharma industry"
+        ],
+        "regions": [
+            "Western Europe"
+        ],
+        "title": "Festival of Biologics",
+        "url": "https://www.terrapinn.com/conference/festival-of-biologics",
+        "start_date": "05 Oct 2027",
+        "end_date": "07 Oct 2027",
+        "locations": [
+            "Basel, Switzerland"
+        ],
+        "countries": [
+            "Switzerland"
+        ],
+        "uid": "festivalofbiologics05Oct2027_0"
+    },
+    {
+        "themes": [
             "analytical",
             "chem bio",
             "computational/data",
@@ -9380,6 +12494,53 @@
     },
     {
         "themes": [
+            "business",
+            "careers",
+            "chem bio",
+            "environment/fuels",
+            "law/policy",
+            "med chem",
+            "process/engineering"
+        ],
+        "regions": [
+            "Africa"
+        ],
+        "title": "Postgraduate Network in Chemistry Conference",
+        "url": "https://www.rsc.org/events/find-an-event/3rd-postgraduate-network-in-chemistry-conference",
+        "start_date": "10 Oct 2027",
+        "end_date": "15 Oct 2027",
+        "locations": [
+            "Abuja, Nigeria"
+        ],
+        "countries": [
+            "Nigeria"
+        ],
+        "uid": "postgraduatenetworki10Oct2027_0"
+    },
+    {
+        "themes": [
+            "automation",
+            "business",
+            "computational/data",
+            "pharma industry"
+        ],
+        "regions": [
+            "Western Europe"
+        ],
+        "title": "BioTechX 2027",
+        "url": "https://www.terrapinn.com/conference/biotechx",
+        "start_date": "11 Oct 2027",
+        "end_date": "13 Oct 2027",
+        "locations": [
+            "Basel, Switzerland"
+        ],
+        "countries": [
+            "Switzerland"
+        ],
+        "uid": "biotechx202711Oct2027_0"
+    },
+    {
+        "themes": [
             "computational/data",
             "materials/polymers",
             "physical/phys org"
@@ -9398,6 +12559,52 @@
             "Germany"
         ],
         "uid": "machinelearningmetho11Oct2027_0"
+    },
+    {
+        "themes": [
+            "analytical",
+            "business",
+            "chem bio",
+            "environment/fuels",
+            "safety",
+            "synthesis"
+        ],
+        "regions": [
+            "Eastern Europe"
+        ],
+        "title": "IUPAC Intl Congress of Crop Protection Chemistry",
+        "url": "https://iupac2027.gr/",
+        "start_date": "11 Oct 2027",
+        "end_date": "15 Oct 2027",
+        "locations": [
+            "Thessaloniki, Greece"
+        ],
+        "countries": [
+            "Greece"
+        ],
+        "uid": "iupacintlcongressofc11Oct2027_0"
+    },
+    {
+        "themes": [
+            "analytical",
+            "automation",
+            "business",
+            "computational/data"
+        ],
+        "regions": [
+            "Asia"
+        ],
+        "title": "ARABLAB Live 2027",
+        "url": "https://www.terrapinn.com/exhibition/arablab-live",
+        "start_date": "12 Oct 2027",
+        "end_date": "14 Oct 2027",
+        "locations": [
+            "Dubai, UAE"
+        ],
+        "countries": [
+            "UAE"
+        ],
+        "uid": "arablablive202712Oct2027_0"
     },
     {
         "themes": [
@@ -9441,6 +12648,127 @@
     },
     {
         "themes": [
+            "analytical",
+            "automation",
+            "business",
+            "computational/data"
+        ],
+        "regions": [
+            "Australasia"
+        ],
+        "title": "AUSLAB Live 2027",
+        "url": "https://www.terrapinn.com/exhibition/aus-lab-live",
+        "start_date": "13 Oct 2027",
+        "end_date": "14 Oct 2027",
+        "locations": [
+            "Melbourne, Australia"
+        ],
+        "countries": [
+            "Australia"
+        ],
+        "uid": "auslablive202713Oct2027_0"
+    },
+    {
+        "themes": [
+            "automation",
+            "business",
+            "chem bio",
+            "med chem",
+            "pharma industry"
+        ],
+        "regions": [
+            "Western USA"
+        ],
+        "title": "Drug Discovery USA",
+        "url": "https://oxfordglobal.com/discovery-development/events/discovery-development-us/drug-discovery-us",
+        "start_date": "13 Oct 2027",
+        "end_date": "14 Oct 2027",
+        "locations": [
+            "San Diego, CA, USA"
+        ],
+        "countries": [
+            "USA"
+        ],
+        "US_state": [
+            "CA"
+        ],
+        "uid": "drugdiscoveryusa13Oct2027_0"
+    },
+    {
+        "themes": [
+            "business",
+            "chem bio",
+            "computational/data",
+            "med chem",
+            "pharma industry",
+            "process/engineering"
+        ],
+        "regions": [
+            "Western USA"
+        ],
+        "title": "Neuroscience Drug Development USA",
+        "url": "https://oxfordglobal.com/discovery-development/events/discovery-development-us/neuroscience-us",
+        "start_date": "13 Oct 2027",
+        "end_date": "14 Oct 2027",
+        "locations": [
+            "San Diego, CA, USA"
+        ],
+        "countries": [
+            "USA"
+        ],
+        "US_state": [
+            "CA"
+        ],
+        "uid": "neurosciencedrugdeve13Oct2027_0"
+    },
+    {
+        "themes": [
+            "business",
+            "formulation/particle science",
+            "pharma industry",
+            "process/engineering"
+        ],
+        "regions": [
+            "Western USA"
+        ],
+        "title": "Formulation & Drug Delivery USA",
+        "url": "https://oxfordglobal.com/discovery-development/events/discovery-development-us/formulation-delivery-us",
+        "start_date": "13 Oct 2027",
+        "end_date": "14 Oct 2027",
+        "locations": [
+            "San Diego, CA, USA"
+        ],
+        "countries": [
+            "USA"
+        ],
+        "US_state": [
+            "CA"
+        ],
+        "uid": "formulationdrugdeliv13Oct2027_0"
+    },
+    {
+        "themes": [
+            "chem bio",
+            "med chem",
+            "pharma industry"
+        ],
+        "regions": [
+            "Western Europe"
+        ],
+        "title": "Groupe de Métabolisme et Pharmacocinétique GMP Symposium",
+        "url": "https://gmp.asso.fr/event/our-39th-symposium-will-be-in-bordeaux/",
+        "start_date": "13 Oct 2027",
+        "end_date": "15 Oct 2027",
+        "locations": [
+            "Bordeaux, France"
+        ],
+        "countries": [
+            "France"
+        ],
+        "uid": "groupedemétabolismee13Oct2027_0"
+    },
+    {
+        "themes": [
             "computational/data",
             "materials/polymers"
         ],
@@ -9458,6 +12786,26 @@
             "Italy"
         ],
         "uid": "molecularsimulatione15Oct2027_0"
+    },
+    {
+        "themes": [
+            "inorganic/nano",
+            "materials/polymers"
+        ],
+        "regions": [
+            "Western Europe"
+        ],
+        "title": "Nano Today conference",
+        "url": "https://www.elsevier.com/events/conferences/all/nano-today-conference",
+        "start_date": "17 Oct 2027",
+        "end_date": "20 Oct 2027",
+        "locations": [
+            "Rotterdam, Netherlands"
+        ],
+        "countries": [
+            "Netherlands"
+        ],
+        "uid": "nanotodayconference17Oct2027_0"
     },
     {
         "themes": [
@@ -9502,6 +12850,26 @@
             "UK"
         ],
         "uid": "elrigdrugdiscovery19Oct2027_0"
+    },
+    {
+        "themes": [
+            "chem bio",
+            "computational/data"
+        ],
+        "regions": [
+            "Western Europe"
+        ],
+        "title": "Cell Press Symposium: AI for predictive biology",
+        "url": "https://www.cell-press-symposia.com/AIbiology-2027/index.html",
+        "start_date": "20 Oct 2027",
+        "end_date": "22 Oct 2027",
+        "locations": [
+            "Sitges, Spain"
+        ],
+        "countries": [
+            "Spain"
+        ],
+        "uid": "cellpresssymposiumai20Oct2027_0"
     },
     {
         "themes": [
@@ -9569,6 +12937,28 @@
     },
     {
         "themes": [
+            "analytical"
+        ],
+        "regions": [
+            "Southern USA"
+        ],
+        "title": "NIST Mass metrology",
+        "url": "https://www.nist.gov/news-events/events/2027/10/nist-owm-mass-metrology-seminar-class-2115-october-2027",
+        "start_date": "25 Oct 2027",
+        "end_date": "05 Nov 2027",
+        "locations": [
+            "Gaithersburg, MD, USA"
+        ],
+        "countries": [
+            "USA"
+        ],
+        "US_state": [
+            "MD"
+        ],
+        "uid": "nistmassmetrology25Oct2027_0"
+    },
+    {
+        "themes": [
             "computational/data",
             "environment/fuels",
             "materials/polymers"
@@ -9620,7 +13010,7 @@
         "regions": [
             "Western USA"
         ],
-        "title": "Society for Environmental Toxicology & Chemistry SETAC North America Annual Meeting",
+        "title": "Society of Environmental Toxicology & Chemistry SETAC North America Annual Meeting",
         "url": "https://www.setac.org/discover-events/global-meetings/setac-north-america-48th-annual-meeting.html",
         "start_date": "01 Nov 2027",
         "end_date": "04 Nov 2027",
@@ -9633,7 +13023,91 @@
         "US_state": [
             "CA"
         ],
-        "uid": "societyforenvironmen01Nov2027_0"
+        "uid": "societyofenvironment01Nov2027_0"
+    },
+    {
+        "themes": [
+            "chem bio",
+            "med chem",
+            "pharma industry"
+        ],
+        "regions": [
+            "UK"
+        ],
+        "title": "Innovations in drug discovery & translational science",
+        "url": "https://elrig.org/portfolio/innovations-in-drug-discovery-and-translational-science/",
+        "start_date": "02 Nov 2027",
+        "end_date": null,
+        "locations": [
+            "London, UK"
+        ],
+        "countries": [
+            "UK"
+        ],
+        "uid": "innovationsindrugdis02Nov2027_0"
+    },
+    {
+        "themes": [
+            "catalysis",
+            "inorganic/nano",
+            "materials/polymers"
+        ],
+        "regions": [
+            "Western Europe"
+        ],
+        "title": "Beilstein symposium – nanocarbon assemblies: From design & synthesis to properties & applications",
+        "url": "https://www.beilstein-institut.de/en/symposia/nanocarbon-assemblies-from-design-and-synthesis-to-properties-and-applications/",
+        "start_date": "02 Nov 2027",
+        "end_date": "04 Nov 2027",
+        "locations": [
+            "Limburg, Germany"
+        ],
+        "countries": [
+            "Germany"
+        ],
+        "uid": "beilsteinsymposium–n02Nov2027_0"
+    },
+    {
+        "themes": [
+            "business",
+            "environment/fuels",
+            "materials/polymers"
+        ],
+        "regions": [
+            "Asia"
+        ],
+        "title": "Solar & Storage Live",
+        "url": "https://www.terrapinn.com/exhibition/solar-storage-live-riyadh",
+        "start_date": "07 Nov 2027",
+        "end_date": "09 Nov 2027",
+        "locations": [
+            "Riyadh, Saudi Arabia"
+        ],
+        "countries": [
+            "Saudi Arabia"
+        ],
+        "uid": "solarstoragelive07Nov2027_0"
+    },
+    {
+        "themes": [
+            "business",
+            "environment/fuels",
+            "law/policy"
+        ],
+        "regions": [
+            "Asia"
+        ],
+        "title": "Climatech Live",
+        "url": "https://www.terrapinn.com/exhibition/climatech-ksa",
+        "start_date": "07 Nov 2027",
+        "end_date": "09 Nov 2027",
+        "locations": [
+            "Riyadh, Saudi Arabia"
+        ],
+        "countries": [
+            "Saudi Arabia"
+        ],
+        "uid": "climatechlive07Nov2027_0"
     },
     {
         "themes": [
@@ -9702,31 +13176,6 @@
     },
     {
         "themes": [
-            "automation",
-            "catalysis",
-            "computational/data",
-            "inorganic/nano",
-            "materials/polymers",
-            "process/engineering",
-            "synthesis"
-        ],
-        "regions": [
-            "Africa"
-        ],
-        "title": "Annual Meeting of the Catalysis Society of South Africa CATSA",
-        "url": "https://catsaconference2026.catsa.org.za/",
-        "start_date": "08 Nov 2027",
-        "end_date": "11 Nov 2027",
-        "locations": [
-            "KwaZulu-Natal, South Africa"
-        ],
-        "countries": [
-            "South Africa"
-        ],
-        "uid": "annualmeetingoftheca08Nov2027_0"
-    },
-    {
-        "themes": [
             "careers",
             "computational/data",
             "physical/phys org"
@@ -9745,6 +13194,67 @@
             "Italy"
         ],
         "uid": "electronicstructurel09Nov2027_0"
+    },
+    {
+        "themes": [
+            "business",
+            "environment/fuels",
+            "materials/polymers"
+        ],
+        "regions": [
+            "Asia"
+        ],
+        "title": "Solar & Storage Live",
+        "url": "https://www.terrapinn.com/exhibition/solar-storage-live-indonesia",
+        "start_date": "10 Nov 2027",
+        "end_date": "11 Nov 2027",
+        "locations": [
+            "Tangerang, Indonesia"
+        ],
+        "countries": [
+            "Indonesia"
+        ],
+        "uid": "solarstoragelive10Nov2027_0"
+    },
+    {
+        "themes": [
+            "law/policy",
+            "pharma industry",
+            "process/engineering"
+        ],
+        "regions": [
+            "Online"
+        ],
+        "title": "Grundlagen Qualifizierung und Validierung inkl praktischer Beispiele (German language)",
+        "url": "https://www.apv-mainz.de/veranstaltungen/seminare/details/seminar/7097.html",
+        "start_date": "11 Nov 2027",
+        "end_date": null,
+        "locations": [
+            "Online"
+        ],
+        "countries": [
+            "Online"
+        ],
+        "uid": "grundlagenqualifizie11Nov2027_0"
+    },
+    {
+        "themes": [
+            "analytical"
+        ],
+        "regions": [
+            "Western Europe"
+        ],
+        "title": "CHanalysis (analytical sciences)",
+        "url": "https://scg.ch/component/eventbooking/chanalysis-2027",
+        "start_date": "11 Nov 2027",
+        "end_date": "12 Nov 2027",
+        "locations": [
+            "Beatenberg, Switzerland"
+        ],
+        "countries": [
+            "Switzerland"
+        ],
+        "uid": "chanalysisanalytical11Nov2027_0"
     },
     {
         "themes": [
@@ -9824,6 +13334,73 @@
     },
     {
         "themes": [
+            "law/policy",
+            "pharma industry",
+            "process/engineering"
+        ],
+        "regions": [
+            "Online"
+        ],
+        "title": "Prozessvalidierung – neue Anforderung aus Annex 15 und deren konkrete Umsetzung an Beispielen (German language)",
+        "url": "https://www.apv-mainz.de/veranstaltungen/seminare/details/seminar/7098.html",
+        "start_date": "16 Nov 2027",
+        "end_date": null,
+        "locations": [
+            "Online"
+        ],
+        "countries": [
+            "Online"
+        ],
+        "uid": "prozessvalidierung–n16Nov2027_0"
+    },
+    {
+        "themes": [
+            "chem bio",
+            "med chem",
+            "pharma industry"
+        ],
+        "regions": [
+            "Eastern USA"
+        ],
+        "title": "Advanced Therapies USA 2027",
+        "url": "https://www.terrapinn.com/conference/advanced-therapies-usa",
+        "start_date": "16 Nov 2027",
+        "end_date": "17 Nov 2027",
+        "locations": [
+            "Boston, MA, USA"
+        ],
+        "countries": [
+            "USA"
+        ],
+        "US_state": [
+            "MA"
+        ],
+        "uid": "advancedtherapiesusa16Nov2027_0"
+    },
+    {
+        "themes": [
+            "law/policy",
+            "pharma industry",
+            "process/engineering",
+            "safety"
+        ],
+        "regions": [
+            "Online"
+        ],
+        "title": "Praxis der Herstellung steriler Arzneimittel: Erfahrungen mit der Kontaminations-Kontroll-Strategie gemäß Annex 1 (German language)",
+        "url": "https://www.apv-mainz.de/veranstaltungen/seminare/details/seminar/7099.html",
+        "start_date": "18 Nov 2027",
+        "end_date": null,
+        "locations": [
+            "Online"
+        ],
+        "countries": [
+            "Online"
+        ],
+        "uid": "praxisderherstellung18Nov2027_0"
+    },
+    {
+        "themes": [
             "diversity"
         ],
         "regions": [
@@ -9835,12 +13412,12 @@
         "start_date": "19 Nov 2027",
         "end_date": null,
         "locations": [
-            "Birmingham, UK ",
-            " Online"
+            "Birmingham, UK",
+            "Online"
         ],
         "countries": [
-            "UK ",
-            " Online"
+            "UK",
+            "Online"
         ],
         "uid": "stemlgbtqyou19Nov2027_0"
     },
@@ -9866,6 +13443,48 @@
     },
     {
         "themes": [
+            "formulation/particle science",
+            "pharma industry",
+            "process/engineering"
+        ],
+        "regions": [
+            "Western Europe"
+        ],
+        "title": "Basics: Praktikum Tablettieren (German language)",
+        "url": "https://www.apv-mainz.de/veranstaltungen/seminare/details/seminar/7116.html",
+        "start_date": "22 Nov 2027",
+        "end_date": "23 Nov 2027",
+        "locations": [
+            "Berlin, Germany"
+        ],
+        "countries": [
+            "Germany"
+        ],
+        "uid": "basicspraktikumtable22Nov2027_0"
+    },
+    {
+        "themes": [
+            "analytical",
+            "law/policy",
+            "pharma industry"
+        ],
+        "regions": [
+            "Online"
+        ],
+        "title": "Der/die Leiter:in der Qualitätskontrolle (German language)",
+        "url": "https://www.apv-mainz.de/veranstaltungen/seminare/details/seminar/7102.html",
+        "start_date": "23 Nov 2027",
+        "end_date": null,
+        "locations": [
+            "Online"
+        ],
+        "countries": [
+            "Online"
+        ],
+        "uid": "derdieleiterinderqua23Nov2027_0"
+    },
+    {
+        "themes": [
             "computational/data",
             "physical/phys org"
         ],
@@ -9883,6 +13502,48 @@
             "Switzerland"
         ],
         "uid": "mathematicsforquantu23Nov2027_0"
+    },
+    {
+        "themes": [
+            "formulation/particle science",
+            "pharma industry",
+            "process/engineering"
+        ],
+        "regions": [
+            "Western Europe"
+        ],
+        "title": "TabletXpert multi-layer tableting",
+        "url": "https://www.apv-mainz.de/veranstaltungen/seminare/details/seminar/7109.html",
+        "start_date": "24 Nov 2027",
+        "end_date": "25 Nov 2027",
+        "locations": [
+            "Berlin, Germany"
+        ],
+        "countries": [
+            "Germany"
+        ],
+        "uid": "tabletxpertmultilaye24Nov2027_0"
+    },
+    {
+        "themes": [
+            "analytical",
+            "law/policy",
+            "pharma industry"
+        ],
+        "regions": [
+            "Online"
+        ],
+        "title": "GMP-Basistraining für das Labor (German language)",
+        "url": "https://www.apv-mainz.de/veranstaltungen/seminare/details/seminar/7103.html",
+        "start_date": "25 Nov 2027",
+        "end_date": null,
+        "locations": [
+            "Online"
+        ],
+        "countries": [
+            "Online"
+        ],
+        "uid": "gmpbasistrainingfürd25Nov2027_0"
     },
     {
         "themes": [
@@ -9906,6 +13567,27 @@
             "Switzerland"
         ],
         "uid": "multiscalemodelingfo01Dec2027_0"
+    },
+    {
+        "themes": [
+            "chem bio",
+            "computational/data",
+            "materials/polymers"
+        ],
+        "regions": [
+            "Western Europe"
+        ],
+        "title": "RosettaCon Europe (computational protein modelling & design)",
+        "url": "https://rosettacommons.org/events/rceurope/",
+        "start_date": "06 Dec 2027",
+        "end_date": "08 Dec 2027",
+        "locations": [
+            "Leuven, Belgium"
+        ],
+        "countries": [
+            "Belgium"
+        ],
+        "uid": "rosettaconeuropecomp06Dec2027_0"
     },
     {
         "themes": [
@@ -9971,6 +13653,27 @@
     },
     {
         "themes": [
+            "chem bio",
+            "pharma industry",
+            "process/engineering"
+        ],
+        "regions": [
+            "North America"
+        ],
+        "title": "Advancing manufacture of cell & gene therapies",
+        "url": "https://engconf.org/conferences/biotechnology/advancing-manufacture-of-cell-and-gene-therapies-x/",
+        "start_date": "30 Jan 2028",
+        "end_date": "03 Feb 2028",
+        "locations": [
+            "Mexico City, Mexico"
+        ],
+        "countries": [
+            "Mexico"
+        ],
+        "uid": "advancingmanufacture30Jan2028_0"
+    },
+    {
+        "themes": [
             "automation",
             "chem bio"
         ],
@@ -10027,7 +13730,7 @@
         "regions": [
             "Western USA"
         ],
-        "title": "Ubiquitin: New frontiers in signalling & cellular regularion",
+        "title": "Ubiquitin: New frontiers in signalling & cellular regulation",
         "url": "https://www.keystonesymposia.org/conferences/conference-listing/meeting/K22028",
         "start_date": "07 Feb 2028",
         "end_date": "10 Feb 2028",
@@ -10173,6 +13876,69 @@
     },
     {
         "themes": [
+            "chem bio",
+            "materials/polymers",
+            "physical/phys org",
+            "synthesis"
+        ],
+        "regions": [
+            "Western Europe"
+        ],
+        "title": "\"Bürgenstock\" Swiss Chemical Society SCS conference on stereochemistry",
+        "url": "https://scg.ch/component/eventbooking/bc28",
+        "start_date": "30 Apr 2028",
+        "end_date": "04 May 2028",
+        "locations": [
+            "Brunnen, Switzerland"
+        ],
+        "countries": [
+            "Switzerland"
+        ],
+        "uid": "bürgenstockswisschem30Apr2028_0"
+    },
+    {
+        "themes": [
+            "inorganic/nano",
+            "materials/polymers"
+        ],
+        "regions": [
+            "Western Europe"
+        ],
+        "title": "Alkali activated materials & geopolymers",
+        "url": "https://engconf.org/conferences/",
+        "start_date": "01 May 2028",
+        "end_date": "05 May 2028",
+        "locations": [
+            "Irsee, Germany"
+        ],
+        "countries": [
+            "Germany"
+        ],
+        "uid": "alkaliactivatedmater01May2028_0"
+    },
+    {
+        "themes": [
+            "catalysis",
+            "materials/polymers",
+            "process/engineering"
+        ],
+        "regions": [
+            "North America"
+        ],
+        "title": "Polymer reaction engineering",
+        "url": "https://engconf.org/conferences/",
+        "start_date": "14 May 2028",
+        "end_date": "18 May 2028",
+        "locations": [
+            "Calgary, Canada"
+        ],
+        "countries": [
+            "Canada"
+        ],
+        "uid": "polymerreactionengin14May2028_0"
+    },
+    {
+        "themes": [
             "business",
             "chem bio",
             "pharma industry"
@@ -10265,6 +14031,25 @@
     },
     {
         "themes": [
+            "physical/phys org"
+        ],
+        "regions": [
+            "Western Europe"
+        ],
+        "title": "Intl Symposium on Gas Kinetics & Related Phenomena CK2028",
+        "url": "https://www.rsc.org/events/find-an-event/international-symposium-on-gas-kinetics-and-related-phenomena,-gk2028",
+        "start_date": "09 Jul 2028",
+        "end_date": "14 Jul 2028",
+        "locations": [
+            "Ciudad Real, Spain"
+        ],
+        "countries": [
+            "Spain"
+        ],
+        "uid": "intlsymposiumongaski09Jul2028_0"
+    },
+    {
+        "themes": [
             "analytical",
             "environment/fuels",
             "process/engineering"
@@ -10309,7 +14094,8 @@
         "themes": [
             "analytical",
             "catalysis",
-            "inorganic/nano"
+            "inorganic/nano",
+            "process/engineering"
         ],
         "regions": [
             "Eastern USA"
@@ -10328,6 +14114,26 @@
             "PA"
         ],
         "uid": "intlzeoliteconferenc12Jul2028_0"
+    },
+    {
+        "themes": [
+            "inorganic/nano",
+            "materials/polymers"
+        ],
+        "regions": [
+            "Western Europe"
+        ],
+        "title": "Ceramic matrix composites",
+        "url": "https://engconf.org/conferences/",
+        "start_date": "10 Sep 2028",
+        "end_date": "15 Sep 2028",
+        "locations": [
+            "Pau, France"
+        ],
+        "countries": [
+            "France"
+        ],
+        "uid": "ceramicmatrixcomposi10Sep2028_0"
     },
     {
         "themes": [
@@ -10411,7 +14217,7 @@
         "regions": [
             "Southern USA"
         ],
-        "title": "Society for Environmental Toxicology & Chemistry SETAC North America Annual Meeting",
+        "title": "Society of Environmental Toxicology & Chemistry SETAC North America Annual Meeting",
         "url": "https://www.setac.org/discover-events/global-meetings/setac-north-america-49th-annual-meeting.html",
         "start_date": "30 Oct 2028",
         "end_date": "02 Nov 2028",
@@ -10424,7 +14230,7 @@
         "US_state": [
             "AZ"
         ],
-        "uid": "societyforenvironmen30Oct2028_0"
+        "uid": "societyofenvironment30Oct2028_0"
     },
     {
         "themes": [
@@ -10496,6 +14302,27 @@
             "AZ"
         ],
         "uid": "americaninstituteofc12Nov2028_0"
+    },
+    {
+        "themes": [
+            "formulation/particle science",
+            "physical/phys org",
+            "process/engineering"
+        ],
+        "regions": [
+            "Australasia"
+        ],
+        "title": "Fluidization XVIII",
+        "url": "https://www.aiche.org/conferences/fluidization/2028",
+        "start_date": "03 Dec 2028",
+        "end_date": "07 Dec 2028",
+        "locations": [
+            "Christchurch, New Zealand"
+        ],
+        "countries": [
+            "New Zealand"
+        ],
+        "uid": "fluidizationxviii03Dec2028_0"
     },
     {
         "themes": [
@@ -10725,9 +14552,10 @@
             "safety"
         ],
         "regions": [
+            "Western USA",
             "North America"
         ],
-        "title": "Society for Environmental Toxicology & Chemistry SETAC North America Annual Meeting",
+        "title": "Society of Environmental Toxicology & Chemistry SETAC North America Annual Meeting",
         "url": "https://www.setac.org/discover-events/ems-event-calendar/setac-north-america-50th-annual-meeting.html",
         "start_date": "05 Nov 2029",
         "end_date": "08 Nov 2029",
@@ -10740,6 +14568,6 @@
         "US_state": [
             "HI"
         ],
-        "uid": "societyforenvironmen05Nov2029_0"
+        "uid": "societyofenvironment05Nov2029_0"
     }
 ]
