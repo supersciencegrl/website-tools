@@ -554,7 +554,7 @@ US_states = {
     'Wyoming': 'WY',
     'District of Columbia': 'DC',
     'American Samoa': 'AS',
-    'Guam GU': 'GU',
+    'Guam': 'GU',
     'Northern Mariana Islands': 'MP',
     'Puerto Rico': 'PR',
     'US Virgin Islands': 'VI'
