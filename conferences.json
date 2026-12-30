@@ -1052,6 +1052,27 @@
     },
     {
         "themes": [
+            "chem bio",
+            "med chem",
+            "pharma industry"
+        ],
+        "regions": [
+            "Northern Europe"
+        ],
+        "title": "Danish Medicinal Chemistry & Chemical Biology Symposium",
+        "url": "https://dsmkb.dk/en/danish-medicinal-chemistry-and-chemical-biology-symposium-2027/",
+        "start_date": "22 Jan 2027",
+        "end_date": null,
+        "locations": [
+            "Copenhagen, Denmark"
+        ],
+        "countries": [
+            "Denmark"
+        ],
+        "uid": "danishmedicinalchemi22Jan2027_0"
+    },
+    {
+        "themes": [
             "analytical",
             "physical/phys org"
         ],
@@ -5386,6 +5407,28 @@
             "UK"
         ],
         "uid": "rscbmcshatfieldsprin22Apr2027_0"
+    },
+    {
+        "themes": [
+            "chem bio",
+            "med chem",
+            "pharma industry",
+            "synthesis"
+        ],
+        "regions": [
+            "Northern Europe"
+        ],
+        "title": "Danish Peptide Symposium",
+        "url": "https://eventsignup.ku.dk/danishpeptidesymposium2027",
+        "start_date": "22 Apr 2027",
+        "end_date": null,
+        "locations": [
+            "Copenhagen, Denmark"
+        ],
+        "countries": [
+            "Denmark"
+        ],
+        "uid": "danishpeptidesymposi22Apr2027_0"
     },
     {
         "themes": [
