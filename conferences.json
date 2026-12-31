@@ -784,6 +784,27 @@
     },
     {
         "themes": [
+            "environment/fuels",
+            "process/engineering",
+            "synthesis"
+        ],
+        "regions": [
+            "Online"
+        ],
+        "title": "Mechanochemistry: From Fundamentals to Scale-up Strategies (training course)",
+        "url": "https://www.scientificupdate.com/training/mechanochemistry-from-fundamentals-to-scale-up-strategies/19-january-2027/",
+        "start_date": "19 Jan 2027",
+        "end_date": "20 Jan 2027",
+        "locations": [
+            "Online"
+        ],
+        "countries": [
+            "Online"
+        ],
+        "uid": "mechanochemistryfrom19Jan2027_0"
+    },
+    {
+        "themes": [
             "formulation/particle science",
             "pharma industry"
         ],
@@ -814,7 +835,7 @@
         "regions": [
             "Asia"
         ],
-        "title": "Atomic-level characterizations for new materials and devices ALC-W'27",
+        "title": "Atomic-level characterizations for new materials & devices ALC-W'27",
         "url": "https://microbeamanalysis.jp/alc-w/",
         "start_date": "19 Jan 2027",
         "end_date": "23 Jan 2027",
@@ -1210,7 +1231,7 @@
             "physical/phys org"
         ],
         "regions": [
-            "Eastern USA"
+            "Southern USA"
         ],
         "title": "NIST Fundamentals of Metrology",
         "url": "https://www.nist.gov/news-events/events/2027/01/nist-owm-fundamentals-metrology-seminar-january-2027",
@@ -1334,7 +1355,6 @@
     },
     {
         "themes": [
-            "automation",
             "careers",
             "computational/data",
             "education",
@@ -1442,6 +1462,27 @@
             "Italy"
         ],
         "uid": "europeanwinterschool31Jan2027_0"
+    },
+    {
+        "themes": [
+            "chem bio",
+            "med chem",
+            "pharma industry"
+        ],
+        "regions": [
+            "Western Europe"
+        ],
+        "title": "Gordon Research Conference: Antimicrobial Peptides",
+        "url": "https://www.grc.org/antimicrobial-peptides-conference/2027/",
+        "start_date": "31 Jan 2027",
+        "end_date": "05 Feb 2027",
+        "locations": [
+            "Lucca, Italy"
+        ],
+        "countries": [
+            "Italy"
+        ],
+        "uid": "gordonresearchconfer31Jan2027_0"
     },
     {
         "themes": [
@@ -1717,12 +1758,35 @@
     },
     {
         "themes": [
+            "analytical",
+            "chem bio",
+            "inorganic/nano",
+            "materials/polymers",
+            "synthesis"
+        ],
+        "regions": [
+            "Australasia"
+        ],
+        "title": "Supramol: Royal Australian Chemical Institute RACI Supramolecular Chemistry Division national meeting",
+        "url": "https://raci.org.au/events/event-description?CalendarEventKey=d9c7e3e3-3017-4635-bbbd-019ff03627b2&CommunityKey=8be4fe23-6a45-4b87-a6b9-018beb53d613",
+        "start_date": "09 Feb 2027",
+        "end_date": "11 Feb 2027",
+        "locations": [
+            "Brisbane, Australia"
+        ],
+        "countries": [
+            "Australia"
+        ],
+        "uid": "supramolroyalaustral09Feb2027_0"
+    },
+    {
+        "themes": [
             "computational/data"
         ],
         "regions": [
             "Western Europe"
         ],
-        "title": "Intl Digital Curation Conference KDCC",
+        "title": "Intl Digital Curation Conference IDCC",
         "url": "https://dcc.ac.uk/events/idcc27",
         "start_date": "09 Feb 2027",
         "end_date": "12 Feb 2027",
@@ -1733,6 +1797,27 @@
             "Portugal"
         ],
         "uid": "intldigitalcurationc09Feb2027_0"
+    },
+    {
+        "themes": [
+            "catalysis",
+            "inorganic/nano",
+            "synthesis"
+        ],
+        "regions": [
+            "Australasia"
+        ],
+        "title": "Australasian organometallics meeting OZOM",
+        "url": "https://raci.org.au/events/event-description?CalendarEventKey=ec418d49-bbd5-41b6-a701-019e436b1605&CommunityKey=a591915e-ea96-475d-ab18-018bdfdb9dc7",
+        "start_date": "09 Feb 2027",
+        "end_date": "12 Feb 2027",
+        "locations": [
+            "Hobart, Australia"
+        ],
+        "countries": [
+            "Australia"
+        ],
+        "uid": "australasianorganome09Feb2027_0"
     },
     {
         "themes": [
@@ -1889,8 +1974,7 @@
             "diversity"
         ],
         "regions": [
-            "Global",
-            "Online"
+            "Global"
         ],
         "title": "IUPAC Global Women's Breakfast",
         "url": "https://iupac.org/event/gwb2027/",
@@ -1943,6 +2027,25 @@
             "Online"
         ],
         "uid": "sharewithconfidencer16Feb2027_0"
+    },
+    {
+        "themes": [
+            "careers"
+        ],
+        "regions": [
+            "Online"
+        ],
+        "title": "Scientific & Technical Writing (training course)",
+        "url": "https://www.scientificupdate.com/training/scientific-and-technical-writing/16-february-2027/",
+        "start_date": "16 Feb 2027",
+        "end_date": "17 Feb 2027",
+        "locations": [
+            "Online"
+        ],
+        "countries": [
+            "Online"
+        ],
+        "uid": "scientifictechnicalw16Feb2027_0"
     },
     {
         "themes": [
@@ -2291,7 +2394,7 @@
             "physical/phys org"
         ],
         "regions": [
-            "Eastern USA"
+            "Southern USA"
         ],
         "title": "Quantum matters in materials science QMMS (workshop)",
         "url": "https://www.nist.gov/news-events/events/2027/02/6th-nist-quantum-matters-material-sciences-qmms-workshop",
@@ -2328,6 +2431,28 @@
             "Ireland"
         ],
         "uid": "biologicsworldirelan24Feb2027_0"
+    },
+    {
+        "themes": [
+            "catalysis",
+            "chem bio",
+            "process/engineering",
+            "synthesis"
+        ],
+        "regions": [
+            "Online"
+        ],
+        "title": "Biocatalysis as a Tool for the Synthetic Chemist (training course)",
+        "url": "https://www.scientificupdate.com/training/biocatalysis-as-a-tool-for-the-synthetic-chemist/24-february-2027/",
+        "start_date": "24 Feb 2027",
+        "end_date": "04 Mar 2027",
+        "locations": [
+            "Online"
+        ],
+        "countries": [
+            "Online"
+        ],
+        "uid": "biocatalysisasatoolf24Feb2027_0"
     },
     {
         "themes": [
@@ -2635,6 +2760,27 @@
             "Japan"
         ],
         "uid": "intlsymposiumonadvan02Mar2027_0"
+    },
+    {
+        "themes": [
+            "environment/fuels",
+            "process/engineering",
+            "synthesis"
+        ],
+        "regions": [
+            "Online"
+        ],
+        "title": "Green Chemistry (training course)",
+        "url": "https://www.scientificupdate.com/training_courses/green-chemistry/",
+        "start_date": "03 Mar 2027",
+        "end_date": "04 Mar 2027",
+        "locations": [
+            "Online"
+        ],
+        "countries": [
+            "Online"
+        ],
+        "uid": "greenchemistrytraini03Mar2027_0"
     },
     {
         "themes": [
@@ -3146,6 +3292,28 @@
     },
     {
         "themes": [
+            "chem bio"
+        ],
+        "regions": [
+            "Western USA"
+        ],
+        "title": "Gordon Research Conference: Glycobiology",
+        "url": "https://www.grc.org/glycobiology-conference/2027/",
+        "start_date": "14 Mar 2027",
+        "end_date": "19 Mar 2027",
+        "locations": [
+            "Ventura, CA, USA"
+        ],
+        "countries": [
+            "USA"
+        ],
+        "US_state": [
+            "CA"
+        ],
+        "uid": "gordonresearchconfer14Mar2027_0"
+    },
+    {
+        "themes": [
             "automation",
             "computational/data",
             "materials/polymers"
@@ -3319,6 +3487,29 @@
     },
     {
         "themes": [
+            "analytical",
+            "chem bio",
+            "law/policy",
+            "pharma industry",
+            "process/engineering"
+        ],
+        "regions": [
+            "Online"
+        ],
+        "title": "Peptide Therapeutics CMC: Impurities Management & Control Strategy (training course)",
+        "url": "https://www.scientificupdate.com/training/peptide-therapeutics-cmc-impurities-management-and-control-strategy/16-march-2027/",
+        "start_date": "16 Mar 2027",
+        "end_date": "18 Mar 2027",
+        "locations": [
+            "Online"
+        ],
+        "countries": [
+            "Online"
+        ],
+        "uid": "peptidetherapeuticsc16Mar2027_0"
+    },
+    {
+        "themes": [
             "catalysis",
             "chem bio",
             "pharma industry",
@@ -3487,7 +3678,7 @@
         "title": "Chemical Development & Scale-Up in the Fine Chemical & Pharmaceutical Industries (training course)",
         "url": "https://www.scientificupdate.com/training_courses/chemical-development-scale-up-in-the-fine-chemical-pharmaceutical-industries/20270317/",
         "start_date": "17 Mar 2027",
-        "end_date": "20 Mar 2027",
+        "end_date": "19 Mar 2027",
         "locations": [
             "San Diego, CA, USA"
         ],
@@ -3695,6 +3886,30 @@
             "OK"
         ],
         "uid": "americaninstituteofc21Mar2027_0"
+    },
+    {
+        "themes": [
+            "chem bio",
+            "med chem",
+            "pharma industry"
+        ],
+        "regions": [
+            "Western USA"
+        ],
+        "title": "Gordon Research Conference: Multi-Drug Efflux Systems",
+        "url": "https://www.grc.org/multi-drug-efflux-systems-conference/2027/",
+        "start_date": "21 Mar 2027",
+        "end_date": "26 Mar 2027",
+        "locations": [
+            "Ventura, CA, USA"
+        ],
+        "countries": [
+            "USA"
+        ],
+        "US_state": [
+            "CA"
+        ],
+        "uid": "gordonresearchconfer21Mar2027_0"
     },
     {
         "themes": [
@@ -4000,7 +4215,7 @@
             "computational/data"
         ],
         "regions": [
-            "Southern USA"
+            "Western USA"
         ],
         "title": "How to train your model: Winter RosettaCon bootcamp/hackathon (ML for protein design)",
         "url": "https://sites.google.com/rosettacommons.org/httym-wrc27/",
@@ -4043,7 +4258,7 @@
             "computational/data"
         ],
         "regions": [
-            "Southern USA"
+            "Western USA"
         ],
         "title": "Computational design & modelling of biomolecules",
         "url": "https://www.keystonesymposia.org/conferences/conference-listing/meeting/c52027",
@@ -4176,7 +4391,7 @@
             "process/engineering"
         ],
         "regions": [
-            "Southern USA"
+            "Western USA"
         ],
         "title": "AIChE Rocky Mountain student regional conference",
         "url": "https://www.aiche.org/conferences/students-rocky-mountain-regional-conference/2027",
@@ -4230,27 +4445,6 @@
             "France"
         ],
         "uid": "entanglementtopology04Apr2027_0"
-    },
-    {
-        "themes": [
-            "environment/fuels",
-            "process/engineering",
-            "synthesis"
-        ],
-        "regions": [
-            "Online"
-        ],
-        "title": "Green Chemistry (training course)",
-        "url": "https://www.scientificupdate.com/training_courses/green-chemistry/",
-        "start_date": "05 Apr 2027",
-        "end_date": null,
-        "locations": [
-            "Online"
-        ],
-        "countries": [
-            "Online"
-        ],
-        "uid": "greenchemistrytraini05Apr2027_0"
     },
     {
         "themes": [
@@ -4387,7 +4581,7 @@
             "physical/phys org"
         ],
         "regions": [
-            "Eastern USA"
+            "Southern USA"
         ],
         "title": "NIST Fundamentals of Metrology",
         "url": "https://www.nist.gov/news-events/events/2027/04/nist-owm-fundamentals-metrology-seminar-april-2027",
@@ -4432,7 +4626,7 @@
         "regions": [
             "Western Europe"
         ],
-        "title": "Computational biochemistry: efficient tools to fight diseases",
+        "title": "Computational biochemistry: Efficient tools to fight diseases",
         "url": "https://www.cecam.org/workshop-details/computational-biochemistry-efficient-tools-to-fight-diseases-1591",
         "start_date": "05 Apr 2027",
         "end_date": "09 Apr 2027",
@@ -4499,7 +4693,7 @@
         "regions": [
             "Western Europe"
         ],
-        "title": "Drug–target binding kinetics: integrating experiments, molecular simulations and AI",
+        "title": "Drug-target binding kinetics: Integrating experiments, molecular simulations & AI",
         "url": "https://www.cecam.org/workshop-details/cecam-workshop-drug-target-binding-kinetics-integrating-experiments-molecular-simulations-and-ai-1582",
         "start_date": "06 Apr 2027",
         "end_date": "08 Apr 2027",
@@ -4509,7 +4703,7 @@
         "countries": [
             "Germany"
         ],
-        "uid": "drug–targetbindingki06Apr2027_0"
+        "uid": "drugtargetbindingkin06Apr2027_0"
     },
     {
         "themes": [
@@ -4716,7 +4910,7 @@
             "safety"
         ],
         "regions": [
-            "Eastern USA"
+            "Southern USA"
         ],
         "title": "Society of Environmental Toxicology & Chemistry SETAC Chesapeake-Potomac regional chapter annual meeting",
         "url": "https://www.setac.org/discover-events/ems-event-calendar/chesapeake-potomac-regional-chapter-2027-annual-meeting.html",
@@ -5303,6 +5497,26 @@
     },
     {
         "themes": [
+            "formulation/particle science",
+            "process/engineering"
+        ],
+        "regions": [
+            "Online"
+        ],
+        "title": "Applied Mixing Technology for Process Development: Scaling Down to Scale Up (training course)",
+        "url": "https://www.scientificupdate.com/training/applied-mixing-technology-for-process-development-scaling-down-to-scale-up/19-april-2027/",
+        "start_date": "19 Apr 2027",
+        "end_date": "22 Apr 2027",
+        "locations": [
+            "Online"
+        ],
+        "countries": [
+            "Online"
+        ],
+        "uid": "appliedmixingtechnol19Apr2027_0"
+    },
+    {
+        "themes": [
             "chem bio",
             "pharma industry"
         ],
@@ -5320,6 +5534,27 @@
             "UK"
         ],
         "uid": "reprogrammingbiology20Apr2027_0"
+    },
+    {
+        "themes": [
+            "computational/data",
+            "process/engineering",
+            "synthesis"
+        ],
+        "regions": [
+            "Online"
+        ],
+        "title": "Applications of Artificial Intelligence to Process Chemistry (training course)",
+        "url": "https://www.scientificupdate.com/training/applications-of-artificial-intelligence-to-process-chemistry/20-april-2027/",
+        "start_date": "20 Apr 2027",
+        "end_date": "21 Apr 2027",
+        "locations": [
+            "Online"
+        ],
+        "countries": [
+            "Online"
+        ],
+        "uid": "applicationsofartifi20Apr2027_0"
     },
     {
         "themes": [
@@ -5609,6 +5844,28 @@
     },
     {
         "themes": [
+            "analytical",
+            "law/policy",
+            "pharma industry",
+            "process/engineering"
+        ],
+        "regions": [
+            "Online"
+        ],
+        "title": "Practical Management of Impurities & Development of Effective & Comprehensive Control Strategies (training course)",
+        "url": "https://www.scientificupdate.com/training/practical-management-of-impurities-and-development-of-effective-and-comprehensive-control-strategies/26-april-2027/",
+        "start_date": "26 Apr 2027",
+        "end_date": "04 May 2027",
+        "locations": [
+            "Online"
+        ],
+        "countries": [
+            "Online"
+        ],
+        "uid": "practicalmanagemento26Apr2027_0"
+    },
+    {
+        "themes": [
             "chem bio",
             "med chem",
             "pharma industry"
@@ -5693,6 +5950,27 @@
             "UK"
         ],
         "uid": "nextgenbiocat2027ear28Apr2027_0"
+    },
+    {
+        "themes": [
+            "formulation/particle science",
+            "physical/phys org",
+            "process/engineering"
+        ],
+        "regions": [
+            "Online"
+        ],
+        "title": "Practical Crystallization (training course)",
+        "url": "https://www.scientificupdate.com/training/practical-crystallisation/28-april-2027/",
+        "start_date": "28 Apr 2027",
+        "end_date": "29 Apr 2027",
+        "locations": [
+            "Online"
+        ],
+        "countries": [
+            "Online"
+        ],
+        "uid": "practicalcrystalliza28Apr2027_0"
     },
     {
         "themes": [
@@ -5969,7 +6247,7 @@
         "regions": [
             "Eastern Europe"
         ],
-        "title": "Baltic Conferenceon Intellectual Cooperation BCIC: Nanomaterials & nanotechnology through time",
+        "title": "Baltic Conference on Intellectual Cooperation BCIC: Nanomaterials & nanotechnology through time",
         "url": "https://bcic.chgf.vu.lt/",
         "start_date": "06 May 2027",
         "end_date": "07 May 2027",
@@ -6153,7 +6431,7 @@
             "pharma industry"
         ],
         "regions": [
-            "Eastern USA"
+            "Southern USA"
         ],
         "title": "US National Biotechnology Conference",
         "url": "https://www.aaps.org/pharmsci/future-annual-events",
@@ -6249,6 +6527,48 @@
     {
         "themes": [
             "law/policy",
+            "pharma industry",
+            "process/engineering",
+            "safety"
+        ],
+        "regions": [
+            "Online"
+        ],
+        "title": "Understanding Process Plant Cleaning for More Efficient Changeovers (training course)",
+        "url": "https://www.scientificupdate.com/training/understanding-process-plant-cleaning-for-more-efficient-changeovers/11-may-2027/",
+        "start_date": "11 May 2027",
+        "end_date": "13 May 2027",
+        "locations": [
+            "Online"
+        ],
+        "countries": [
+            "Online"
+        ],
+        "uid": "understandingprocess11May2027_0"
+    },
+    {
+        "themes": [
+            "computational/data",
+            "process/engineering"
+        ],
+        "regions": [
+            "Online"
+        ],
+        "title": "Design of Experiments for Chemists & Engineers (training course)",
+        "url": "https://www.scientificupdate.com/training/design-of-experiments-for-chemists-and-engineers/11-may-2027/",
+        "start_date": "11 May 2027",
+        "end_date": "19 May 2027",
+        "locations": [
+            "Online"
+        ],
+        "countries": [
+            "Online"
+        ],
+        "uid": "designofexperimentsf11May2027_0"
+    },
+    {
+        "themes": [
+            "law/policy",
             "pharma industry"
         ],
         "regions": [
@@ -6308,6 +6628,28 @@
             "Spain"
         ],
         "uid": "solarstorageliveespa12May2027_0"
+    },
+    {
+        "themes": [
+            "analytical",
+            "chem bio",
+            "law/policy",
+            "pharma industry"
+        ],
+        "regions": [
+            "Online"
+        ],
+        "title": "Oligonucleotide Therapeutics CMC (training course)",
+        "url": "https://www.scientificupdate.com/training/oligonucleotide-therapeutics-cmc/12-may-2027/",
+        "start_date": "12 May 2027",
+        "end_date": "13 May 2027",
+        "locations": [
+            "Online"
+        ],
+        "countries": [
+            "Online"
+        ],
+        "uid": "oligonucleotidethera12May2027_0"
     },
     {
         "themes": [
@@ -6528,7 +6870,7 @@
         "regions": [
             "Western Europe"
         ],
-        "title": "Ultrafast phenomena in chemistry: laser–matter interactions at the femto- & attosecond time scales",
+        "title": "Ultrafast phenomena in chemistry: Laser-matter interactions at the femto- & attosecond time scales",
         "url": "https://www.cecam.org/workshop-details/ultrafast-phenomena-in-chemistry-laser-matter-interactions-at-the-femto-and-atto-second-time-scales-1597",
         "start_date": "17 May 2027",
         "end_date": "21 May 2027",
@@ -6546,7 +6888,7 @@
             "physical/phys org"
         ],
         "regions": [
-            "Eastern USA"
+            "Southern USA"
         ],
         "title": "NIST Mass Metrology",
         "url": "https://www.nist.gov/news-events/events/2027/05/nist-owm-mass-metrology-seminar-may-2027",
@@ -6722,13 +7064,33 @@
     },
     {
         "themes": [
+            "chem bio",
+            "pharma industry"
+        ],
+        "regions": [
+            "Western Europe"
+        ],
+        "title": "Gordon Research Conference: Mechanisms of Membrane Transport",
+        "url": "https://www.grc.org/mechanisms-of-membrane-transport-conference/2027/",
+        "start_date": "23 May 2027",
+        "end_date": "28 May 2027",
+        "locations": [
+            "Les Diablerets, Switzerland"
+        ],
+        "countries": [
+            "Switzerland"
+        ],
+        "uid": "gordonresearchconfer23May2027_0"
+    },
+    {
+        "themes": [
             "computational/data",
             "physical/phys org"
         ],
         "regions": [
             "Western Europe"
         ],
-        "title": "Rare events across scales: machine learning of reactivity, conformational change, & kinetics",
+        "title": "Rare events across scales: Machine learning of reactivity, conformational change, & kinetics",
         "url": "https://www.cecam.org/workshop-details/rare-events-across-scales-machine-learning-of-reactivity-conformational-change-and-kinetics-1606",
         "start_date": "24 May 2027",
         "end_date": "26 May 2027",
@@ -6847,7 +7209,7 @@
         "regions": [
             "Western Europe"
         ],
-        "title": "Time-dependent density-functional theory: prospects & applications (workshop)",
+        "title": "Time-dependent density-functional theory: Prospects & applications (workshop)",
         "url": "https://www.cecam.org/workshop-details/11th-school-and-workshop-on-time-dependent-density-functional-theory-prospects-and-applications-1593",
         "start_date": "25 May 2027",
         "end_date": "02 Jun 2027",
@@ -6921,6 +7283,46 @@
     },
     {
         "themes": [
+            "agrochemistry",
+            "analytical",
+            "automation",
+            "business",
+            "careers",
+            "catalysis",
+            "chem bio",
+            "computational/data",
+            "diversity",
+            "education",
+            "environment/fuels",
+            "formulation/particle science",
+            "history/philosophy",
+            "inorganic/nano",
+            "law/policy",
+            "materials/polymers",
+            "med chem",
+            "pharma industry",
+            "physical/phys org",
+            "process/engineering",
+            "safety",
+            "synthesis"
+        ],
+        "regions": [
+            "South America"
+        ],
+        "title": "Brazilian Congress of Chemistry",
+        "url": "https://www.sbq.org.br/50ra/",
+        "start_date": "31 May 2027",
+        "end_date": "03 Jun 2027",
+        "locations": [
+            "Aracaju, Brazil"
+        ],
+        "countries": [
+            "Brazil"
+        ],
+        "uid": "braziliancongressofc31May2027_0"
+    },
+    {
+        "themes": [
             "formulation/particle science",
             "pharma industry",
             "process/engineering"
@@ -6969,7 +7371,7 @@
         "regions": [
             "Western Europe"
         ],
-        "title": "Computational science for clathrate hydrates: bridging molecular insights to micro- & meso-scale experiments & planetary processes",
+        "title": "Computational science for clathrate hydrates: Bridging molecular insights to micro- & meso-scale experiments & planetary processes",
         "url": "https://www.cecam.org/workshop-details/computational-science-for-clathrate-hydrates-bridging-molecular-insights-to-micro-and-meso-scale-experiments-and-planetary-processes-1598",
         "start_date": "01 Jun 2027",
         "end_date": "30 Jun 2027",
@@ -7040,6 +7442,26 @@
             "Spain"
         ],
         "uid": "intlcolloidsconferen06Jun2027_0"
+    },
+    {
+        "themes": [
+            "formulation/particle science",
+            "materials/polymers"
+        ],
+        "regions": [
+            "South America"
+        ],
+        "title": "Brazilian Ceramic Congress CBC (Portuguese language)",
+        "url": "https://www.abceram.org.br/71cbc/",
+        "start_date": "06 Jun 2027",
+        "end_date": "09 Jun 2027",
+        "locations": [
+            "Bento Gonçalves, Brazil"
+        ],
+        "countries": [
+            "Brazil"
+        ],
+        "uid": "brazilianceramiccong06Jun2027_0"
     },
     {
         "themes": [
@@ -7202,6 +7624,29 @@
     {
         "themes": [
             "materials/polymers",
+            "synthesis"
+        ],
+        "regions": [
+            "Eastern USA"
+        ],
+        "title": "Gordon Research Conference: Polymers",
+        "url": "https://www.grc.org/polymers-conference/2027/",
+        "start_date": "06 Jun 2027",
+        "end_date": "11 Jun 2027",
+        "locations": [
+            "South Hadley, MA, USA"
+        ],
+        "countries": [
+            "USA"
+        ],
+        "US_state": [
+            "MA"
+        ],
+        "uid": "gordonresearchconfer06Jun2027_0"
+    },
+    {
+        "themes": [
+            "materials/polymers",
             "process/engineering"
         ],
         "regions": [
@@ -7310,6 +7755,27 @@
             "CA"
         ],
         "uid": "prefilledsyringespfs07Jun2027_0"
+    },
+    {
+        "themes": [
+            "physical/phys org",
+            "process/engineering",
+            "synthesis"
+        ],
+        "regions": [
+            "Online"
+        ],
+        "title": "Synthetic Organic Electrochemistry: From Fundamentals & Applications to Process Scale-Up (training course)",
+        "url": "https://www.scientificupdate.com/training/synthetic-organic-electrochemistry-short-course/7-june-2027/",
+        "start_date": "07 Jun 2027",
+        "end_date": "09 Jun 2027",
+        "locations": [
+            "Online"
+        ],
+        "countries": [
+            "Online"
+        ],
+        "uid": "syntheticorganicelec07Jun2027_0"
     },
     {
         "themes": [
@@ -7504,6 +7970,26 @@
     },
     {
         "themes": [
+            "formulation/particle science",
+            "process/engineering"
+        ],
+        "regions": [
+            "Online"
+        ],
+        "title": "An Introduction to Powder Technology: What's Next After Crystallization? (training course)",
+        "url": "https://www.scientificupdate.com/training/an-introduction-to-powder-technology/9-june-2027/",
+        "start_date": "09 Jun 2027",
+        "end_date": "10 Jun 2027",
+        "locations": [
+            "Online"
+        ],
+        "countries": [
+            "Online"
+        ],
+        "uid": "anintroductiontopowd09Jun2027_0"
+    },
+    {
+        "themes": [
             "catalysis",
             "process/engineering",
             "synthesis"
@@ -7553,7 +8039,7 @@
             "synthesis"
         ],
         "regions": [
-            "Eastern USA",
+            "Southern USA",
             "Online"
         ],
         "title": "Empowering Women in Organic Chemistry EWOC USA",
@@ -7921,7 +8407,7 @@
         "regions": [
             "Western Europe"
         ],
-        "title": "Empowering Women in Organic Chemistry EWOC USA",
+        "title": "Empowering Women in Organic Chemistry EWOC",
         "url": "https://www.scientificupdate.com/conferences/5th-ewoc-europe-conference/",
         "start_date": "15 Jun 2027",
         "end_date": "16 Jun 2027",
@@ -8033,6 +8519,29 @@
             "China"
         ],
         "uid": "atomiclevelmanufactu16Jun2027_0"
+    },
+    {
+        "themes": [
+            "analytical",
+            "careers",
+            "chem bio",
+            "materials/polymers",
+            "synthesis"
+        ],
+        "regions": [
+            "Australasia"
+        ],
+        "title": "Royal Australian Chemical Institute RACI/American Chemical Society ACS early career researcher conference",
+        "url": "https://raci.org.au/events/event-description?CalendarEventKey=17fd0eaf-71b2-40b3-9cfa-01a1e1dda1fe&CommunityKey=2720ef52-d16c-4b0b-a727-018bd1b7487f",
+        "start_date": "17 Jun 2027",
+        "end_date": null,
+        "locations": [
+            "Sydney, Australia"
+        ],
+        "countries": [
+            "Australia"
+        ],
+        "uid": "royalaustralianchemi17Jun2027_0"
     },
     {
         "themes": [
@@ -8318,7 +8827,7 @@
         "regions": [
             "Western Europe"
         ],
-        "title": "From protein networks to function: methods for modeling, predicting, & modulating allosteric regulation",
+        "title": "From protein networks to function: Methods for modeling, predicting, & modulating allosteric regulation",
         "url": "https://www.cecam.org/workshop-details/from-protein-networks-to-function-methods-for-modeling-predicting-and-modulating-allosteric-regulation-1618",
         "start_date": "21 Jun 2027",
         "end_date": "23 Jun 2027",
@@ -9108,7 +9617,7 @@
         "regions": [
             "Western Europe"
         ],
-        "title": "Intl Conference on Noncovalent Interactions ICNA",
+        "title": "Intl Conference on Noncovalent Interactions ICNI",
         "url": "https://congresosalcala.fgua.es/icni2027/",
         "start_date": "28 Jun 2027",
         "end_date": "02 Jul 2027",
@@ -10147,6 +10656,30 @@
     {
         "themes": [
             "computational/data",
+            "med chem",
+            "pharma industry"
+        ],
+        "regions": [
+            "Eastern USA"
+        ],
+        "title": "Gordon Research Conference: Computer Aided Drug Design",
+        "url": "https://www.grc.org/computer-aided-drug-design-conference/2027/",
+        "start_date": "18 Jul 2027",
+        "end_date": "23 Jul 2027",
+        "locations": [
+            "Portland, ME, USA"
+        ],
+        "countries": [
+            "USA"
+        ],
+        "US_state": [
+            "ME"
+        ],
+        "uid": "gordonresearchconfer18Jul2027_0"
+    },
+    {
+        "themes": [
+            "computational/data",
             "physical/phys org"
         ],
         "regions": [
@@ -10215,7 +10748,7 @@
         "regions": [
             "Western Europe"
         ],
-        "title": "Interatomic potentials & ML: a synthesis of human-learned physical & chemical understanding & machine learning",
+        "title": "Interatomic potentials & ML: A synthesis of human-learned physical & chemical understanding & machine learning",
         "url": "https://www.cecam.org/workshop-details/interatomic-potentials-and-ml-a-synthesis-of-human-learned-physical-and-chemical-understanding-and-machine-learning-1605",
         "start_date": "19 Jul 2027",
         "end_date": "23 Jul 2027",
@@ -10729,6 +11262,55 @@
     },
     {
         "themes": [
+            "chem bio",
+            "materials/polymers",
+            "pharma industry"
+        ],
+        "regions": [
+            "Western USA"
+        ],
+        "title": "Gordon Research Conference: Biomaterials & Tissue Engineering",
+        "url": "https://www.grc.org/biomaterials-and-tissue-engineering-conference/2027/",
+        "start_date": "01 Aug 2027",
+        "end_date": "06 Aug 2027",
+        "locations": [
+            "Ventura, CA, USA"
+        ],
+        "countries": [
+            "USA"
+        ],
+        "US_state": [
+            "CA"
+        ],
+        "uid": "gordonresearchconfer01Aug2027_0"
+    },
+    {
+        "themes": [
+            "computational/data",
+            "med chem",
+            "pharma industry",
+            "synthesis"
+        ],
+        "regions": [
+            "Eastern USA"
+        ],
+        "title": "Gordon Research Conference: Medicinal Chemistry",
+        "url": "https://www.grc.org/medicinal-chemistry-conference/2027/",
+        "start_date": "01 Aug 2027",
+        "end_date": "06 Aug 2027",
+        "locations": [
+            "New London, NH, USA"
+        ],
+        "countries": [
+            "USA"
+        ],
+        "US_state": [
+            "NH"
+        ],
+        "uid": "gordonresearchconfer01Aug2027_0"
+    },
+    {
+        "themes": [
             "analytical",
             "chem bio"
         ],
@@ -10817,6 +11399,30 @@
         ],
         "countries": [
             "Netherlands"
+        ],
+        "uid": "gordonresearchconfer08Aug2027_0"
+    },
+    {
+        "themes": [
+            "chem bio",
+            "pharma industry",
+            "safety"
+        ],
+        "regions": [
+            "Eastern USA"
+        ],
+        "title": "Gordon Research Conference: Cellular & Molecular Mechanisms of Toxicity",
+        "url": "https://www.grc.org/cellular-and-molecular-mechanisms-of-toxicity-conference/2027/",
+        "start_date": "08 Aug 2027",
+        "end_date": "13 Aug 2027",
+        "locations": [
+            "Andover, NH, USA"
+        ],
+        "countries": [
+            "USA"
+        ],
+        "US_state": [
+            "NH"
         ],
         "uid": "gordonresearchconfer08Aug2027_0"
     },
@@ -11339,6 +11945,28 @@
     {
         "themes": [
             "catalysis",
+            "formulation/particle science",
+            "process/engineering",
+            "synthesis"
+        ],
+        "regions": [
+            "Western Europe"
+        ],
+        "title": "Organic Process Research & Development OPRD Conference",
+        "url": "https://www.scientificupdate.com/conferences/58th-organic-process-research-and-development-conference/",
+        "start_date": "06 Sep 2027",
+        "end_date": "08 Sep 2027",
+        "locations": [
+            "Barcelona, Spain"
+        ],
+        "countries": [
+            "Spain"
+        ],
+        "uid": "organicprocessresear06Sep2027_0"
+    },
+    {
+        "themes": [
+            "catalysis",
             "environment/fuels"
         ],
         "regions": [
@@ -11582,6 +12210,48 @@
     },
     {
         "themes": [
+            "analytical",
+            "computational/data",
+            "materials/polymers"
+        ],
+        "regions": [
+            "South America"
+        ],
+        "title": "Meeting of the Brazilian Materials Research Society B-MRS",
+        "url": "https://www.sbpmat.org.br/25encontro/",
+        "start_date": "12 Sep 2027",
+        "end_date": "16 Sep 2027",
+        "locations": [
+            "Fortaleza, Brazil"
+        ],
+        "countries": [
+            "Brazil"
+        ],
+        "uid": "meetingofthebrazilia12Sep2027_0"
+    },
+    {
+        "themes": [
+            "inorganic/nano",
+            "materials/polymers",
+            "physical/phys org"
+        ],
+        "regions": [
+            "South America"
+        ],
+        "title": "Intl Commission on Glass ICG Annual Meeting",
+        "url": "https://icglass.org/latest-from-icg/icg-2027-annual-meeting/",
+        "start_date": "12 Sep 2027",
+        "end_date": "16 Sep 2027",
+        "locations": [
+            "Ilhabela, Brazil"
+        ],
+        "countries": [
+            "Brazil"
+        ],
+        "uid": "intlcommissiononglas12Sep2027_0"
+    },
+    {
+        "themes": [
             "catalysis",
             "synthesis"
         ],
@@ -11689,7 +12359,7 @@
             "law/policy"
         ],
         "regions": [
-            "Eastern USA"
+            "Southern USA"
         ],
         "title": "NIST Fundamentals of metrology",
         "url": "https://www.nist.gov/news-events/events/2027/09/nist-owm-fundamentals-metrology-seminar-class-2113-september-2027",
@@ -11769,6 +12439,27 @@
             "UK"
         ],
         "uid": "cpactprocessspectros14Sep2027_0"
+    },
+    {
+        "themes": [
+            "physical/phys org",
+            "process/engineering",
+            "synthesis"
+        ],
+        "regions": [
+            "Online"
+        ],
+        "title": "Physical Organic Chemistry Concepts for Process Development (training course)",
+        "url": "https://www.scientificupdate.com/training/physical-organic-chemistry-concepts-for-process-development/14-september-2027/",
+        "start_date": "14 Sep 2027",
+        "end_date": "16 Sep 2027",
+        "locations": [
+            "Online"
+        ],
+        "countries": [
+            "Online"
+        ],
+        "uid": "physicalorganicchemi14Sep2027_0"
     },
     {
         "themes": [
@@ -11959,7 +12650,7 @@
             "analytical"
         ],
         "regions": [
-            "Eastern USA"
+            "Southern USA"
         ],
         "title": "NIST Volume metrology",
         "url": "https://www.nist.gov/news-events/events/2027/09/nist-owm-volume-metrology-seminar-class-2114-september-2027",
@@ -12219,7 +12910,7 @@
             "Western Europe"
         ],
         "title": "Secrets of Batch Process Scale-Up (training course)",
-        "url": "https://www.scientificupdate.com/training_courses/secrets-of-batch-process-scale-up/20270922/",
+        "url": "https://www.scientificupdate.com/training/secrets-of-batch-process-scale-up/22-september-2027/",
         "start_date": "22 Sep 2027",
         "end_date": "24 Sep 2027",
         "locations": [
@@ -12435,7 +13126,7 @@
         "regions": [
             "Western Europe"
         ],
-        "title": "Time arrow in molecular systems: understanding energy dissipation & irreversibility at microscopic scales through computation, theory, & data science",
+        "title": "Time arrow in molecular systems: Understanding energy dissipation & irreversibility at microscopic scales through computation, theory, & data science",
         "url": "https://www.cecam.org/workshop-details/time-arrow-in-molecular-systems-understanding-energy-dissipation-and-irreversibility-at-microscopic-scales-through-computation-theory-and-data-science-1649",
         "start_date": "04 Oct 2027",
         "end_date": "06 Oct 2027",
@@ -12983,7 +13674,7 @@
             "analytical"
         ],
         "regions": [
-            "Eastern USA"
+            "Southern USA"
         ],
         "title": "NIST Mass metrology",
         "url": "https://www.nist.gov/news-events/events/2027/10/nist-owm-mass-metrology-seminar-class-2115-october-2027",
@@ -13332,6 +14023,27 @@
     },
     {
         "themes": [
+            "inorganic/nano",
+            "materials/polymers",
+            "physical/phys org"
+        ],
+        "regions": [
+            "Australasia"
+        ],
+        "title": "Australian materials chemistry conference AMCC",
+        "url": "https://raci.org.au/events/event-description?CalendarEventKey=611f0be4-9f15-4717-84ff-01a1f5d7e780&CommunityKey=ecbb1219-eaa2-4cb4-b3d0-018bda73dae4",
+        "start_date": "14 Nov 2027",
+        "end_date": "17 Nov 2027",
+        "locations": [
+            "Adelaide, Australia"
+        ],
+        "countries": [
+            "Australia"
+        ],
+        "uid": "australianmaterialsc14Nov2027_0"
+    },
+    {
+        "themes": [
             "analytical",
             "environment/fuels",
             "process/engineering"
@@ -13613,6 +14325,27 @@
     },
     {
         "themes": [
+            "process/engineering",
+            "safety",
+            "synthesis"
+        ],
+        "regions": [
+            "Scotland"
+        ],
+        "title": "Winter Process Chemistry Conference",
+        "url": "https://www.scientificupdate.com/conferences/12th-winter-process-chemistry-conference-copy/",
+        "start_date": "02 Dec 2027",
+        "end_date": "03 Dec 2027",
+        "locations": [
+            "Glasgow, Scotland, UK"
+        ],
+        "countries": [
+            "UK"
+        ],
+        "uid": "winterprocesschemist02Dec2027_0"
+    },
+    {
+        "themes": [
             "chem bio",
             "computational/data",
             "materials/polymers"
@@ -13840,7 +14573,7 @@
         "regions": [
             "Western Europe"
         ],
-        "title": "From nonadiabatic couplings to electron–phonon matrix elements: Excited-state dynamics across molecules & materials",
+        "title": "From nonadiabatic couplings to electron-phonon matrix elements: Excited-state dynamics across molecules & materials",
         "url": "https://www.cecam.org/workshop-details/from-nonadiabatic-couplings-to-electron-phonon-matrix-elements-excited-state-dynamics-across-molecules-and-materials-1638",
         "start_date": "20 Mar 2028",
         "end_date": "22 Mar 2028",
@@ -14180,6 +14913,27 @@
     },
     {
         "themes": [
+            "inorganic/nano",
+            "materials/polymers",
+            "physical/phys org"
+        ],
+        "regions": [
+            "Asia"
+        ],
+        "title": "Intl Commission on Glass ICG Intl Congress",
+        "url": "https://icglass.org/latest-from-icg/28th-icg-international-congress/",
+        "start_date": "24 Sep 2028",
+        "end_date": "29 Sep 2028",
+        "locations": [
+            "Fukuoka, Japan"
+        ],
+        "countries": [
+            "Japan"
+        ],
+        "uid": "intlcommissiononglas24Sep2028_0"
+    },
+    {
+        "themes": [
             "chem bio",
             "med chem",
             "pharma industry"
@@ -14258,7 +15012,7 @@
             "safety"
         ],
         "regions": [
-            "Southern USA"
+            "Western USA"
         ],
         "title": "Society of Environmental Toxicology & Chemistry SETAC North America Annual Meeting",
         "url": "https://www.setac.org/discover-events/global-meetings/setac-north-america-49th-annual-meeting.html",
@@ -14281,7 +15035,7 @@
             "process/engineering"
         ],
         "regions": [
-            "Southern USA"
+            "Western USA"
         ],
         "title": "AIChE Annual Meeting",
         "url": "https://www.aiche.org/conferences/aiche-annual-meeting/2028",
@@ -14329,7 +15083,7 @@
             "safety"
         ],
         "regions": [
-            "Southern USA"
+            "Western USA"
         ],
         "title": "American Institute of Chemical Engineers AIChE Annual Meeting",
         "url": "https://www.aiche.org/conferences/aiche-annual-meeting/2028",
@@ -14595,7 +15349,7 @@
             "safety"
         ],
         "regions": [
-            "North America"
+            "Western USA"
         ],
         "title": "Society of Environmental Toxicology & Chemistry SETAC North America Annual Meeting",
         "url": "https://www.setac.org/discover-events/ems-event-calendar/setac-north-america-50th-annual-meeting.html",
